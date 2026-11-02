@@ -293,3 +293,8 @@ Yêu cầu mới “tạo trên Vercel” cho phép tạo Preview của bản Be
 ### Phát hành thương hiệu Bee — đã được duyệt và thực hiện 2026-11-02
 
 Yêu cầu phát hành Production mới thay thế giới hạn chỉ Preview của bước trước, nhưng không cấp quyền push/merge main hoặc đổi database/auth/env/domain. Đã Promote đúng Preview bab8867 bằng cơ chế Vercel tạo Production build với scope Production hiện có; source107file/domain/SHA/READY và kiểm tra tối thiểu đã đạt. Không đổi cấu hình để vượt Vercel Authentication. Guest QA401 là BLOCKED; Google/Member/Neon/DeepSeek LIVE mới chưa kiểm, không tuyên bố PASS. Biên bản và mốc rollback ở `docs/bee-production-release.md`.
+
+
+### Phạm vi hiệu ứng Hero — đã xác nhận 2026-11-02
+
+Người dùng chỉ rõ ba thẻ nghề cũ quanh la bàn là đối tượng nghiêng, không phải thẻ VTV ở section riêng; sau khi xem kết quả điều tra bố cục cũ che la bàn, cho phép chỉnh vị trí tối thiểu trên mobile. Giữ nguyên vị trí PC/kích thước thẻ, dữ liệu/URL/thumbnail/chức năng; chỉ sửa CSS và thêm Hero vào phạm vi pointer-feedback có sẵn. Commit Hero riêng, bảo toàn phần VTV/tab dở; không tự thay nguồn video bị chặn hoặc coi nhiệm vụ3video đã hoàn tất. Không push main/Production. Xem docs/bee-hero-tilt-checkpoint.md.

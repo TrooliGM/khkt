@@ -5,7 +5,7 @@ let pressed;
 const clearPress=()=>{pressed?.removeAttribute('data-laban-pressed');pressed=null;};
 document.addEventListener('pointerdown',event=>{
   clearPress();const control=event.target.closest('button,a,summary');
-  if(event.button!==0||!control?.closest('.career-library,.stories-page,.advisor-page')||control.matches(':disabled,[aria-disabled="true"]'))return;
+  if(event.button!==0||!control?.closest('.career-library,.stories-page,.advisor-page,.hero-art')||control.matches(':disabled,[aria-disabled="true"]'))return;
   pressed=control;control.setAttribute('data-laban-pressed','');
 },{passive:true});
 for(const type of ['pointerup','pointercancel','scroll'])document.addEventListener(type,clearPress,{passive:true,capture:true});

@@ -370,3 +370,8 @@ Người dùng đã yêu cầu tạo Vercel Preview. Bản `bab8867` tại https
 ### Bee đã phát hành Production — 2026-11-02
 
 Theo quyền mới của người dùng, Promote Preview bab8867 đã tạo `dpl_DYibhD2PL1BfAEaGgAYFpmnWdUA5`, READY/Production, SHA bab8867 đầy đủ được xác minh qua Vercel/source107file và domain chính. HTTP/API công khai và Chrome mô phỏng6width trên web thật PASS; Guest QA cũ401 BLOCKED, không reset/thay identity; chưa LIVE Google/Member/DeepSeek hay điện thoại thật. Không push/merge main; main vẫn775019c, env/auth/config/domain/database/quota giữ nguyên. GitHub TrooliGM/quocan4 là URL cũ chuyển tới cùng repo TrooliGM/khkt (ID1407467933); project Vercel hiệnkhkt3/khkt, ID cũ không đổi. Rollback5kkYaL7L cònREADY. Chi tiết `docs/bee-production-release.md` và `.json`; không đồng nhất bằng chứng local với LIVE.
+
+
+### Nghiêng thẻ nghề Hero — 2026-11-02
+
+Người dùng xác nhận sửa3thẻ nghề quanh la bàn, đồng thời cho phép chỉnh vị trí tối thiểu trên mobile để tránh che la bàn. Đã thêm góc−5/+4/−3°, hover/focus PC, phản hồi chạm dùng pointer hiện có và reduced-motion; giữ kích thước/thông tin/chức năng, chỉ thêm khoảng trống và dịch vị trí cần thiết trên mobile. Chrome mô phỏng6width/3popup/ngăn tràn-chồng-che PASS,0JSerrors; chưa thiết bị thật hoặc Preview. Commit Hero riêng trên feat/bee-vtv-story-tabs-20261102; source VTV/tab dở giữ local, không gom. Hai VTV1 phát nhúng PASS, VTV24 STMVMqsehH8 cấm nhúng BLOCKED; chưa thay URL hoặc tạo Preview. Chi tiết docs/bee-hero-tilt-checkpoint.md; không push main/Production hoặc sửa dữ liệu.

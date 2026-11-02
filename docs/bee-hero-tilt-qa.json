@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "environment": "Chrome viewport/touch emulation; not physical phones",
+  "target": "Confirmed: three existing career cards around Hero compass; not the VTV section",
+  "widths": {
+    "320": {
+      "angles": [
+        "-5deg",
+        "4deg",
+        "-3deg"
+      ],
+      "card_dimensions_unchanged": true,
+      "nominal_geometry_unchanged": false,
+      "card_overlap": false,
+      "compass_center_uncovered": true,
+      "no_horizontal_overflow": true,
+      "full_compass_uncovered": true,
+      "touch_keeps_tilt_with_feedback": true,
+      "reduced_motion_static_tilt": true,
+      "all_three_original_career_popups": true
+    },
+    "360": {
+      "angles": [
+        "-5deg",
+        "4deg",
+        "-3deg"
+      ],
+      "card_dimensions_unchanged": true,
+      "nominal_geometry_unchanged": false,
+      "card_overlap": false,
+      "compass_center_uncovered": true,
+      "no_horizontal_overflow": true,
+      "full_compass_uncovered": true,
+      "touch_keeps_tilt_with_feedback": true,
+      "reduced_motion_static_tilt": true,
+      "all_three_original_career_popups": true
+    },
+    "390": {
+      "angles": [
+        "-5deg",
+        "4deg",
+        "-3deg"
+      ],
+      "card_dimensions_unchanged": true,
+      "nominal_geometry_unchanged": false,
+      "card_overlap": false,
+      "compass_center_uncovered": true,
+      "no_horizontal_overflow": true,
+      "full_compass_uncovered": true,
+      "touch_keeps_tilt_with_feedback": true,
+      "reduced_motion_static_tilt": true,
+      "all_three_original_career_popups": true
+    },
+    "412": {
+      "angles": [
+        "-5deg",
+        "4deg",
+        "-3deg"
+      ],
+      "card_dimensions_unchanged": true,
+      "nominal_geometry_unchanged": false,
+      "card_overlap": false,
+      "compass_center_uncovered": true,
+      "no_horizontal_overflow": true,
+      "full_compass_uncovered": true,
+      "touch_keeps_tilt_with_feedback": true,
+      "reduced_motion_static_tilt": true,
+      "all_three_original_career_popups": true
+    },
+    "1280": {
+      "angles": [
+        "-5deg",
+        "4deg",
+        "-3deg"
+      ],
+      "card_dimensions_unchanged": true,
+      "nominal_geometry_unchanged": true,
+      "card_overlap": false,
+      "compass_center_uncovered": true,
+      "no_horizontal_overflow": true,
+      "hover_and_keyboard_focus": true,
+      "reduced_motion_static_tilt": true,
+      "all_three_original_career_popups": true
+    },
+    "1440": {
+      "angles": [
+        "-5deg",
+        "4deg",
+        "-3deg"
+      ],
+      "card_dimensions_unchanged": true,
+      "nominal_geometry_unchanged": true,
+      "card_overlap": false,
+      "compass_center_uncovered": true,
+      "no_horizontal_overflow": true,
+      "hover_and_keyboard_focus": true,
+      "reduced_motion_static_tilt": true,
+      "all_three_original_career_popups": true
+    }
+  },
+  "js_errors": 0,
+  "base_commit": "027a9d66bfcdc97e3318e0f26f0c0b67868ec7da",
+  "runtime_files": [
+    "public/assets/home-premium.css",
+    "public/assets/interaction-motion.js"
+  ],
+  "mobile_reposition_approved": true,
+  "physical_devices_tested": false,
+  "deployed": false,
+  "other_work_in_progress_preserved": true
+}
