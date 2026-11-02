@@ -103,7 +103,7 @@ async def run(tab):
                 await b.shot(f'final-{kind}-{width}.png')
                 await b.click(f'{host} [data-mobile-group="{groups[2]["category_id"]}"]');await b.wait(f'document.querySelectorAll("{host} [data-mobile-career]").length>0');await b.shot(f'final-{kind}-selected-{width}.png')
             await b.call('Page.navigate',{'url':O+'/ai-career-advisor?conversation='+SID});await b.wait("document.querySelectorAll('.answer-more').length===1")
-            assert await b.evaluate("document.querySelector('.assistant-identity h1').innerText==='La Bàn AI'&&document.querySelector('#mobile-account').getBoundingClientRect().width>=44")
+            assert await b.evaluate("document.querySelector('.assistant-identity h1').innerText==='Bee AI'&&document.querySelector('#mobile-account').getBoundingClientRect().width>=44")
             assert await b.evaluate("(()=>{const keep=document.querySelector('#keep-conversation'),old=keep.hidden;keep.hidden=true;const visible=document.querySelector('#end-session').getClientRects().length>0;keep.hidden=old;return visible})()")
             await b.click('#open-sidebar')
             if width<=760:await b.click('#close-sidebar')

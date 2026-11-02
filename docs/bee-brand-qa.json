@@ -1,0 +1,351 @@
+{
+  "date": "2026-11-02",
+  "status": "PASS_WITH_LIMITATIONS",
+  "worktree": "D:\\khkt\\.claude\\worktrees\\bee-brand-20261102",
+  "branch": "feat/bee-brand-20261102",
+  "base_commit": "775019cf70c52fc5090a2eeedf142ebbfe82f4bb",
+  "commit_receipt": "Resolve final commit using git log -1; this report is included in that commit.",
+  "runtime_files": {
+    "index.html": {
+      "display_replacements": 10,
+      "before_sha256": "096ea226804f19dc6c044a018c255376bc4897a668f30c905aeb57c8dc44f521",
+      "metadata": true
+    },
+    "public/index.html": {
+      "display_replacements": 10,
+      "before_sha256": "096ea226804f19dc6c044a018c255376bc4897a668f30c905aeb57c8dc44f521",
+      "metadata": true
+    },
+    "chat.html": {
+      "display_replacements": 5,
+      "before_sha256": "cf08f2e7e3b3e5ad29f54fdffb31a3bd748d5121b3d851186462a68885f1d343",
+      "metadata": true
+    },
+    "public/chat.html": {
+      "display_replacements": 5,
+      "before_sha256": "cf08f2e7e3b3e5ad29f54fdffb31a3bd748d5121b3d851186462a68885f1d343",
+      "metadata": true
+    },
+    "stories.html": {
+      "display_replacements": 3,
+      "before_sha256": "b4b3578d072978283dda13acce11bc514ced668fd129c4402ae70b354a3391a5",
+      "metadata": true
+    },
+    "public/stories.html": {
+      "display_replacements": 3,
+      "before_sha256": "b4b3578d072978283dda13acce11bc514ced668fd129c4402ae70b354a3391a5",
+      "metadata": true
+    },
+    "stable-chat.html": {
+      "display_replacements": 6,
+      "before_sha256": "1a7a4e411a3566437af06e1ea058769725a29f31ed9d4a1b8f972d0d0bfd265f",
+      "metadata": true
+    },
+    "public/assets/app.js": {
+      "display_replacements": 1,
+      "before_sha256": "90da592379c069aafdbe4a759ca085da996ad7af037f2681ff9e3ed001be3d69",
+      "metadata": false
+    },
+    "public/assets/auth.js": {
+      "display_replacements": 1,
+      "before_sha256": "534113a75ec1988b85d2aaa3cf48dfab04e3314fbc826f111fbfe404013a540f",
+      "metadata": false
+    },
+    "public/assets/chat.js": {
+      "display_replacements": 4,
+      "before_sha256": "74211eb9a7d32dfcbe56d48a4bfe139a8b6d0248293fb0d472a8d00b50f26e69",
+      "metadata": false
+    },
+    "public/assets/stable-chat.js": {
+      "display_replacements": 4,
+      "before_sha256": "e5583508b96034550d83ddd864fa5d3b707c06a6796b6ea544e12ec4083cec30",
+      "metadata": false
+    },
+    "public/assets/navigation-actions.js": {
+      "display_replacements": 1,
+      "before_sha256": "3a2af4d78d5e6c71f3fbd8bdb0859eb7c279745097d2ecffc48bb70f74cf6779",
+      "metadata": false
+    },
+    "public/assets/stories.js": {
+      "display_replacements": 3,
+      "before_sha256": "b17927f73e0b8e22450a54c168352dcbe7d94f59e24fc93caf10b254f2fd6e32",
+      "metadata": false
+    },
+    "app.py": {
+      "display_replacements": 4,
+      "before_sha256": "0d13cbb14d9cf3d1a9330879f0149a92caf4b88c1ebb89dd1fa20d6cfeb45123",
+      "metadata": false
+    },
+    "advisor/protection.py": {
+      "display_replacements": 1,
+      "before_sha256": "bab3fccb2fcea031bcd3aeb8231aef0162745c0e04b41ab9f02843be6aeb166e",
+      "metadata": false
+    },
+    "advisor/prompt.txt": {
+      "display_replacements": 2,
+      "before_sha256": "1d7ca8b872e94133b56de38b850c29ee3929a5220af8e73dda4f9b286289fd62",
+      "metadata": false
+    },
+    "advisor/stable-prompt.txt": {
+      "display_replacements": 1,
+      "before_sha256": "c209c1fd9541d5ed88323fb5eee00fbd7a63184f4115fd53ffe20c8cb16efe6c",
+      "metadata": false
+    },
+    "advisor/graph.py": {
+      "display_replacements": 1,
+      "before_sha256": "1a29beb7db328e4fb9fb6c4f8379babf7307d545185ffe942e40abfdeeac8b90",
+      "metadata": false
+    },
+    "advisor/stable_graph.py": {
+      "display_replacements": 1,
+      "before_sha256": "414a1d06815bf0aeb3b3edefdf5494d19612b5f8c29e92eb86dd8a45b9377550",
+      "metadata": false
+    }
+  },
+  "unit_tests": {
+    "command": "python -m unittest discover -s tests -p test_bee_brand.py",
+    "passed": 5,
+    "failed": 0,
+    "live_providers": false
+  },
+  "javascript_tests": {
+    "command": "node --test tests/chat21.test.mjs tests/stories2.test.mjs",
+    "passed": 11,
+    "failed": 0
+  },
+  "branding_browser": {
+    "status": "PASS",
+    "environment": "Chrome desktop/mobile emulation; not physical devices",
+    "auth_chat": "loopback-only fixtures; no live providers",
+    "career_data": "real local catalog",
+    "widths": {
+      "320": {
+        "registration_email_google_account_flows_fixture": "PASS",
+        "home_footer_generic_compass_metadata": "PASS",
+        "navbar_career_groups_full_popup": "PASS",
+        "stories_video_tabs_attribution_history_metadata": "PASS",
+        "empty_chat_welcome_bee_ai": "PASS",
+        "bee_ai_history_content_draft_reload_send_fixture": "PASS",
+        "guest_api_8_limit_not_reset_fixture": "PASS"
+      },
+      "360": {
+        "registration_email_google_account_flows_fixture": "PASS",
+        "home_footer_generic_compass_metadata": "PASS",
+        "navbar_career_groups_full_popup": "PASS",
+        "stories_video_tabs_attribution_history_metadata": "PASS",
+        "empty_chat_welcome_bee_ai": "PASS",
+        "bee_ai_history_content_draft_reload_send_fixture": "PASS",
+        "guest_api_8_limit_not_reset_fixture": "PASS"
+      },
+      "390": {
+        "registration_email_google_account_flows_fixture": "PASS",
+        "home_footer_generic_compass_metadata": "PASS",
+        "navbar_career_groups_full_popup": "PASS",
+        "stories_video_tabs_attribution_history_metadata": "PASS",
+        "empty_chat_welcome_bee_ai": "PASS",
+        "bee_ai_history_content_draft_reload_send_fixture": "PASS",
+        "guest_api_8_limit_not_reset_fixture": "PASS"
+      },
+      "412": {
+        "registration_email_google_account_flows_fixture": "PASS",
+        "home_footer_generic_compass_metadata": "PASS",
+        "navbar_career_groups_full_popup": "PASS",
+        "stories_video_tabs_attribution_history_metadata": "PASS",
+        "empty_chat_welcome_bee_ai": "PASS",
+        "bee_ai_history_content_draft_reload_send_fixture": "PASS",
+        "guest_api_8_limit_not_reset_fixture": "PASS"
+      },
+      "1280": {
+        "registration_email_google_account_flows_fixture": "PASS",
+        "home_footer_generic_compass_metadata": "PASS",
+        "navbar_career_groups_full_popup": "PASS",
+        "stories_video_tabs_attribution_history_metadata": "PASS",
+        "empty_chat_welcome_bee_ai": "PASS",
+        "bee_ai_history_content_draft_reload_send_fixture": "PASS",
+        "guest_api_8_limit_not_reset_fixture": "PASS"
+      },
+      "1440": {
+        "registration_email_google_account_flows_fixture": "PASS",
+        "home_footer_generic_compass_metadata": "PASS",
+        "navbar_career_groups_full_popup": "PASS",
+        "stories_video_tabs_attribution_history_metadata": "PASS",
+        "empty_chat_welcome_bee_ai": "PASS",
+        "bee_ai_history_content_draft_reload_send_fixture": "PASS",
+        "guest_api_8_limit_not_reset_fixture": "PASS"
+      }
+    },
+    "js_errors": 0
+  },
+  "existing_layout_regression": {
+    "environment": "desktop Chrome emulating mobile; NOT physical phones",
+    "chat_auth_model_mic": "CDP fixtures on loopback ONLY; not deployed",
+    "career_data": "real local API/catalog",
+    "widths": {
+      "320": {
+        "careers_all_groups_200_cards_pinned_return": true,
+        "careers_back_forward": true,
+        "careers_search": true,
+        "stories_all_groups_200_cards_pinned_return": true,
+        "stories_back_forward": true,
+        "stories_search": true,
+        "video_comic_reader": true,
+        "chat_disclosures_sources_conclusion_scroll_content": true,
+        "keyboard_viewport_simulation": true,
+        "draft_reload": true,
+        "mic_simulation_no_auto_send": true,
+        "send_simulation": true,
+        "survey_navigation_back_reload": true
+      },
+      "360": {
+        "careers_all_groups_200_cards_pinned_return": true,
+        "careers_back_forward": true,
+        "careers_search": true,
+        "stories_all_groups_200_cards_pinned_return": true,
+        "stories_back_forward": true,
+        "stories_search": true,
+        "video_comic_reader": true,
+        "chat_disclosures_sources_conclusion_scroll_content": true,
+        "keyboard_viewport_simulation": true,
+        "draft_reload": true,
+        "mic_simulation_no_auto_send": true,
+        "send_simulation": true,
+        "survey_navigation_back_reload": true
+      },
+      "390": {
+        "careers_all_groups_200_cards_pinned_return": true,
+        "careers_back_forward": true,
+        "careers_search": true,
+        "stories_all_groups_200_cards_pinned_return": true,
+        "stories_back_forward": true,
+        "stories_search": true,
+        "video_comic_reader": true,
+        "chat_disclosures_sources_conclusion_scroll_content": true,
+        "keyboard_viewport_simulation": true,
+        "draft_reload": true,
+        "mic_simulation_no_auto_send": true,
+        "send_simulation": true,
+        "survey_navigation_back_reload": true
+      },
+      "412": {
+        "careers_all_groups_200_cards_pinned_return": true,
+        "careers_back_forward": true,
+        "careers_search": true,
+        "stories_all_groups_200_cards_pinned_return": true,
+        "stories_back_forward": true,
+        "stories_search": true,
+        "video_comic_reader": true,
+        "chat_disclosures_sources_conclusion_scroll_content": true,
+        "keyboard_viewport_simulation": true,
+        "draft_reload": true,
+        "mic_simulation_no_auto_send": true,
+        "send_simulation": true,
+        "survey_navigation_back_reload": true
+      },
+      "1280": {
+        "careers_all_groups_200_cards_pinned_return": true,
+        "careers_back_forward": true,
+        "careers_search": true,
+        "stories_all_groups_200_cards_pinned_return": true,
+        "stories_back_forward": true,
+        "stories_search": true,
+        "video_comic_reader": true,
+        "chat_disclosures_sources_conclusion_scroll_content": true,
+        "draft_reload": true,
+        "mic_simulation_no_auto_send": true,
+        "send_simulation": true,
+        "survey_navigation_back_reload": true
+      },
+      "1440": {
+        "careers_all_groups_200_cards_pinned_return": true,
+        "careers_back_forward": true,
+        "careers_search": true,
+        "stories_all_groups_200_cards_pinned_return": true,
+        "stories_back_forward": true,
+        "stories_search": true,
+        "video_comic_reader": true,
+        "chat_disclosures_sources_conclusion_scroll_content": true,
+        "draft_reload": true,
+        "mic_simulation_no_auto_send": true,
+        "send_simulation": true,
+        "survey_navigation_back_reload": true
+      }
+    },
+    "status": "PASS",
+    "friendly_error_and_retry_same_request_id": true,
+    "guest_quota_uses_api_fixture_values_six_widths": true,
+    "desktop_shared_grid_and_compact_header": true,
+    "retained_member_controls_visible_six_widths": true,
+    "js_errors": 0
+  },
+  "existing_motion_regression": {
+    "status": "PASS",
+    "environment": "Chrome desktop/mobile emulation; no physical phone",
+    "checks": {
+      "home_unchanged_320": true,
+      "rapid_group_return_320": true,
+      "keyboard_and_pointer_or_touch_320": true,
+      "rapid_disclosure_keyboard_content_scroll_reduced_motion_320": true,
+      "home_unchanged_360": true,
+      "rapid_group_return_360": true,
+      "keyboard_and_pointer_or_touch_360": true,
+      "rapid_disclosure_keyboard_content_scroll_reduced_motion_360": true,
+      "home_unchanged_390": true,
+      "rapid_group_return_390": true,
+      "keyboard_and_pointer_or_touch_390": true,
+      "rapid_disclosure_keyboard_content_scroll_reduced_motion_390": true,
+      "home_unchanged_412": true,
+      "rapid_group_return_412": true,
+      "keyboard_and_pointer_or_touch_412": true,
+      "rapid_disclosure_keyboard_content_scroll_reduced_motion_412": true,
+      "home_unchanged_1280": true,
+      "keyboard_and_pointer_or_touch_1280": true,
+      "rapid_disclosure_keyboard_content_scroll_reduced_motion_1280": true,
+      "home_unchanged_1440": true,
+      "keyboard_and_pointer_or_touch_1440": true,
+      "rapid_disclosure_keyboard_content_scroll_reduced_motion_1440": true
+    },
+    "js_errors": 0
+  },
+  "limits": {
+    "real_google_firebase_deepseek_neon": "NOT_TESTED; auth/chat are loopback-only fixtures",
+    "physical_mobile_microphone_keyboard": "NOT_TESTED; browser emulation only",
+    "video_playback": "NOT_REPEATED; player/catalog URLs and video content are unchanged",
+    "deployment": "NONE; local branch commit only"
+  },
+  "preserved": {
+    "previous_worktrees": {
+      "D:/khkt": {
+        "head": "99ace5f5e6b4a4ae69362350aa8c7aab49f2b1b3",
+        "head_branch_status_diff_unchanged": true
+      },
+      "D:/khkt/.claude/worktrees/ui-ux-optimization-20261031": {
+        "head": "775019cf70c52fc5090a2eeedf142ebbfe82f4bb",
+        "head_branch_status_diff_unchanged": true
+      }
+    },
+    "historical_documents": {
+      "docs/project-memory.md": {
+        "historical_bytes_preserved": 74925,
+        "historical_sha256": "178c13cc96db0ea07393bafd72e107dcfa4bd2f78a72b062d455e724cf5f1ea8",
+        "only_appended_new_milestone": true
+      },
+      "docs/decisions.md": {
+        "historical_bytes_preserved": 50332,
+        "historical_sha256": "60da8ef2986c42724489d979a285fbf584be17853aef179039e800f3cc12665e",
+        "only_appended_new_milestone": true
+      }
+    },
+    "css_svg_catalog_database_env_vercel_firebase_modules": "No changes relative to base",
+    "stored_messages_titles_and_original_story_api_note": "Not rewritten; historical brand text deliberately preserved",
+    "ordinary_compass_noun": "Preserved in homepage copy",
+    "technical_ids_routes_cookies_storage_events_tool_names": "Unchanged",
+    "quota_limit": 8,
+    "careers": 200,
+    "videos": 200,
+    "stories": 200,
+    "favicon": "Existing abstract compass SVG; no replacement artwork",
+    "pwa_manifest_service_worker": "Not present in tracked website; none introduced",
+    "origin": "https://github.com/TrooliGM/quocan4.git",
+    "origin_note": "Existing TrooliGM/quocan4 differs from task reference TrooliGM/khkt; not changed"
+  }
+}

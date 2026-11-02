@@ -25,7 +25,7 @@ $('#ai-form').addEventListener('submit', async (event) => {
   const question = $('#ai-question').value.trim();
   const answer = $('#ai-answer');
   if (question.length < 3) { answer.textContent = 'Bạn nhập câu hỏi ít nhất 3 ký tự nhé.'; return; }
-  $('#ai-submit').disabled = true; $('#ai-submit').textContent = 'Đang suy nghĩ…'; answer.classList.remove('error'); answer.textContent = 'La Bàn đang tìm một gợi ý cho bạn…';
+  $('#ai-submit').disabled = true; $('#ai-submit').textContent = 'Đang suy nghĩ…'; answer.classList.remove('error'); answer.textContent = 'Bee AI đang tìm một gợi ý cho bạn…';
   try {
     if (pendingAdvice?.question !== question) pendingAdvice = {question,request_id:crypto.randomUUID()};
     const {aiHeaders} = await import('./ai-access.js');

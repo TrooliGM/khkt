@@ -353,3 +353,10 @@ Người dùngđãduyệtmain:falsevàtiếptụctíchhợp. Worktree/branchriê
 
 ### Lưu tài liệu lên GitHub sau phát hành
 Đã xác minh mã nguồn mới hơn nằm trên origin/main ở 88d8fd9. Ba tài liệu phát hành/ghi nhớ còn local được chuẩn bị ở nhánh docs/task44-production-release từ origin/main để lưu theo yêu cầu mới; không gom các thay đổi cũ ở checkout D:/khkt hoặc các worktree khác. Không merge, sửa dữ liệu hay deploy. Kết quả push được xác minh riêng sau commit.
+
+
+## Đổi thương hiệu Bee — đã thực hiện local 2026-11-02
+
+- Tên chính thức Bee – La Bàn Hướng Nghiệp; tên ngắn Bee; trợ lý Bee AI; title Bee | La Bàn Hướng Nghiệp. Nhánh `feat/bee-brand-20261102` tại `D:/khkt/.claude/worktrees/bee-brand-20261102`, nền UI775019c; giữ nguyên các worktree/local cũ.
+- Đồng bộ chữ UI/metadata và danh tính trợ lý trong prompt; giữ nội dung lịch sử/data/200 nghề-video-truyện, định danh kỹ thuật, route/domain/cấu hình/AI/auth/Neon/quota8. Logo/fav la bàn trừu tượng và CSS giữ nguyên; không tự tạo logo ong. Không sửa các mốc ghi chép cũ.
+- Python5/5, Node11/11 và Chrome mô phỏng6width/luồng UI bằng fixture, giữ lịch sử/nháp/hiệu ứng PASS. Chưa LIVE provider hoặc thiết bị thật, chưa push/deploy. Báo cáo đầy đủ `docs/bee-brand-checkpoint.md` và `docs/bee-brand-qa.json`. Remote local vẫnTrooliGM/quocan4, chỉ ghi nhận lệch tham chiếuTrooliGM/khkt, không đổi cấu hình.

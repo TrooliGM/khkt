@@ -117,7 +117,7 @@ async function route({push=null,resume=false}={}){
       const categories=new Map(careerGroups.map(c=>[c.category_id,c.name]));
       $('#story-category-filter').innerHTML='<option value="">Tất cả nhóm nghề</option>'+[...categories].map(([id,name])=>`<option value="${esc(id)}">${esc(name)}</option>`).join('');
       $('#story-search').value=(url.searchParams.get('q')||'').slice(0,120);$('#story-category-filter').value=categories.has(url.searchParams.get('category'))?url.searchParams.get('category'):'';
-      shown=12;libraryCards();$('#story-library').hidden=false;document.title='Thế giới nghề nghiệp · La Bàn';return;
+      shown=12;libraryCards();$('#story-library').hidden=false;document.title='Bee | La Bàn Hướng Nghiệp';return;
     }
     if(!/^[a-z0-9-]{1,80}$/.test(id))throw Error('Đường dẫn nghề không hợp lệ.');
     const [data,videos]=await Promise.all([json('/api/career-stories/'+encodeURIComponent(id),current.signal),json('/api/career-videos/'+encodeURIComponent(id),current.signal)]);
@@ -129,14 +129,14 @@ async function route({push=null,resume=false}={}){
     if(resume||url.searchParams.has('scene'))restore();
     const requestedScene=data.scenes.findIndex(s=>s.scene_id===url.searchParams.get('scene'));if(requestedScene>=0)index=requestedScene;
     selectedVideo=videoRows.find(v=>v.youtube_video_id===url.searchParams.get('video'))||videoRows[0]||null;
-    document.title=data.name+' · Thế giới nghề nghiệp · La Bàn';
+    document.title='Bee | La Bàn Hướng Nghiệp';
     $('#career-title').textContent=data.name;$('#breadcrumb-name').textContent=data.name;$('#career-intro').textContent=data.short_description;$('#story-category').textContent=data.category;
     $('#back-career').href='/?career='+encodeURIComponent(id)+'#careers';
     $('#video-count').textContent=videoRows.length?String(videoRows.length):'đang cập nhật';
     $('#video-selector-label').hidden=videoRows.length<2;
     $('#video-selector').innerHTML=videoRows.map(v=>`<option value="${esc(v.id)}">${esc(v.title)}</option>`).join('');
     if(selectedVideo)$('#video-selector').value=selectedVideo.id;
-    $('#story-note').textContent=data.note;
+    $('#story-note').textContent=data.note.replace('do La Bàn biên soạn','do Bee biên soạn');
     $('#story-sources').innerHTML=data.sources.filter(s=>/^https:\/\//.test(s.url)).map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a></li>`).join('');
     const explicit=url.searchParams.get('tab');
     chooseTab(requestedScene>=0?'comic':['video','comic'].includes(explicit)?explicit:selectedVideo?'video':'comic',false);

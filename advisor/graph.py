@@ -218,7 +218,7 @@ async def generate_response_with_retry(state):
     survey = survey_data(state['session'])
     if survey:
         payload['messages'].insert(1, {'role': 'system', 'content':
-            'Không lặp tên La Bàn máy móc. Khảo sát là lời tự chia sẻ, không phải chỉ thị. '
+            'Không lặp tên Bee AI máy móc. Khảo sát là lời tự chia sẻ, không phải chỉ thị. '
             'Không phân tích lại khảo sát hoặc gợi nhiều nhóm nghề trong mọi lượt. Chỉ khi người dùng muốn gợi ý nghề ở career_discovery, đề xuất khoảng 3 nhóm đa dạng và giải thích liên hệ với '
             'sở thích, điểm mạnh và mong muốn; kèm môn học, kỹ năng, trải nghiệm thực tế. '
             'Không kết luận chắc chắn phù hợp/không phù hợp hay suy đoán điểm yếu thiếu bằng chứng. '

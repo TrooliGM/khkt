@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
   <meta name="theme-color" content="#f7f6f0"><meta name="robots" content="noindex">
-  <title>Trợ lý hướng nghiệp · La Bàn</title>
+  <title>Bee | La Bàn Hướng Nghiệp</title>
   <link rel="icon" href="/assets/compass.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -12,6 +12,15 @@
   <script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/dompurify@3.3.0/dist/purify.min.js" defer></script>
   <script src="/assets/chat.js?v=chat-without-profile-1" type="module"></script>
+  <meta name="description" content="Bee – La Bàn Hướng Nghiệp – Đồng hành chọn nghề cho học sinh THCS và THPT.">
+  <meta name="application-name" content="Bee – La Bàn Hướng Nghiệp">
+  <meta property="og:site_name" content="Bee – La Bàn Hướng Nghiệp">
+  <meta property="og:title" content="Bee | La Bàn Hướng Nghiệp">
+  <meta property="og:description" content="Bee – La Bàn Hướng Nghiệp – Đồng hành chọn nghề cho học sinh THCS và THPT.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Bee | La Bàn Hướng Nghiệp">
+  <meta name="twitter:description" content="Bee – La Bàn Hướng Nghiệp – Đồng hành chọn nghề cho học sinh THCS và THPT.">
 </head>
 <body class="advisor-page" data-ui-version="premium-20261019-2">
 <a class="skip-link" href="#message-input">Đến ô nhập tin nhắn</a>
@@ -19,7 +28,7 @@
 <div id="chat-app" class="chat-shell" hidden>
   <button id="drawer-backdrop" class="drawer-backdrop" aria-label="Đóng lịch sử" hidden></button>
   <aside class="chat-sidebar" id="chat-sidebar" aria-label="Cuộc trò chuyện của bạn">
-    <div class="sidebar-brand"><a href="/" class="brand"><img src="/assets/compass.svg" width="36" height="36" alt=""><span>la bàn<span class="brand-dot">.</span></span></a><button id="close-sidebar" class="icon-button mobile-only" aria-label="Đóng lịch sử"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <div class="sidebar-brand"><a href="/" class="brand" aria-label="Bee – La Bàn Hướng Nghiệp"><img src="/assets/compass.svg" width="36" height="36" alt=""><span>Bee<span class="brand-dot">.</span></span></a><button id="close-sidebar" class="icon-button mobile-only" aria-label="Đóng lịch sử"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
     <p class="sidebar-caption">MỘT GÓC ĐỂ HIỂU MÌNH</p>
     <button id="new-chat" class="btn btn-ink new-chat"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Cuộc trò chuyện mới</button>
     <label class="history-search"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="history-search" type="search" placeholder="Tìm cuộc trò chuyện…" maxlength="80" aria-label="Tìm cuộc trò chuyện"></label>
@@ -35,7 +44,7 @@
     <header class="chat-header">
       <button id="open-sidebar" class="icon-button mobile-only" aria-expanded="false" aria-controls="chat-sidebar" aria-label="Mở lịch sử"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></svg></button>
       <img class="assistant-avatar header-avatar" src="/assets/compass.svg" width="43" height="43" alt="">
-      <div class="assistant-identity"><h1><span class="desktop-chat-label">Trợ lý hướng nghiệp <span class="private-badge">1:1</span></span><span class="mobile-chat-label">La Bàn AI</span></h1><p><span class="desktop-chat-label">Đồng hành cùng bạn khám phá nghề nghiệp</span><span class="mobile-chat-label">Đồng hành chọn nghề</span></p></div>
+      <div class="assistant-identity"><h1><span class="desktop-chat-label">Bee AI <span class="private-badge">1:1</span></span><span class="mobile-chat-label">Bee AI</span></h1><p><span class="desktop-chat-label">Đồng hành cùng bạn khám phá nghề nghiệp</span><span class="mobile-chat-label">Đồng hành chọn nghề</span></p></div>
       <button id="mobile-account" class="icon-button mobile-account" type="button" aria-label="Tài khoản"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="9" r="3"/><path d="M6 19v-2a6 6 0 0 1 12 0v2"/></svg></button>
     </header>
     <div class="conversation-controls"><div class="header-actions"><span id="connection-status" class="connection-status" role="status">Đang kết nối</span><button id="end-session" class="end-session" title="Trở về màn hình bắt đầu">Kết thúc</button></div><button id="keep-conversation" type="button" class="text-link" hidden>Lưu hội thoại vào tài khoản</button></div>
@@ -45,8 +54,8 @@
       <div id="welcome" class="welcome-screen">
         <div class="welcome-intro">
         <div class="welcome-art" aria-hidden="true"><span class="orbit-dash"></span><span class="art-star star-one">✦</span><img src="/assets/compass.svg" width="90" height="90" alt=""><span class="art-star star-two">✳</span><span class="art-note">từng bước, theo cách của bạn</span></div>
-        <p class="eyebrow">CHÀO BẠN, MÌNH LÀ LA BÀN</p>
-        <h2>Cùng La Bàn khám phá<br>tương lai <span>của bạn.</span></h2>
+        <p class="eyebrow">CHÀO BẠN, MÌNH LÀ BEE AI</p>
+        <h2>Cùng Bee AI khám phá<br>tương lai <span>của bạn.</span></h2>
         <p class="welcome-description">Mỗi người đều có những khả năng riêng. Hãy kể cho mình nghe về bạn để chúng ta cùng tìm hiểu những nghề nghiệp thú vị nhé!</p>
         </div>
         <div class="starter-grid">

@@ -249,7 +249,7 @@ function messageRow(message) {
     const image = document.createElement('img'); image.src = '/assets/compass.svg'; image.alt = ''; image.className = 'assistant-avatar'; row.append(image);
   }
   const body = document.createElement('div'); body.className = 'message-body';
-  const label = document.createElement('span'); label.className = 'message-label'; label.textContent = message.role === 'assistant' ? `La Bàn AI${message.mode === 'demo' ? ' · Trả lời mẫu' : ''}` : 'Bạn';
+  const label = document.createElement('span'); label.className = 'message-label'; label.textContent = message.role === 'assistant' ? `Bee AI${message.mode === 'demo' ? ' · Trả lời mẫu' : ''}` : 'Bạn';
   const bubble = document.createElement('div'); bubble.className = 'message-bubble';
   if (message.role === 'assistant') markdown(bubble, message.content);
   else bubble.textContent = message.request_id === active?.messages?.[0]?.survey?.analysis_request_id
@@ -335,7 +335,7 @@ async function loadSession(id) {
   if (!user || (!user.server_guest && auth?.currentUser?.uid!==user.uid)) {
     const target=loginURL();persistJourney();clearPrivateUI();location.replace(target);return;
   }
-  if (busy && phase!=='loading') return notice('Đợi La Bàn trả lời xong rồi mở cuộc trò chuyện khác nhé.');
+  if (busy && phase!=='loading') return notice('Đợi Bee AI trả lời xong rồi mở cuộc trò chuyện khác nhé.');
   if(loadingSession===id)return;
   cancelMic(); persistJourney();
   navigationAbort?.abort();const ticket=++navigation;
@@ -361,7 +361,7 @@ async function loadSession(id) {
   finally { if(ticket===navigation && epoch===identityEpoch){busy = false;phase='idle';loadingSession=null;navigationAbort=null;updateControls();} }
 }
 function freshChat() {
-  if (busy && phase!=='loading') return notice('Đợi La Bàn trả lời xong rồi bắt đầu cuộc trò chuyện mới nhé.');
+  if (busy && phase!=='loading') return notice('Đợi Bee AI trả lời xong rồi bắt đầu cuộc trò chuyện mới nhé.');
   persistJourney();navigation++;navigationAbort?.abort();navigationAbort=null;loadingSession=null;selectedSession=null;busy=false;phase='idle';
   cancelMic();
   active = null; entryContext = null; pending = null; rememberActive();
@@ -596,7 +596,7 @@ async function initialize() {
     $('#microphone').title = micMode === 'google' ? 'Nói tiếng Việt bằng Google Speech-to-Text; tự dừng sau 3 giây im lặng'
       : micMode === 'browser' ? 'Nói tiếng Việt bằng nhận diện của trình duyệt; tự dừng sau 3 giây im lặng' : 'Mic cần Chrome trên localhost hoặc HTTPS.';
     $('#user-name').textContent = config.is_guest ? 'Khách dùng thử' : user.displayName || 'Bạn';
-    $('#account-caption').textContent = config.is_guest ? 'Khám phá cùng La Bàn' : 'Tài khoản của bạn';
+    $('#account-caption').textContent = config.is_guest ? 'Khám phá cùng Bee' : 'Tài khoản của bạn';
     $('#user-initial').textContent = config.is_guest ? 'K' : [...(user.displayName || 'Bạn')][0].toLocaleUpperCase('vi');
     const banner = [];
     if (config.mode === 'demo') banner.push('BẢN DEMO · Câu trả lời mẫu để thử giao diện. Chưa kết nối DeepSeek và chưa phân tích năng lực.');

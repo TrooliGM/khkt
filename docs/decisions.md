@@ -277,3 +277,9 @@ Người dùng cho phép riêng Production SHA 3b2f704, tạo --prod --skip-doma
 
 ### Lưu GitHub sau phát hành — quyền đã xác nhận
 Người dùng yêu cầu lưu dự án lên GitHub. Đã xác minh origin/main có commit mới hơn 88d8fd9; không ghi đè hoặc lùi main về bản 3b2f704 đã phát hành. Lưu ba tài liệu còn lại bằng nhánh docs/task44-production-release từ origin/main, không đụng các worktree phát triển dở, không merge hoặc deploy. Báo cáo phát hành ghi nhận thời điểm kiểm tra 3b2f704; không coi commit 88d8fd9 là đã deploy.
+
+
+## Thương hiệu Bee — đã xác nhận 2026-11-02
+
+- Người dùng chốt Bee – La Bàn Hướng Nghiệp / Bee / Bee AI và browser title Bee | La Bàn Hướng Nghiệp. Được commit riêng trên nhánh an toàn; không push main hoặc deploy Production. Lượt này chỉ đổi tên hiển thị/metadata/danh tính trợ lý và kiểm thử, chưa triển khai Preview hay Production.
+- Giữ UI/UX đã hoàn thiện, logo/fav trừu tượng hiện có, CSS/màu, toàn bộ lịch sử/dữ liệu, định danh kỹ thuật/domain/route/backend/quota8. Lịch sử có tên La Bàn không bị sửa; nghĩa thường của la bàn và xuất xứ nguyên bản được giữ. Không tạo logo mới chưa duyệt, không chạy migration/reset hoặc khôi phục Hồ sơ. Chi tiết `docs/bee-brand-checkpoint.md`.

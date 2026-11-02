@@ -28,7 +28,7 @@ from advisor.routes import require_user
 from advisor.protection import server_guest
 from advisor.legacy_ai import run_legacy
 
-app = FastAPI(title="La Bàn — KHKT 2027", version="0.1.0")
+app = FastAPI(title="Bee | La Bàn Hướng Nghiệp", version="0.1.0")
 @app.middleware('http')
 async def request_performance(request, call_next):
     from advisor.performance import current, RequestPerformance, measure
@@ -76,8 +76,8 @@ def html_page(filename):
         except (OSError, UnicodeError):
             continue
     logger.error('html_page_unavailable page=%s', filename)
-    return HTMLResponse('<!doctype html><html lang="vi"><meta charset="utf-8"><title>La Bàn</title>'
-                        '<h1>La Bàn đang được cập nhật</h1><p>Chưa tải được trang này. Bạn thử lại sau nhé.</p>'
+    return HTMLResponse('<!doctype html><html lang="vi"><meta charset="utf-8"><title>Bee | La Bàn Hướng Nghiệp</title>'
+                        '<h1>Bee đang được cập nhật</h1><p>Chưa tải được trang này. Bạn thử lại sau nhé.</p>'
                         '<a href="/">Về trang chủ</a></html>', status_code=503,
                         headers={'Cache-Control': 'no-store', 'Retry-After': '30'})
 
@@ -214,7 +214,7 @@ async def ask_about_story(career_id: str, payload: StoryQuestion, response: Resp
     if payload.scene_index >= len(story["scenes"]):
         raise HTTPException(422, "Cảnh truyện không hợp lệ.")
     if not os.getenv("DEEPSEEK_API_KEY", "").strip():
-        raise HTTPException(503, "La Bàn AI chưa được cấu hình. Bạn vẫn có thể xem truyện và thử các tình huống.")
+        raise HTTPException(503, "Bee AI chưa được cấu hình. Bạn vẫn có thể xem truyện và thử các tình huống.")
     from story_ai import story_graph
     try:
         async with asyncio.timeout(30):

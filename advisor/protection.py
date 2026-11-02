@@ -59,7 +59,7 @@ def same_origin(request):
     # A browser's Origin cannot be supplied by script. Never use X-Forwarded-Host.
     expected = os.getenv('AI_PUBLIC_ORIGIN', '').rstrip('/') or str(request.base_url).rstrip('/')
     if request.headers.get('sec-fetch-site') == 'cross-site' or (origin and origin != expected):
-        raise HTTPException(403, 'Yêu cầu phải xuất phát từ website La Bàn.')
+        raise HTTPException(403, 'Yêu cầu phải xuất phát từ website Bee.')
     parsed = urlsplit(expected)
     if parsed.scheme not in ('http', 'https') or not parsed.netloc:
         raise StorageConfigurationError('Cấu hình origin AI không hợp lệ.')

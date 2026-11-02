@@ -19,7 +19,7 @@ export function navigationPath(kind,id) {
 }
 export function navigationButtons(items,beforeOpen=()=>{}) {
   if(!Array.isArray(items))return null;
-  const group=document.createElement('nav');group.className='career-navigation';group.setAttribute('aria-label','Khám phá tiếp trong La Bàn');
+  const group=document.createElement('nav');group.className='career-navigation';group.setAttribute('aria-label','Khám phá tiếp trong Bee');
   const seen=new Set();
   for(const item of items.slice(0,4)){
     if(!item||typeof item.label!=='string'||item.label.length>180)continue;

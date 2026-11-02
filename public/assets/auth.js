@@ -65,7 +65,7 @@ function setMode(value) {
   select('#auth-confirm-password').required = register;
   select('#auth-confirm-password').value = '';
   select('#auth-title').textContent = register ? 'Bắt đầu hành trình của bạn.' : 'Mừng bạn trở lại!';
-  select('#auth-subtitle').textContent = register ? 'Tạo tài khoản để cùng La Bàn khám phá tương lai.' : 'Đăng nhập để có một góc khám phá của riêng mình.';
+  select('#auth-subtitle').textContent = register ? 'Tạo tài khoản để cùng Bee khám phá tương lai.' : 'Đăng nhập để có một góc khám phá của riêng mình.';
   select('#auth-password').autocomplete = register ? 'new-password' : 'current-password';
   select('#password-hint').hidden = !register;
   select('#forgot-password').hidden = register;
