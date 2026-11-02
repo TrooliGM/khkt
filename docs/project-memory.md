@@ -360,3 +360,8 @@ Người dùngđãduyệtmain:falsevàtiếptụctíchhợp. Worktree/branchriê
 - Tên chính thức Bee – La Bàn Hướng Nghiệp; tên ngắn Bee; trợ lý Bee AI; title Bee | La Bàn Hướng Nghiệp. Nhánh `feat/bee-brand-20261102` tại `D:/khkt/.claude/worktrees/bee-brand-20261102`, nền UI775019c; giữ nguyên các worktree/local cũ.
 - Đồng bộ chữ UI/metadata và danh tính trợ lý trong prompt; giữ nội dung lịch sử/data/200 nghề-video-truyện, định danh kỹ thuật, route/domain/cấu hình/AI/auth/Neon/quota8. Logo/fav la bàn trừu tượng và CSS giữ nguyên; không tự tạo logo ong. Không sửa các mốc ghi chép cũ.
 - Python5/5, Node11/11 và Chrome mô phỏng6width/luồng UI bằng fixture, giữ lịch sử/nháp/hiệu ứng PASS. Chưa LIVE provider hoặc thiết bị thật, chưa push/deploy. Báo cáo đầy đủ `docs/bee-brand-checkpoint.md` và `docs/bee-brand-qa.json`. Remote local vẫnTrooliGM/quocan4, chỉ ghi nhận lệch tham chiếuTrooliGM/khkt, không đổi cấu hình.
+
+
+### Preview thương hiệu Bee — đã tạo 2026-11-02
+
+Người dùng đã yêu cầu tạo Vercel Preview. Bản `bab8867` tại https://khkt-a8ho8bogo-khkt3.vercel.app, deployment `dpl_9nUF8X4Zvc8iWZoQ5KvtHJsgyb1Y` READY/target null; 107 file source đã đối chiếu khớp. Project hiện tại `khkt3/khkt` giữ nguyên ID/cấu hình/env, kế thừa cấu hình Preview đầy đủ qua deploymentId. Production `dpl_5kkYaL7LTVqstUBD5Zd9panxmFJh` không đổi. URL yêu cầu Vercel Authentication; smoke runtime trên URL mới BLOCKED, không tự tắt bảo vệ/tạo bypass hoặc gọi AI/reset quota. Không push/merge main, migration hoặc Production deploy. Chi tiết `docs/bee-brand-checkpoint.md` và `docs/bee-preview-deployment.json`.

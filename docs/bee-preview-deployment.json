@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-02",
+  "status": "READY_WITH_RUNTIME_VERIFICATION_BLOCKED",
+  "url": "https://khkt-a8ho8bogo-khkt3.vercel.app",
+  "deployment_id": "dpl_9nUF8X4Zvc8iWZoQ5KvtHJsgyb1Y",
+  "source_sha": "bab8867c27b151c4965b9678f0727dc87cc4bb06",
+  "ref": "preview/bee-brand",
+  "target": null,
+  "readyState": "READY",
+  "git_dirty": "0",
+  "project_id": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+  "project_name": "khkt",
+  "source_verification": {
+    "expected_files": 107,
+    "remote_source_files": 107,
+    "missing": [],
+    "sha1_mismatches": []
+  },
+  "inherited_preview_config_from": "dpl_EVzJzsAG9SZnV4Nx3omtUecyV5WY",
+  "configuration_reuse": "Vercel redeploy deploymentId with new source files; no project settings or env writes",
+  "runtime_url_smoke": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION",
+  "new_live_ai_auth_database_checks": "NOT_PERFORMED",
+  "existing_local_browser_checks": "Inherited six-width local QA; not new Preview evidence",
+  "production_unchanged": true,
+  "project_configuration_env_fingerprint_unchanged": true,
+  "production_deployment_id": "dpl_5kkYaL7LTVqstUBD5Zd9panxmFJh",
+  "production_domain": "labanhuongnghiep.vercel.app",
+  "git_push": false,
+  "migration_or_quota_reset": false
+}
