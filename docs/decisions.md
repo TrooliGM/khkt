@@ -303,3 +303,8 @@ Người dùng chỉ rõ ba thẻ nghề cũ quanh la bàn là đối tượng n
 ### Hoàn thiện VTV/tab và quyền Preview — đã xác nhận 2026-11-02
 
 Người dùng yêu cầu tiếp tục từ51c43eb, thực sự thay3thẻ Hero thành3khung VTV, giữ hiệu ứng/vị trí, cho phép video VTV24 bị cấm nhúng chỉ hiển thị thumbnail và liên kết nguồn chính thức. Nhúng VTV24 không phải điều kiện PASS mới; không bypass và không thay URL. Được commit phần VTV/tab riêng và tạo Preview hiện có sau kiểm thử; không push/merge main, Production hoặc đổi dịch vụ/database/auth/quota. Phạm vi/bằng chứng và giới hạn ở docs/bee-vtv-tabs-checkpoint.md.
+
+
+### Preview VTV/tab — kết quả và giới hạn đã ghi nhận 2026-11-02
+
+Đã tạo đúng Preview của ea8d53c bằng project hiện có, kiểm source111file/SHA/READY và giữ nguyên Production. Không thay Authentication để vượt302; không coi metadata/sourcehash là bằng chứng tương tác Preview. Hai nhúng VTV1 đã PLAYING/time-tăng tại local; VTV24 xử lý bằng link nguồn theo chỉ thị mới nên không bypass hoặc thayclip. Biên bản ở docs/bee-vtv-preview-deployment.json; chưa cấp quyền Production/main.

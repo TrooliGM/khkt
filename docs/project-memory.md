@@ -380,3 +380,8 @@ Người dùng xác nhận sửa3thẻ nghề quanh la bàn, đồng thời cho 
 ### VTV Hero và segmented tabs — hoàn thiện local 2026-11-02
 
 Theo yêu cầu mới, thay đúng3thẻ Hero bằng thumbnail/Play/tên VTV, giữ nguyên hiệu ứng/vị trí/kích thước51c43eb. Hai VTV1 mở nhúng, VTV24 bị chặn chỉ dẫn tới nguồn chính thức theo yêu cầu, không bypass. Section đầy đủ/tabs đã hoàn thiện; giữ cảnh/lựa chọn khi reload. Chrome mô phỏng6width/keyboard/history/reduced-motion PASS0JSerrors; Python5/5 Node11/11;2video VTV1 mới phát LIVE từ Hero đúngID/clocktăng. Metadata cả3nguồn khớp thực tế; chưa phần cứng hoặc dịch vụ AI/auth/Neon LIVE. Chuẩn bị commit riêng/Preview, chưa push main hoặc Production. docs/bee-vtv-tabs-checkpoint.md và bee-vtv-tabs-qa.json.
+
+
+### VTV Hero/tab Preview — đã READY 2026-11-02
+
+Đã commit nguồn ea8d53c (giữ51c43eb) và tạo https://khkt-fonbmdvmq-khkt3.vercel.app, dpl_6hz6daDLjZ4xc861jycrVCtdvjyG READY/Preview/SHA khớp/111sourcefile khớp. Cấu hình Preview kế thừa9nUF; ProductionDYibhD2P, env/auth/project không đổi. HTTP302VercelAuthentication giữ nguyên; UI trực tiếp trên Preview BLOCKED, cần tài khoản có quyền. Local6width/2LIVEVTV1 và VTV24sourceLink PASS là bằng chứng riêng. Không push main hoặc Production/migration/reset. docs/bee-vtv-tabs-checkpoint.md và bee-vtv-preview-deployment.json.

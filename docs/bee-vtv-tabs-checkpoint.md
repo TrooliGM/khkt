@@ -18,3 +18,14 @@
 - Phát nhúng LIVE mới **từ Hero mới**: S2jMYvxqau4 state1, clock1.063→2.578s; N43JWY1-4BU state1, clock1.014→2.522s; đúng ID và khung hình mẫu20s. VTV24 chỉ SOURCE_LINK_PASS; phát nhúng vẫn bị chủ sở hữu chặn, không thử vượt hoặc ghi PASS nhúng. oEmbed/title/kênh/thumbnail của cả3nguồn vừa đối chiếu lại, nguồn tải ảnh thật PASS.
 - File runtime: index.html/public/index.html, stories.html/public/stories.html, public/assets/stories.js, home-vtv.js, home-vtv-videos.js, home-vtv.css, story-tabs.css. Bài kiểm thử tests/browser_vtv_tabs.py, bằng chứng docs/bee-vtv-tabs-qa.json, ghi nhớ/decisions chỉ nối thêm mốc. Không đổi200catalog, backend/API/auth/AI/quota/database/config triển khai.
 - Chưa kiểm phần cứng hoặc Google/Member/Neon/DeepSeek LIVE; kế thừa bằng chứng cũ theo phạm vi không đổi. Sau commit nguồn sạch sẽ tạo **Preview** trong project hiện có và ghi riêng deployment/SHA/filehash/giới hạn Authentication; chưa coi các kết quả local là hậu kiểm Preview. Không push main hoặc Production.
+
+
+## Preview đã tạo và xác minh — 2026-11-02
+
+- Commit nguồn VTV/tab: **`ea8d53cda15c986ab6da08a46feb357af9182f71`**, là hậu duệ của51c43eb; không sửa/amend hai file hiệu ứng của51c43eb.
+- Preview **https://khkt-fonbmdvmq-khkt3.vercel.app**, deployment **`dpl_6hz6daDLjZ4xc861jycrVCtdvjyG`**, **READY**, targetnull/Preview, dirty0, SHA khớp. Project hiện có **khkt3/khkt**, ID `prj_ZYNrx6mJp1SUWEX7vGO8c98G7489`.
+- CLI dry xác nhận đúng worktree sạch/111file committed; source Vercel111/111file khớpSHA-1 upload, không đưa artifacts/tests/docs/secrets lên. Kế thừa cấu hình Preview từ `dpl_9nUF8X4Zvc8iWZoQ5KvtHJsgyb1Y`, không dùng binding Production.
+- Domain Preview trả302 sang Vercel Authentication hiện có. **Kiểm giao diện trực tiếp trên Preview BLOCKED** bởi lớp đăng nhập; không tạo bypass/tắt bảo vệ hoặc ghi các kiểm local thành PASS Preview. Người dùng cần tài khoản Vercel có quyền project để xem. Ảnh `artifacts/vtv-hero-{390,1440}.png`, `vtv-home-{390,1440}.png`, `story-tabs-{390,1440}.png` là ảnh Chrome local.
+- Metadata/source oEmbed và2LIVEembed mới là bằng chứng riêng: VTV24 chỉ dùng link chính thức, chủ video vẫn cấm nhúng; trạng thái SOURCE_LINK_PASS theo yêu cầu, không tuyên bố3/3nhúng. Điện thoại thật/Google/Member/Neon/DeepSeek LIVE chưa thử trong nhiệm vụ UI.
+- Production vẫn **`dpl_DYibhD2PL1BfAEaGgAYFpmnWdUA5`**, SHA bab8867, domain chính không đổi. Fingerprint env/project/auth trước/sau giống nhau; không database/migration/reset/quota, không push/merge main hoặc deploy Production. Worktree đã commit phần nhiệm vụ; tài liệu hậu kiểm commit riêng, không deploy lại chỉ vì tài liệu.
+- Receipt: `docs/bee-vtv-preview-deployment.json`. Nguồn, kiểm thử và phạm vi file: `docs/bee-vtv-tabs-qa.json`.
