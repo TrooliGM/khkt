@@ -365,3 +365,8 @@ Người dùngđãduyệtmain:falsevàtiếptụctíchhợp. Worktree/branchriê
 ### Preview thương hiệu Bee — đã tạo 2026-11-02
 
 Người dùng đã yêu cầu tạo Vercel Preview. Bản `bab8867` tại https://khkt-a8ho8bogo-khkt3.vercel.app, deployment `dpl_9nUF8X4Zvc8iWZoQ5KvtHJsgyb1Y` READY/target null; 107 file source đã đối chiếu khớp. Project hiện tại `khkt3/khkt` giữ nguyên ID/cấu hình/env, kế thừa cấu hình Preview đầy đủ qua deploymentId. Production `dpl_5kkYaL7LTVqstUBD5Zd9panxmFJh` không đổi. URL yêu cầu Vercel Authentication; smoke runtime trên URL mới BLOCKED, không tự tắt bảo vệ/tạo bypass hoặc gọi AI/reset quota. Không push/merge main, migration hoặc Production deploy. Chi tiết `docs/bee-brand-checkpoint.md` và `docs/bee-preview-deployment.json`.
+
+
+### Bee đã phát hành Production — 2026-11-02
+
+Theo quyền mới của người dùng, Promote Preview bab8867 đã tạo `dpl_DYibhD2PL1BfAEaGgAYFpmnWdUA5`, READY/Production, SHA bab8867 đầy đủ được xác minh qua Vercel/source107file và domain chính. HTTP/API công khai và Chrome mô phỏng6width trên web thật PASS; Guest QA cũ401 BLOCKED, không reset/thay identity; chưa LIVE Google/Member/DeepSeek hay điện thoại thật. Không push/merge main; main vẫn775019c, env/auth/config/domain/database/quota giữ nguyên. GitHub TrooliGM/quocan4 là URL cũ chuyển tới cùng repo TrooliGM/khkt (ID1407467933); project Vercel hiệnkhkt3/khkt, ID cũ không đổi. Rollback5kkYaL7L cònREADY. Chi tiết `docs/bee-production-release.md` và `.json`; không đồng nhất bằng chứng local với LIVE.

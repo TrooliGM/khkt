@@ -288,3 +288,8 @@ Người dùng yêu cầu lưu dự án lên GitHub. Đã xác minh origin/main 
 ### Quyền tạo Preview Bee — đã xác nhận 2026-11-02
 
 Yêu cầu mới “tạo trên Vercel” cho phép tạo Preview của bản Bee; không cấp quyền phát hành Production hoặc đổi bảo vệ/config project. Đã tạo Preview READY từ bab8867, giữ Vercel Authentication hiện có và ghi riêng blocker kiểm thử URL. Kiểm thử local trước đó không được đổi nhãn thành kiểm thử LIVE trên Preview này; xem `docs/bee-preview-deployment.json`.
+
+
+### Phát hành thương hiệu Bee — đã được duyệt và thực hiện 2026-11-02
+
+Yêu cầu phát hành Production mới thay thế giới hạn chỉ Preview của bước trước, nhưng không cấp quyền push/merge main hoặc đổi database/auth/env/domain. Đã Promote đúng Preview bab8867 bằng cơ chế Vercel tạo Production build với scope Production hiện có; source107file/domain/SHA/READY và kiểm tra tối thiểu đã đạt. Không đổi cấu hình để vượt Vercel Authentication. Guest QA401 là BLOCKED; Google/Member/Neon/DeepSeek LIVE mới chưa kiểm, không tuyên bố PASS. Biên bản và mốc rollback ở `docs/bee-production-release.md`.

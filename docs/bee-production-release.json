@@ -1,0 +1,252 @@
+{
+  "date": "2026-11-02",
+  "status": "RELEASED_AND_VERIFIED_WITH_TEST_LIMITATIONS",
+  "production_url": "https://labanhuongnghiep.vercel.app/",
+  "production": {
+    "id": "dpl_DYibhD2PL1BfAEaGgAYFpmnWdUA5",
+    "url": "khkt-j6qv6t88k-khkt3.vercel.app",
+    "readyState": "READY",
+    "target": "production",
+    "projectId": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+    "sha": "bab8867c27b151c4965b9678f0727dc87cc4bb06",
+    "git_dirty": "0"
+  },
+  "method": "Vercel Promote to Production; new Production build of verified Preview source",
+  "preview": {
+    "id": "dpl_9nUF8X4Zvc8iWZoQ5KvtHJsgyb1Y",
+    "url": "khkt-a8ho8bogo-khkt3.vercel.app",
+    "readyState": "READY",
+    "target": null,
+    "projectId": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+    "sha": "bab8867c27b151c4965b9678f0727dc87cc4bb06",
+    "git_dirty": "0"
+  },
+  "project_name": "khkt",
+  "github_repository": "TrooliGM/khkt",
+  "github_repository_id": "1407467933",
+  "old_origin_redirects_to_same_repository": true,
+  "github_main_before": "775019cf70c52fc5090a2eeedf142ebbfe82f4bb",
+  "github_main_after": "775019cf70c52fc5090a2eeedf142ebbfe82f4bb",
+  "git_push_merge": false,
+  "preflight": {
+    "status": "PASS",
+    "source_checkout": "D:\\ui-resources\\bee-preview-bab8867",
+    "source_files_verified": 107,
+    "runtime_only_branding": true,
+    "runtime_changed_files": [
+      "advisor/graph.py",
+      "advisor/prompt.txt",
+      "advisor/protection.py",
+      "advisor/stable-prompt.txt",
+      "advisor/stable_graph.py",
+      "app.py",
+      "chat.html",
+      "index.html",
+      "public/assets/app.js",
+      "public/assets/auth.js",
+      "public/assets/chat.js",
+      "public/assets/navigation-actions.js",
+      "public/assets/stable-chat.js",
+      "public/assets/stories.js",
+      "public/chat.html",
+      "public/index.html",
+      "public/stories.html",
+      "stable-chat.html",
+      "stories.html"
+    ],
+    "tests": {
+      "python_passed": 5,
+      "node_passed": 11,
+      "failed": 0
+    },
+    "production_environment_names": [
+      "AI_DEMO_MODE",
+      "DATABASE_URL",
+      "DEEPSEEK_API_KEY",
+      "DEEPSEEK_BASE_URL",
+      "DEEPSEEK_MODEL",
+      "FIREBASE_API_KEY",
+      "FIREBASE_APP_ID",
+      "FIREBASE_AUTH_DOMAIN",
+      "FIREBASE_MESSAGING_SENDER_ID",
+      "FIREBASE_PROJECT_ID",
+      "SEARCH_PROVIDER",
+      "SEARCH_QA_ONLY"
+    ]
+  },
+  "post_release": {
+    "status": "PASS",
+    "production": {
+      "id": "dpl_DYibhD2PL1BfAEaGgAYFpmnWdUA5",
+      "url": "khkt-j6qv6t88k-khkt3.vercel.app",
+      "readyState": "READY",
+      "target": "production",
+      "projectId": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+      "sha": "bab8867c27b151c4965b9678f0727dc87cc4bb06",
+      "git_dirty": "0"
+    },
+    "source_files_match_preview": 107,
+    "project_env_and_auth_config_unchanged": true,
+    "public_smoke": {
+      "origin": "https://labanhuongnghiep.vercel.app",
+      "checks": {
+        "/": {
+          "http": 200,
+          "bee_title": true
+        },
+        "/mot-ngay-lam-viec": {
+          "http": 200,
+          "bee_title": true
+        },
+        "/ai-career-advisor": {
+          "http": 200,
+          "bee_title": true
+        },
+        "/chat": {
+          "http": 200,
+          "bee_title": true
+        },
+        "health": {
+          "status": "ok",
+          "ai_configured": true,
+          "auth_configured": true
+        },
+        "firebase_public_config": {
+          "configured": true,
+          "fingerprint": "acc9ce40ced287916e3bfae587c4c08d8416d9b231e2a32c2c833547d5304031"
+        },
+        "groups": {
+          "groups": 12,
+          "careers": 200
+        },
+        "catalog": {
+          "careers": 200,
+          "stories": 200,
+          "videos": 200
+        },
+        "story_detail": {
+          "http": 200
+        },
+        "video_detail": {
+          "http": 200,
+          "iframe_playback": "NOT_REPEATED"
+        },
+        "private_ai_config_requires_auth": {
+          "http": 401
+        },
+        "six_branding_javascript_files_match_preview_sha256": true
+      },
+      "writes": false,
+      "live_ai_call": false,
+      "status": "PASS"
+    },
+    "rollback": {
+      "id": "dpl_5kkYaL7LTVqstUBD5Zd9panxmFJh",
+      "url": "quocan4-pab7zh10t-khkt3.vercel.app",
+      "readyState": "READY",
+      "target": "production",
+      "projectId": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+      "sha": "bb469a2778beb038e7a39c7f89a9eff90a9cfc63",
+      "git_dirty": null
+    }
+  },
+  "browser_real_production_emulated_devices": {
+    "status": "PASS",
+    "origin": "https://labanhuongnghiep.vercel.app",
+    "source_sha": "bab8867c27b151c4965b9678f0727dc87cc4bb06",
+    "environment": "Chrome viewport/touch emulation; not physical devices",
+    "fixtures": false,
+    "widths": {
+      "320": {
+        "home_navbar_footer_seo_no_overflow": "PASS",
+        "real_firebase_sdk_auth_dialog_no_submission": "PASS",
+        "career_group_return_popup_search": "PASS",
+        "video_cards_thumbnail_comic_tabs_back_forward": "PASS"
+      },
+      "360": {
+        "home_navbar_footer_seo_no_overflow": "PASS",
+        "real_firebase_sdk_auth_dialog_no_submission": "PASS",
+        "career_group_return_popup_search": "PASS",
+        "video_cards_thumbnail_comic_tabs_back_forward": "PASS"
+      },
+      "390": {
+        "home_navbar_footer_seo_no_overflow": "PASS",
+        "real_firebase_sdk_auth_dialog_no_submission": "PASS",
+        "career_group_return_popup_search": "PASS",
+        "video_cards_thumbnail_comic_tabs_back_forward": "PASS"
+      },
+      "412": {
+        "home_navbar_footer_seo_no_overflow": "PASS",
+        "real_firebase_sdk_auth_dialog_no_submission": "PASS",
+        "career_group_return_popup_search": "PASS",
+        "video_cards_thumbnail_comic_tabs_back_forward": "PASS"
+      },
+      "1280": {
+        "home_navbar_footer_seo_no_overflow": "PASS",
+        "real_firebase_sdk_auth_dialog_no_submission": "PASS",
+        "career_group_return_popup_search": "PASS",
+        "video_cards_thumbnail_comic_tabs_back_forward": "PASS"
+      },
+      "1440": {
+        "home_navbar_footer_seo_no_overflow": "PASS",
+        "real_firebase_sdk_auth_dialog_no_submission": "PASS",
+        "career_group_return_popup_search": "PASS",
+        "video_cards_thumbnail_comic_tabs_back_forward": "PASS"
+      }
+    },
+    "limits": [
+      "No Google popup/login, Member chat, DeepSeek request or physical phone/mic test",
+      "No new Guest, conversation or quota reset",
+      "Video metadata and reader tested; iframe playback not repeated"
+    ],
+    "js_errors": 0,
+    "same_origin_write_requests": 0
+  },
+  "existing_guest_read_only_qa": {
+    "identity": "Existing synthetic Production QA Guest; not replaced",
+    "write_requests": 0,
+    "quota_reset": false,
+    "new_identity_created": false,
+    "status": "BLOCKED",
+    "reason": "Existing QA Guest cookie not accepted; no fresh Guest issued",
+    "http": 401
+  },
+  "final_domain_and_chat_label_checks": {
+    "status": "PASS",
+    "production": {
+      "id": "dpl_DYibhD2PL1BfAEaGgAYFpmnWdUA5",
+      "url": "khkt-j6qv6t88k-khkt3.vercel.app",
+      "readyState": "READY",
+      "target": "production",
+      "projectId": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+      "sha": "bab8867c27b151c4965b9678f0727dc87cc4bb06",
+      "git_dirty": "0"
+    },
+    "domain_alias_verified": true,
+    "chat_bee_ai_desktop_mobile_labels_http_verified": true,
+    "project_environment_and_auth_configuration_unchanged": true,
+    "rollback_ready": "dpl_5kkYaL7LTVqstUBD5Zd9panxmFJh"
+  },
+  "rollback": {
+    "id": "dpl_5kkYaL7LTVqstUBD5Zd9panxmFJh",
+    "url": "quocan4-pab7zh10t-khkt3.vercel.app",
+    "readyState": "READY",
+    "target": "production",
+    "projectId": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+    "sha": "bb469a2778beb038e7a39c7f89a9eff90a9cfc63",
+    "git_dirty": null
+  },
+  "environment_project_auth_configuration_modified": false,
+  "database_url_modified": false,
+  "migration_or_reset": false,
+  "quota_reset": false,
+  "website_qa_write_requests": 0,
+  "new_guest_or_user_created": false,
+  "test_limits": [
+    "Guest QA cookie HTTP401; no replacement/reset",
+    "No new Google login, Member conversation/Neon persistence or DeepSeek inference LIVE test",
+    "No physical phone/microphone/keyboard test",
+    "No video replay; inherited prior playback evidence separately from current catalog/thumbnail/tab checks"
+  ],
+  "test_harness_diagnosis": "Initial DOM-node readiness predicate was fixed in ignored QA script; product source unchanged"
+}
