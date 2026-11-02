@@ -1,0 +1,236 @@
+{
+  "date": "2026-11-02",
+  "status": "PASS_LOCAL_WITH_DECLARED_LIMITS",
+  "base_commit_preserved": "51c43eb8c641c16ff7e23eefb94ff5334375c3b9",
+  "browser_full_and_live_playback": {
+    "status": "PASS",
+    "origin": "http://127.0.0.1:8078",
+    "environment": "Chrome desktop/mobile viewport emulation; not physical phones",
+    "fixtures": false,
+    "widths": {
+      "320": {
+        "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+        "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS",
+        "segmented_tabs_keyboard_rapid_state_reload_history_reduced_motion": "PASS"
+      },
+      "360": {
+        "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+        "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS",
+        "segmented_tabs_keyboard_rapid_state_reload_history_reduced_motion": "PASS"
+      },
+      "390": {
+        "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+        "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS",
+        "segmented_tabs_keyboard_rapid_state_reload_history_reduced_motion": "PASS"
+      },
+      "412": {
+        "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+        "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS",
+        "segmented_tabs_keyboard_rapid_state_reload_history_reduced_motion": "PASS"
+      },
+      "1280": {
+        "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+        "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS",
+        "segmented_tabs_keyboard_rapid_state_reload_history_reduced_motion": "PASS"
+      },
+      "1440": {
+        "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+        "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS",
+        "segmented_tabs_keyboard_rapid_state_reload_history_reduced_motion": "PASS"
+      }
+    },
+    "playback": {
+      "STMVMqsehH8": {
+        "url": "https://www.youtube.com/watch?v=STMVMqsehH8",
+        "expected_id": "STMVMqsehH8",
+        "source_label": "VTV24",
+        "channel_name": "VTV24",
+        "status": "SOURCE_LINK_PASS",
+        "embed": "BLOCKED_BY_PUBLISHER_NOT_RETRIED",
+        "iframe_created": false
+      },
+      "S2jMYvxqau4": {
+        "url": "https://www.youtube.com/watch?v=S2jMYvxqau4",
+        "expected_id": "S2jMYvxqau4",
+        "source_label": "VTV1",
+        "channel_name": "VIỆN ĐÀO TẠO Y HỌC DỰ PHÒNG & Y TẾ CÔNG CỘNG",
+        "status": "PASS",
+        "live_state": 1,
+        "actual_id": "S2jMYvxqau4",
+        "clock_from": 1.0627551430511475,
+        "clock_to": 2.577729938964844,
+        "duration": 143.281
+      },
+      "N43JWY1-4BU": {
+        "url": "https://www.youtube.com/watch?v=N43JWY1-4BU",
+        "expected_id": "N43JWY1-4BU",
+        "source_label": "VTV1",
+        "channel_name": "HẢI QUAN VIỆT NAM - VIETNAM CUSTOMS",
+        "status": "PASS",
+        "live_state": 1,
+        "actual_id": "N43JWY1-4BU",
+        "clock_from": 1.0135990762939453,
+        "clock_to": 2.5221598931884768,
+        "duration": 346
+      }
+    },
+    "ai_auth_database": "Not exercised; no website data writes",
+    "js_errors": 0,
+    "playback_live": true,
+    "all_video_frames_destroyed_on_close": true
+  },
+  "final_layout_and_interaction": {
+    "status": "PASS",
+    "origin": "http://127.0.0.1:8078",
+    "environment": "Chrome desktop/mobile viewport emulation; not physical phones",
+    "fixtures": false,
+    "widths": {
+      "320": {
+        "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+        "converted_hero_hover_touch_reduced_motion_preserved": "PASS",
+        "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS",
+        "segmented_tabs_keyboard_rapid_state_reload_history_reduced_motion": "PASS"
+      },
+      "360": {
+        "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+        "converted_hero_hover_touch_reduced_motion_preserved": "PASS",
+        "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS",
+        "segmented_tabs_keyboard_rapid_state_reload_history_reduced_motion": "PASS"
+      },
+      "390": {
+        "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+        "converted_hero_hover_touch_reduced_motion_preserved": "PASS",
+        "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS",
+        "segmented_tabs_keyboard_rapid_state_reload_history_reduced_motion": "PASS"
+      },
+      "412": {
+        "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+        "converted_hero_hover_touch_reduced_motion_preserved": "PASS",
+        "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS",
+        "segmented_tabs_keyboard_rapid_state_reload_history_reduced_motion": "PASS"
+      },
+      "1280": {
+        "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+        "converted_hero_hover_touch_reduced_motion_preserved": "PASS",
+        "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS",
+        "segmented_tabs_keyboard_rapid_state_reload_history_reduced_motion": "PASS"
+      },
+      "1440": {
+        "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+        "converted_hero_hover_touch_reduced_motion_preserved": "PASS",
+        "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS",
+        "segmented_tabs_keyboard_rapid_state_reload_history_reduced_motion": "PASS"
+      }
+    },
+    "playback": {},
+    "ai_auth_database": "Not exercised; no website data writes",
+    "js_errors": 0,
+    "playback_live": false,
+    "all_video_frames_destroyed_on_close": true
+  },
+  "sources": [
+    {
+      "youtube_video_id": "STMVMqsehH8",
+      "youtube_url": "https://www.youtube.com/watch?v=STMVMqsehH8",
+      "title": "Hướng nghiệp cho học sinh không chỉ dừng lại ở việc dạy các em chọn nghề gì | VTV24",
+      "channel_name": "VTV24",
+      "channel_url": "https://www.youtube.com/@vtv24",
+      "thumbnail_url": "https://i.ytimg.com/vi/STMVMqsehH8/hqdefault.jpg",
+      "embeddable": false,
+      "source_label": "VTV24",
+      "topic": "Hướng nghiệp học đường",
+      "source_verification": {
+        "oembed_http": 200,
+        "thumbnail_loaded_in_browser": true,
+        "title_author_thumbnail_match": true
+      },
+      "new_player_check": {
+        "url": "https://www.youtube.com/watch?v=STMVMqsehH8",
+        "expected_id": "STMVMqsehH8",
+        "source_label": "VTV24",
+        "channel_name": "VTV24",
+        "status": "SOURCE_LINK_PASS",
+        "embed": "BLOCKED_BY_PUBLISHER_NOT_RETRIED",
+        "iframe_created": false
+      },
+      "review_scope": "Metadata and actual sample frames; not full audio/content review"
+    },
+    {
+      "youtube_video_id": "S2jMYvxqau4",
+      "youtube_url": "https://www.youtube.com/watch?v=S2jMYvxqau4",
+      "title": "VTV1- Giới thiệu về Ngành Công tác xã hội",
+      "channel_name": "VIỆN ĐÀO TẠO Y HỌC DỰ PHÒNG & Y TẾ CÔNG CỘNG",
+      "channel_url": "https://www.youtube.com/@vienaotaoyhocduphongytecon6211",
+      "thumbnail_url": "https://i.ytimg.com/vi/S2jMYvxqau4/hqdefault.jpg",
+      "embeddable": true,
+      "source_label": "VTV1",
+      "topic": "Ngành Công tác xã hội",
+      "source_verification": {
+        "oembed_http": 200,
+        "thumbnail_loaded_in_browser": true,
+        "title_author_thumbnail_match": true
+      },
+      "new_player_check": {
+        "url": "https://www.youtube.com/watch?v=S2jMYvxqau4",
+        "expected_id": "S2jMYvxqau4",
+        "source_label": "VTV1",
+        "channel_name": "VIỆN ĐÀO TẠO Y HỌC DỰ PHÒNG & Y TẾ CÔNG CỘNG",
+        "status": "PASS",
+        "live_state": 1,
+        "actual_id": "S2jMYvxqau4",
+        "clock_from": 1.0627551430511475,
+        "clock_to": 2.577729938964844,
+        "duration": 143.281
+      },
+      "review_scope": "Metadata and actual sample frames; not full audio/content review"
+    },
+    {
+      "youtube_video_id": "N43JWY1-4BU",
+      "youtube_url": "https://www.youtube.com/watch?v=N43JWY1-4BU",
+      "title": "HẢI QUAN VIỆT NAM - THỰC HIỆN GIÁM SÁT HÀNG HOÁ THÔNG MINH",
+      "channel_name": "HẢI QUAN VIỆT NAM - VIETNAM CUSTOMS",
+      "channel_url": "https://www.youtube.com/@haiquanvietnam-vietnamcust2951",
+      "thumbnail_url": "https://i.ytimg.com/vi/N43JWY1-4BU/hqdefault.jpg",
+      "embeddable": true,
+      "source_label": "VTV1",
+      "topic": "Nghề Hải quan",
+      "source_verification": {
+        "oembed_http": 200,
+        "thumbnail_loaded_in_browser": true,
+        "title_author_thumbnail_match": true
+      },
+      "new_player_check": {
+        "url": "https://www.youtube.com/watch?v=N43JWY1-4BU",
+        "expected_id": "N43JWY1-4BU",
+        "source_label": "VTV1",
+        "channel_name": "HẢI QUAN VIỆT NAM - VIETNAM CUSTOMS",
+        "status": "PASS",
+        "live_state": 1,
+        "actual_id": "N43JWY1-4BU",
+        "clock_from": 1.0135990762939453,
+        "clock_to": 2.5221598931884768,
+        "duration": 346
+      },
+      "review_scope": "Metadata and actual sample frames; not full audio/content review"
+    }
+  ],
+  "unit_tests": {
+    "python": {
+      "passed": 5,
+      "failed": 0
+    },
+    "node": {
+      "passed": 11,
+      "failed": 0
+    }
+  },
+  "not_tested": [
+    "Physical devices/mic/keyboard",
+    "New Google/Member/Neon/DeepSeek LIVE flows",
+    "New Preview runtime pending deployment/protection"
+  ],
+  "preview_deployed": false,
+  "production_modified": false,
+  "catalog_200_modified": false,
+  "database_env_auth_ai_modified": false
+}

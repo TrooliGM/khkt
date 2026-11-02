@@ -9,7 +9,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="/assets/style.css" rel="stylesheet"><link href="/assets/stories-31.css?v=video-library-2" rel="stylesheet">
-  <script type="module" src="/assets/stories.js?v=video-library-2"></script>
+  <script type="module" src="/assets/stories.js?v=vtv-tabs-1"></script>
+  <link href="/assets/story-tabs.css?v=1" rel="stylesheet">
   <meta name="application-name" content="Bee – La Bàn Hướng Nghiệp">
   <meta property="og:site_name" content="Bee – La Bàn Hướng Nghiệp">
   <meta property="og:title" content="Bee | La Bàn Hướng Nghiệp">
@@ -37,7 +38,7 @@
   <article id="story-detail" hidden>
     <nav class="story-breadcrumb" aria-label="Đường dẫn"><a href="/mot-ngay-lam-viec" data-library>← Tất cả nghề</a><span aria-hidden="true">/</span><span id="breadcrumb-name"></span></nav>
     <header class="detail-heading"><p id="story-category" class="eyebrow"></p><h1 id="career-title"></h1><p id="career-intro"></p><a id="back-career" class="profile-link">Hồ sơ nghề trong Khám phá nghề ↗</a></header>
-    <div class="story-tabs" role="tablist" aria-label="Cách tìm hiểu nghề"><button id="tab-video" role="tab" aria-controls="video-panel" aria-selected="false" tabindex="-1">Xem video <span id="video-count"></span></button><button id="tab-comic" role="tab" aria-controls="comic-panel" aria-selected="true">Đọc truyện <span>5 cảnh</span></button></div>
+    <div class="story-tabs" role="tablist" aria-label="Cách tìm hiểu nghề"><button id="tab-video" type="button" role="tab" aria-controls="video-panel" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7Z" fill="currentColor"/></svg><span class="story-tab-label">Xem video</span><span id="video-count" class="story-tab-meta"></span></button><button id="tab-comic" type="button" role="tab" aria-controls="comic-panel" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg><span class="story-tab-label">Đọc truyện</span><span class="story-tab-meta">5 cảnh</span></button></div>
     <section id="video-panel" role="tabpanel" aria-labelledby="tab-video" hidden>
       <p id="video-empty" class="empty-note" hidden>Nghề này chưa được gắn video đã rà soát. Em vẫn có thể đọc truyện tương tác về một ngày làm việc ở tab “Đọc truyện”.</p>
       <div id="video-content" hidden><label id="video-selector-label" class="video-selector" hidden>Video khác về nghề này<select id="video-selector"></select></label>

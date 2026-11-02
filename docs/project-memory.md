@@ -375,3 +375,8 @@ Theo quyền mới của người dùng, Promote Preview bab8867 đã tạo `dpl
 ### Nghiêng thẻ nghề Hero — 2026-11-02
 
 Người dùng xác nhận sửa3thẻ nghề quanh la bàn, đồng thời cho phép chỉnh vị trí tối thiểu trên mobile để tránh che la bàn. Đã thêm góc−5/+4/−3°, hover/focus PC, phản hồi chạm dùng pointer hiện có và reduced-motion; giữ kích thước/thông tin/chức năng, chỉ thêm khoảng trống và dịch vị trí cần thiết trên mobile. Chrome mô phỏng6width/3popup/ngăn tràn-chồng-che PASS,0JSerrors; chưa thiết bị thật hoặc Preview. Commit Hero riêng trên feat/bee-vtv-story-tabs-20261102; source VTV/tab dở giữ local, không gom. Hai VTV1 phát nhúng PASS, VTV24 STMVMqsehH8 cấm nhúng BLOCKED; chưa thay URL hoặc tạo Preview. Chi tiết docs/bee-hero-tilt-checkpoint.md; không push main/Production hoặc sửa dữ liệu.
+
+
+### VTV Hero và segmented tabs — hoàn thiện local 2026-11-02
+
+Theo yêu cầu mới, thay đúng3thẻ Hero bằng thumbnail/Play/tên VTV, giữ nguyên hiệu ứng/vị trí/kích thước51c43eb. Hai VTV1 mở nhúng, VTV24 bị chặn chỉ dẫn tới nguồn chính thức theo yêu cầu, không bypass. Section đầy đủ/tabs đã hoàn thiện; giữ cảnh/lựa chọn khi reload. Chrome mô phỏng6width/keyboard/history/reduced-motion PASS0JSerrors; Python5/5 Node11/11;2video VTV1 mới phát LIVE từ Hero đúngID/clocktăng. Metadata cả3nguồn khớp thực tế; chưa phần cứng hoặc dịch vụ AI/auth/Neon LIVE. Chuẩn bị commit riêng/Preview, chưa push main hoặc Production. docs/bee-vtv-tabs-checkpoint.md và bee-vtv-tabs-qa.json.

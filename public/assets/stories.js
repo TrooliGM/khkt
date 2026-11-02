@@ -176,4 +176,4 @@ window.addEventListener('popstate',()=>route({resume:true}));
 for(const media of [mobileCareers,wideCareers])media.addEventListener('change',()=>{if(catalog&&!$('#story-library').hidden)libraryCards();});
 window.addEventListener('pageshow',event=>{if(event.persisted)route({resume:true});});
 window.addEventListener('pagehide',()=>{remember();controller?.abort();player.clear();});
-route({resume:performance.getEntriesByType('navigation')[0]?.type==='back_forward'});
+route({resume:['back_forward','reload'].includes(performance.getEntriesByType('navigation')[0]?.type)});

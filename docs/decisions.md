@@ -298,3 +298,8 @@ Yêu cầu phát hành Production mới thay thế giới hạn chỉ Preview c�
 ### Phạm vi hiệu ứng Hero — đã xác nhận 2026-11-02
 
 Người dùng chỉ rõ ba thẻ nghề cũ quanh la bàn là đối tượng nghiêng, không phải thẻ VTV ở section riêng; sau khi xem kết quả điều tra bố cục cũ che la bàn, cho phép chỉnh vị trí tối thiểu trên mobile. Giữ nguyên vị trí PC/kích thước thẻ, dữ liệu/URL/thumbnail/chức năng; chỉ sửa CSS và thêm Hero vào phạm vi pointer-feedback có sẵn. Commit Hero riêng, bảo toàn phần VTV/tab dở; không tự thay nguồn video bị chặn hoặc coi nhiệm vụ3video đã hoàn tất. Không push main/Production. Xem docs/bee-hero-tilt-checkpoint.md.
+
+
+### Hoàn thiện VTV/tab và quyền Preview — đã xác nhận 2026-11-02
+
+Người dùng yêu cầu tiếp tục từ51c43eb, thực sự thay3thẻ Hero thành3khung VTV, giữ hiệu ứng/vị trí, cho phép video VTV24 bị cấm nhúng chỉ hiển thị thumbnail và liên kết nguồn chính thức. Nhúng VTV24 không phải điều kiện PASS mới; không bypass và không thay URL. Được commit phần VTV/tab riêng và tạo Preview hiện có sau kiểm thử; không push/merge main, Production hoặc đổi dịch vụ/database/auth/quota. Phạm vi/bằng chứng và giới hạn ở docs/bee-vtv-tabs-checkpoint.md.
