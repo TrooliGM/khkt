@@ -1,116 +1,110 @@
-/* Bee Hero only. Native controls and the existing VTV player stay unchanged. */
-.home-premium .bee-hero-3d {
-  --bee-tilt-x: 0deg; --bee-tilt-y: 0deg;
-  --bee-forest: #193e33; --bee-paper: #faf8f0; --bee-pastel: #e5efe5;
-  min-height: 880px; perspective: 1200px;
-  background: radial-gradient(ellipse at 55% 42%, #faf8f0b3, transparent 56%), #e5efe5;
+/* Adapted directly from the user-approved bee-3d-reference.html (SHA-256
+ * 547d3f69ddf83cfc72125fea0be9ae2eac9c493cd9cbe128bfe7e42f251fb630).
+ * Scene/path/perspective/compass/card materials/keyframes are reused, scoped to Hero.
+ * Demo device switch, fake navigation/modal, embedded screenshots are not shipped. */
+.home-premium .bee-reference-hero { --ink:#173d32; --sage:#e5efe5; --paper:#faf8f0; --orange:#ef8c70; --gold:#f4c274; color:var(--ink); font-family:system-ui,-apple-system,"Segoe UI",sans-serif; grid-template-columns:43% 57%; max-width:1078px; gap:0; padding:26px 22px 40px; align-items:center; overflow:clip; }
+.home-premium .bee-reference-hero .hero-copy { padding:20px 15px 30px 10px; }
+.home-premium .bee-reference-hero h1 { font-family:inherit; font-size:clamp(30px,4.5vw,57px); line-height:1.12; letter-spacing:-2px; font-weight:900; margin:19px 0 22px; text-wrap:wrap; }
+.home-premium .bee-reference-hero .highlight { display:inline; font-weight:inherit; color:inherit; }
+.home-premium .bee-reference-hero .highlight svg { display:none; }
+.home-premium .bee-reference-hero .coral { color:var(--orange); }
+.home-premium .bee-reference-hero .eyebrow { font-size:10px; letter-spacing:1.7px; font-weight:850; color:#546d5e; margin:0; line-height:normal; }
+.home-premium .bee-reference-hero .hero-copy > p { font-size:13px; line-height:1.85; color:#5b7064; max-width:370px; }
+.home-premium .bee-reference-hero .hero-actions { gap:9px; margin-top:26px; }
+.home-premium .bee-reference-hero .hero-actions .btn { padding:14px 17px; border-radius:11px; border:0; font-size:12px; font-weight:800; min-height:44px; gap:8px; }
+.home-premium .bee-reference-hero .btn-coral { background:var(--orange); color:var(--ink); }
+.home-premium .bee-reference-hero .hero-note { margin-top:29px; font-size:11px; color:#688075; gap:10px; line-height:normal; }
+.home-premium .bee-reference-hero .mini-stars { color:var(--ink); font-size:21px; letter-spacing:-4px; padding:0; margin-right:5px; }
+.home-premium .bee-reference-art { min-width:0; }
+.home-premium .bee-reference-hero .bee-reference-scene { min-height:0; background:transparent; border-radius:0; }
+.home-premium .bee-reference-hero .bee-reference-scene{height:540px;position:relative;isolation:isolate;perspective:950px;touch-action:pan-y;cursor:grab}
+.home-premium .bee-reference-hero .bee-reference-scene:active{cursor:grabbing}
+.home-premium .bee-reference-hero .bee-ref-mist{position:absolute;inset:3% 2% 2%;border-radius:48% 48% 22px 22px/43% 43% 22px 22px;background:radial-gradient(ellipse at 55% 55%,#c7e8d2,#e6efe5 65%);box-shadow:inset 0 12px 22px #ffffff91;overflow:hidden}
+.home-premium .bee-reference-hero .bee-ref-mist:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#83ac90 1px,transparent 1px);background-size:19px 19px;opacity:.32}
+.home-premium .bee-reference-hero .bee-ref-world{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out}
+.home-premium .bee-reference-hero .bee-ref-path{position:absolute;inset:2% 0;width:100%;height:96%;transform:translateZ(-32px);overflow:visible}
+.home-premium .bee-reference-hero .bee-ref-road{stroke:var(--gold);stroke-width:34;fill:none;stroke-linecap:round}
+.home-premium .bee-reference-hero .bee-ref-dashes{fill:none;stroke:#fffdf3;stroke-width:2.3;stroke-dasharray:7 9;animation:beeRoadV2 10s linear infinite}
+@keyframes beeRoadV2{to{stroke-dashoffset:-192}}
+.home-premium .bee-reference-hero .bee-ref-orbital{position:absolute;left:50%;top:49%;width:224px;aspect-ratio:1;transform:translate(-50%,-50%) translateZ(5px);border:1px solid #94bea668;border-radius:50%;box-shadow:0 0 0 25px #c5e6d039,0 0 0 56px #c5e6d021;pointer-events:none}
+.home-premium .bee-reference-hero .bee-ref-compass{position:absolute;left:50%;top:49%;width:173px;height:173px;z-index:4;border-radius:28%;border:0;background:linear-gradient(135deg,#3e6e58 0%,#1a4638 45%,#0c2b22 100%);display:grid;place-items:center;transform:translate(-50%,-50%) translateZ(80px) rotate(-10deg);box-shadow:17px 28px 0 -5px #103e3050,20px 33px 30px #0b352a66,inset 5px 5px 10px #ffffff26,inset -8px -8px 11px #0004}
+.home-premium .bee-reference-hero .bee-ref-face{position:relative;width:78%;height:78%;border-radius:50%;border:6px solid #275744;background:radial-gradient(circle at 28% 20%,#e7fff0,#bce4d0 70%,#8dbba4);box-shadow:inset 0 5px 10px #428b6a58;display:grid;place-items:center;transform:rotate(10deg)}
+.home-premium .bee-reference-hero .bee-ref-face:before{content:"N";position:absolute;top:4px;font-size:11px;font-weight:900}
+.home-premium .bee-reference-hero .bee-ref-needle{width:34px;height:104px;clip-path:polygon(50% 0%,100% 50%,50% 100%,0 50%);background:linear-gradient(#f18972 50%,#fffdf3 50%);filter:drop-shadow(2px 3px 2px #234e3a3d)}
+.home-premium .bee-reference-hero .bee-ref-face:after{content:"";position:absolute;width:13px;height:13px;background:#193f32;border:2px solid #e0f5e9;border-radius:50%}
+.home-premium .bee-reference-hero .bee-ref-compass.spinning .bee-ref-needle{animation:beeCompassSpin 1.6s cubic-bezier(.16,.7,.22,1) both}
+@keyframes beeCompassSpin{0%{transform:rotate(0deg)}55%{transform:rotate(310deg)}78%{transform:rotate(350deg)}100%{transform:rotate(360deg)}}
+.home-premium .bee-reference-hero .hero-vtv-slot{position:absolute;width:41%;z-index:6;transform-style:preserve-3d;animation:beeFloatA 5.4s ease-in-out infinite}
+.home-premium .bee-reference-hero .hero-vtv-slot.bee-ref-a{top:10%;left:0}
+.home-premium .bee-reference-hero .hero-vtv-slot.bee-ref-b{top:40%;right:0;animation-name:beeFloatB;animation-duration:6.2s}
+.home-premium .bee-reference-hero .hero-vtv-slot.bee-ref-c{bottom:3%;left:5%;animation-name:beeFloatC;animation-duration:5.8s}
+@keyframes beeFloatA{0%,100%{translate:0 0}50%{translate:0 -16px}}
+@keyframes beeFloatB{0%,100%{translate:0 -7px}50%{translate:0 15px}}
+@keyframes beeFloatC{0%,100%{translate:0 0}50%{translate:0 -13px}}
+.home-premium .bee-reference-hero .hero-vtv-card{background:#fffdf8;border:1px solid #dce4da;border-radius:14px;padding:7px;width:100%;text-align:left;color:var(--ink);box-shadow:9px 15px 24px #0f392e36;transform:rotate(var(--angle)) translateZ(70px);transition:transform .3s,box-shadow .3s;position:relative}
+@media(hover:hover){.home-premium .bee-reference-hero .hero-vtv-card:hover{transform:rotate(0) translateZ(140px) scale(1.06);box-shadow:16px 25px 34px #0f392e59;z-index:8}}
+.home-premium .bee-reference-hero .hero-vtv-thumb{width:100%;aspect-ratio:16/9;position:relative;overflow:hidden;border-radius:9px;background:#b8d5c4}
+.home-premium .bee-reference-hero .hero-vtv-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.home-premium .bee-reference-hero .bee-ref-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:#fffdf2ee;color:#194437;display:grid;place-items:center;font-size:17px;box-shadow:0 4px 14px #0003}
+.home-premium .bee-reference-hero .hero-vtv-copy{padding:8px 4px 4px}
+.home-premium .bee-reference-hero .hero-vtv-source{font-size:9px;letter-spacing:.6px;color:#ae7052;font-weight:850}
+.home-premium .bee-reference-hero .hero-vtv-title{font-size:clamp(10px,1.4vw,13px);line-height:1.4;font-weight:800;margin-top:3px;min-height:2.8em;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.home-premium .bee-reference-hero .bee-ref-worldtext{position:absolute;right:7%;top:4%;font-size:9px;font-weight:800;letter-spacing:1.5px;white-space:nowrap}
+.home-premium .bee-reference-hero .bee-ref-worldtext span{color:#ed886f;font-size:19px}
+.home-premium .bee-reference-hero .bee-ref-bottomtext{position:absolute;right:8%;bottom:3%;font-size:11px;line-height:1.6;text-align:right;color:#4d725d}
+/* Integration guards: old Hero layers must not double-rotate/float these nodes. */
+.home-premium .bee-reference-hero .hero-vtv-slot { max-width:none; transform:none; animation-delay:0s; animation-fill-mode:none; --bee-entry-delay:0s; }
+.home-premium .bee-reference-hero .bee-ref-a .hero-vtv-card { --angle:-5deg; }
+.home-premium .bee-reference-hero .bee-ref-b .hero-vtv-card { --angle:4deg; }
+.home-premium .bee-reference-hero .bee-ref-c .hero-vtv-card { --angle:-3deg; }
+.home-premium .bee-reference-hero .hero-vtv-card { display:block; height:auto; max-width:none; inset:auto; rotate:none; translate:none; scale:none; text-decoration:none; transform-style:preserve-3d; touch-action:manipulation; }
+.home-premium .bee-reference-hero .hero-vtv-card:is(:hover,:focus-visible,:active,[data-laban-pressed]) { rotate:none; translate:none; scale:none; }
+.home-premium .bee-reference-hero .hero-vtv-card:focus-visible { outline:3px solid #a83e25; outline-offset:4px; transform:rotate(0) translateZ(100px); }
+.home-premium .bee-reference-hero .hero-vtv-card:is(:active,[data-laban-pressed]) { transform:rotate(var(--angle)) translateZ(70px) scale(.98); box-shadow:4px 7px 14px #0f392e36; }
+.home-premium .bee-reference-hero .hero-vtv-thumb { display:block; }
+.home-premium .bee-reference-hero .hero-vtv-thumb > svg { background:#fffdf2ee; color:#194437; box-shadow:0 4px 14px #0003; }
+.home-premium .bee-reference-hero .hero-vtv-source { margin:0; display:block; line-height:normal; }
+.home-premium .bee-reference-hero .hero-vtv-title { overflow-wrap:normal; word-break:normal; }
+.home-premium .bee-reference-hero .bee-ref-worldtext, .home-premium .bee-reference-hero .bee-ref-bottomtext { pointer-events:none; }
+.home-premium .bee-reference-controls { display:flex; gap:10px; justify-content:space-between; align-items:center; padding:12px 8px 0; font-size:10px; line-height:1.6; color:#688075; }
+.home-premium .bee-reference-controls > span { max-width:190px; }
+.home-premium .bee-reference-controls .bee-motion-toggle { position:static; min-height:44px; border:1px solid #d3dcd1; background:#faf8f0; color:#173d32; border-radius:11px; padding:8px 12px; font-size:10px; max-width:160px; }
+.home-premium .bee-reference-controls .bee-motion-toggle:disabled { cursor:default; }
+@media (prefers-reduced-motion:no-preference) {
+  .home-premium .bee-reference-hero .hero-vtv-slot:is([data-video-active],:has(.hero-vtv-card:focus-visible),:has([data-laban-pressed])) { animation-play-state:paused; }
+  .home-premium .bee-reference-hero[data-motion-paused] :is(.hero-vtv-slot,.bee-ref-dashes,.bee-ref-needle) { animation-play-state:paused; }
 }
-.home-premium .bee-hero-3d .journey-map {
-  top: 120px; transform: rotateX(calc(var(--bee-tilt-x) * .25)) rotateY(calc(var(--bee-tilt-y) * .25)) translateZ(-20px);
-  transition: transform .22s ease-out; pointer-events: none;
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  .home-premium .bee-reference-hero .hero-vtv-slot:hover { animation-play-state:paused; }
 }
-.home-premium .bee-hero-3d .hero-vtv-slot { --bee-float-distance: 16px; --bee-float-period: 5.4s; }
-.home-premium .bee-hero-3d .hero-vtv-slot-design { top: 550px; --bee-float-distance: 20px; --bee-float-period: 6.2s; }
-.home-premium .bee-hero-3d .hero-vtv-slot-health { top: 570px; bottom: auto; --bee-float-distance: 13px; --bee-float-period: 5.8s; }
-.home-premium .bee-hero-3d .hero-vtv-card { translate: 0 0 12px; transform-style: preserve-3d; }
-.home-premium .bee-hero-3d .hero-vtv-float { perspective: 1100px; }
-.home-premium .bee-hero-3d .hero-vtv-card:focus-visible { rotate: 0deg; translate: 0 -8px 32px; scale: 1.04; }
-.home-premium .bee-hero-3d .hero-vtv-card:is(:active, [data-laban-pressed]) { translate: 0 -1px 12px; scale: .985; }
-.home-premium .bee-compass-mount {
-  position: absolute; top: 386px; left: 55%; width: 176px; height: 176px;
-  translate: -50% -50%; perspective: 800px; z-index: 1;
+@media (max-width:1199px) {
+  .home-premium .bee-reference-hero { width:calc(100% - 26px); max-width:700px; grid-template-columns:1fr; padding:5px 14px 20px; }
+  .home-premium .bee-reference-hero .hero-copy { padding:10px 5px; }
+  .home-premium .bee-reference-hero h1 { font-size:34px; letter-spacing:-1.1px; }
+  .home-premium .bee-reference-hero .bee-reference-scene { height:500px; }
+  .home-premium .bee-reference-hero .hero-vtv-slot { width:44%; }
+  .home-premium .bee-reference-hero .hero-vtv-slot.bee-ref-a { top:14%; left:0; }
+  .home-premium .bee-reference-hero .hero-vtv-slot.bee-ref-b { top:45%; right:0; }
+  .home-premium .bee-reference-hero .hero-vtv-slot.bee-ref-c { bottom:4%; left:2%; }
+  .home-premium .bee-reference-hero .bee-ref-compass { width:130px; height:130px; }
+  .home-premium .bee-reference-hero .bee-ref-orbital { width:160px; }
+  .home-premium .bee-reference-hero .bee-ref-needle { width:25px; height:75px; }
+  .home-premium .bee-reference-hero .hero-vtv-title { font-size:10px; }
+  .home-premium .bee-reference-hero .hero-vtv-source { font-size:8px; }
+  .home-premium .bee-reference-hero .hero-vtv-thumb > svg { width:34px; height:34px; padding:9px; }
+  .home-premium .bee-reference-hero .bee-ref-worldtext { font-size:7px; }
+  .home-premium .bee-reference-hero .bee-ref-bottomtext { font-size:9px; }
 }
-.home-premium .bee-compass {
-  display: block; width: 100%; height: 100%; padding: 0; border: 0; border-radius: 30%;
-  background: transparent; color: var(--bee-forest); touch-action: manipulation; perspective: 800px;
+@media (max-width:400px) {
+  .home-premium .bee-reference-hero { width:calc(100% - 10px); }
 }
-.home-premium .bee-compass-object {
-  display: block; position: relative; width: 100%; height: 100%; transform-style: preserve-3d;
-  transform: rotateX(calc(12deg + var(--bee-tilt-x))) rotateY(calc(-10deg + var(--bee-tilt-y))) rotateZ(-7deg);
-  transition: transform .22s ease-out;
+@media (prefers-reduced-motion:reduce) {
+  .home-premium .bee-reference-hero :is(.hero-vtv-slot,.bee-ref-dashes,.bee-ref-needle) { animation:none !important; }
+  .home-premium .bee-reference-hero :is(.bee-ref-world,.hero-vtv-card) { transition:none !important; }
+  .home-premium .bee-reference-hero .bee-ref-world { transform:none !important; }
+  .home-premium .bee-reference-hero .hero-vtv-card:is(:hover,:focus-visible,:active,[data-laban-pressed]) { transform:rotate(var(--angle)) translateZ(70px); }
 }
-.home-premium .bee-compass-object > span { position: absolute; display: block; pointer-events: none; }
-.home-premium .bee-compass-halo {
-  inset: -22px; border: 1px solid #f4c274b3; border-radius: 50%; transform: translateZ(-22px);
-  box-shadow: 0 0 0 9px #f4c27414, 0 0 38px #f4c27480;
-}
-.home-premium .bee-compass-base {
-  inset: 0; border-radius: 28%; background: linear-gradient(135deg,#406754,var(--bee-forest) 50%,#0f2922);
-  transform: translateZ(-8px); box-shadow: 0 8px 0 #183c30, 0 15px 0 #102c24, 0 25px 24px #193e3340;
-}
-.home-premium .bee-compass-rim {
-  inset: 0; border-radius: 28%; transform: translateZ(7px);
-  background: linear-gradient(135deg,#6f947b,var(--bee-forest) 45%,#0e2921);
-  border: 1px solid #faf8f05c; box-shadow: inset 0 2px 2px #faf8f04d;
-}
-.home-premium .bee-compass-face {
-  inset: 13%; border-radius: 50%; transform: translateZ(17px);
-  background: radial-gradient(circle at 32% 24%,#f5faf0,var(--bee-pastel) 65%,#adc9b5);
-  border: 4px solid #b3ccb7; box-shadow: 0 0 0 3px #102b2373, inset 0 2px 6px #193e3333;
-}
-.home-premium .bee-compass-ticks {
-  position: absolute; inset: 7%; border-radius: 50%;
-  background: repeating-conic-gradient(from -1deg,#193e3366 0deg 1deg,transparent 1deg 15deg);
-  mask: radial-gradient(transparent 64%,#000 66%);
-}
-.home-premium .bee-compass-face > :not(.bee-compass-ticks) { position: absolute; font-size: 9px; font-weight: 700; line-height: 1; }
-.home-premium .bee-compass-north { top: 6%; left: 47%; color: #ac442e; }
-.home-premium .bee-compass-south { bottom: 6%; left: 47%; }
-.home-premium .bee-compass-east { right: 6%; top: 47%; }
-.home-premium .bee-compass-west { left: 6%; top: 47%; }
-.home-premium .bee-compass-needle { inset: 23% 39%; transform: translateZ(27px); filter: drop-shadow(3px 4px 2px #193e334d); }
-.home-premium .bee-compass-needle > span {
-  display: block; height: 100%; background: linear-gradient(#ef8c70 0 50%,#faf8f0 50%);
-  clip-path: polygon(50% 0,100% 50%,50% 100%,0 50%); transform-origin: center;
-}
-.home-premium .bee-compass-pin {
-  inset: 46%; background: #f4c274; border: 2px solid var(--bee-forest); border-radius: 50%;
-  transform: translateZ(32px); box-shadow: 1px 2px 3px #193e334d;
-}
-.home-premium .bee-compass-glass {
-  inset: 14%; border-radius: 50%; transform: translateZ(35px);
-  background: linear-gradient(130deg,#ffffff38,transparent 40% 70%,#faf8f014); border-top: 1px solid #ffffff80;
-}
-.home-premium #bee-compass-hint { display: block; text-align: center; font-size: 11px; margin-top: 20px; color: #52665c; }
-.home-premium .bee-compass:focus-visible { outline: 3px solid #a83e25; outline-offset: 20px; }
-.home-premium .bee-compass:is(:active, [data-laban-pressed]) .bee-compass-object { scale: .97; }
-.home-premium .bee-motion-toggle {
-  position: absolute; left: 18px; bottom: 14px; z-index: 2; min-height: 44px;
-  max-width: 170px; padding: 8px 10px; border: 1px solid #193e3333; border-radius: 10px;
-  font-size: 11px; color: var(--bee-forest); background: #faf8f0e6;
-}
-.home-premium .bee-motion-toggle:disabled { cursor: default; opacity: .85; }
-.home-premium .bee-hero-3d .art-caption { bottom: 14px; }
-@keyframes bee-journey-dash { to { stroke-dashoffset: -160; } }
-@keyframes bee-compass-turn { from { rotate: 0deg; } to { rotate: 360deg; } }
-@media (prefers-reduced-motion: no-preference) {
-  .home-premium .bee-journey-light { animation: bee-journey-dash 16s linear infinite; }
-  .home-premium .bee-compass[data-spinning] .bee-compass-needle > span { animation: bee-compass-turn 1.2s cubic-bezier(.2,.6,.2,1) both; }
-  .home-premium .bee-hero-3d[data-motion-paused] :is(.hero-vtv-slot,.hero-vtv-float,.bee-journey-light,.bee-compass-needle > span) { animation-play-state: paused; }
-}
-@media (hover: hover) and (pointer: fine) {
-  .home-premium .bee-hero-3d .hero-vtv-card:hover { rotate: 0deg; translate: 0 -8px 32px; scale: 1.04; box-shadow: 0 22px 40px #193e3533; }
-  .home-premium .bee-compass:hover .bee-compass-rim { border-color: #f4c274; }
-  .home-premium .bee-motion-toggle:hover { background: #e5efe5; }
-}
-@media (max-width: 1199px) {
-  .home-premium .bee-hero-3d { min-height: 1040px; }
-  .home-premium .bee-hero-3d .hero-vtv-slot { width: clamp(176px, 52vw, 200px); --bee-float-distance: 9px; }
-  .home-premium .bee-hero-3d .hero-vtv-slot-design { top: 470px; --bee-float-distance: 11px; }
-  .home-premium .bee-hero-3d .hero-vtv-slot-health { top: 730px; --bee-float-distance: 8px; }
-  .home-premium .bee-compass-mount { width: 150px; height: 150px; top: 345px; left: 54%; }
-  .home-premium .bee-hero-3d .hero-vtv-card:focus-visible { translate: 0 -3px 12px; scale: 1.01; }
-  .home-premium .bee-hero-3d .art-caption { bottom: 18px; right: 18px; font-size: 10px; width: calc(50% - 28px); max-width: none; }
-  .home-premium .bee-motion-toggle { bottom: 18px; width: calc(50% - 28px); max-width: none; font-size: 10px; }
-  .home-premium #bee-compass-hint { margin-top: 20px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .home-premium .bee-hero-3d :is(.journey-map,.bee-compass-object) { transition: none; }
-  .home-premium .bee-hero-3d .journey-map { transform: none; }
-  .home-premium .bee-hero-3d .hero-vtv-card:is(:hover,:focus-visible,:active,[data-laban-pressed]) { rotate: var(--bee-hero-card-tilt); translate: none; scale: none; }
-  .home-premium .bee-compass:is(:active,[data-laban-pressed]) .bee-compass-object { scale: none; }
-}
-@supports not (transform-style: preserve-3d) {
-  .home-premium .bee-compass-object > span { transform: none; }
-  .home-premium .bee-compass-object { transform: rotate(-7deg); }
+@supports not (transform-style:preserve-3d) {
+  .home-premium .bee-reference-hero .bee-ref-world { transform:none; }
+  .home-premium .bee-reference-hero .hero-vtv-card { transform:rotate(var(--angle)); }
 }

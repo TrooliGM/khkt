@@ -410,3 +410,6 @@ Theo yêu cầu mới đã triển khai riêng Hero CSS3D (thân/mặt/kim/kính
 
 
 Preview Hero3D b72c1ac/Ggn63WgH đã READY ở https://khkt-6838nslfw-khkt3.vercel.app, source113/113khớp; Chrome truy cập thật chuyểnVercelLogin nên PreviewUI BLOCKED, không dùnglocalPASSthay. Production5b5cceb/9AnSnFSz và main775019c, cấu hình/env/auth giữ nguyên. Chưa Production; chờ phiên Preview có quyền và người dùng duyệt. Receipt docs/bee-hero-3d-preview.json.
+
+### Hero theo file tham chiếu — 03/11/2026
+Đã đọc/chạy file bee-3d-reference.html gốc trước sửa, hash547d3f69…; dùng đúng scene/world/SVG/material và5keyframes gốc, giữ video/route/player/logo/navbar thật. Worktree mới D:/ui-resources/bee-hero-reference-20261103, nhánh feat/bee-hero-reference-20261103 từ00932e0; localcũ nguyêntrạng. Chrome6width đốichiếugốc/Bee,16/22/13px, tilt/spin/focus/touch/reduce/2VTV1LIVE PASS;5Python+11Node,0JSexception. Có cặpảnh và4clip8s môphỏng; chưaPreviewUI/thiếtbịthật. Chi tiết docs/bee-hero-reference-checkpoint.md; chỉcommit/Preview, khôngmain/Production/DB/API/env.

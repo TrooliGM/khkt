@@ -1,0 +1,127 @@
+{
+  "reference_sha256": "547d3f69ddf83cfc72125fea0be9ae2eac9c493cd9cbe128bfe7e42f251fb630",
+  "capture": "Actual Chrome Page.screencastFrame JPEG with original timestamps; H264 30fps, no time acceleration",
+  "environment": "Local reference file / isolated Bee local server in desktop/mobile emulation, not Preview or physical devices",
+  "files": {
+    "reference-scene-320.png": {
+      "sha256": "b4ee6069d98c4f2a0693d74407d83517f7318caedefbd6d7b389b7b607b8d776"
+    },
+    "product-scene-320.png": {
+      "sha256": "99973b059bb02c5fc57ea94d67df42a36e7295b694ddcc9fce785e2f3179ef5a"
+    },
+    "reference-scene-360.png": {
+      "sha256": "68fa8ec557a9a4f9720e5375db5d7bd01931fe8daefb1631e5a99ab115dae5e5"
+    },
+    "product-scene-360.png": {
+      "sha256": "1974495756ec2d7def3f67ebc3b516955cbee5362b6708d71ac993ba09daf3c6"
+    },
+    "reference-scene-390.png": {
+      "sha256": "c28c9f2e744de7b8aa46ea37823e19ddab0d0a5bd62dce8a1ff2b9df1fba5494"
+    },
+    "product-scene-390.png": {
+      "sha256": "9c4a0902aec0784bc80f3d926cad2477bca0234af6890887f45b92fe6f1b45cd"
+    },
+    "reference-scene-412.png": {
+      "sha256": "7571b642688089fc3279df894a592c7d4cbbb98a279c25763b3e70a9610790b5"
+    },
+    "product-scene-412.png": {
+      "sha256": "2875165f89aa778cdd34664f892aa813797e9c03391c45564ab5a9720348345d"
+    },
+    "reference-scene-1280.png": {
+      "sha256": "b56b53f825f431b3950244bedb92b76479e32d825eb44080df3f74c11f7f6e27"
+    },
+    "product-scene-1280.png": {
+      "sha256": "7392374be80a8f6381cf341256246f498d52132d71fd67fe413bcea6fca6343c"
+    },
+    "reference-scene-1440.png": {
+      "sha256": "b56b53f825f431b3950244bedb92b76479e32d825eb44080df3f74c11f7f6e27"
+    },
+    "product-scene-1440.png": {
+      "sha256": "301320d7c92fd9b64f107807233b66011dc8a315e4583a200e5a8aed8edaef1d"
+    },
+    "reference-hero-390.png": {
+      "sha256": "d956ec8769aff1135cb55bad736a7b6048ff5efc5c965bac35f1f50a6ea28c10"
+    },
+    "product-hero-390.png": {
+      "sha256": "d794eff90800dbf58db12971acf57b72ffb097fd78c682ccba142025137e6e44"
+    },
+    "reference-hero-1440.png": {
+      "sha256": "a010cc6372a816fd502bed80a59f2fd7b85c2b2858b364390060fd59045a0293"
+    },
+    "product-hero-1440.png": {
+      "sha256": "f3eac318abdd5964203859a386bf83b7409a2ca188edc28d1e6eea05f8e5c27e"
+    },
+    "reference-1440.mp4": {
+      "sha256": "16bf2a3196279cafd656c8abd73d33809a4ea06b94291bc617563f1b6f86cbf7",
+      "file": "reference-1440.mp4",
+      "target_duration_seconds": 8,
+      "duration_seconds": 7.96,
+      "decoded_frames": 239,
+      "captured_frames": 236,
+      "captured_elapsed_seconds": 7.916604995727539,
+      "average_capture_fps": 29.81075854199689,
+      "encoded_fps": 30,
+      "first_capture_timestamp": 1793720999.828663,
+      "last_capture_timestamp": 1793721007.745268,
+      "entrance": false
+    },
+    "reference-1440-spin.png": {
+      "sha256": "ad2653ed054e121ccbbfc9bf6a5ff5a1a8dab8f312a8c59ccbc1b5e252baf9be",
+      "decoded_video_second": 4.5
+    },
+    "reference-390.mp4": {
+      "sha256": "7e273534aabe7012b11fc8b27047af1c65357ae80bbbf33087374960efdccd0c",
+      "file": "reference-390.mp4",
+      "target_duration_seconds": 8,
+      "duration_seconds": 8.0,
+      "decoded_frames": 240,
+      "captured_frames": 238,
+      "captured_elapsed_seconds": 7.933356046676636,
+      "average_capture_fps": 29.999914109451908,
+      "encoded_fps": 30,
+      "first_capture_timestamp": 1793721012.361991,
+      "last_capture_timestamp": 1793721020.295347,
+      "entrance": false
+    },
+    "reference-390-spin.png": {
+      "sha256": "e5d729418190b73f5d94804d3e1b71ef86fc7706f279e13c2fda744201f36f10",
+      "decoded_video_second": 4.5
+    },
+    "product-1440.mp4": {
+      "sha256": "97d7514cff13a4299785eb659d8cd88a4a461cd076e081bf63fc3486d61c8cd8",
+      "file": "product-1440.mp4",
+      "target_duration_seconds": 8,
+      "duration_seconds": 7.96,
+      "decoded_frames": 239,
+      "captured_frames": 237,
+      "captured_elapsed_seconds": 7.916601896286011,
+      "average_capture_fps": 29.937087036192388,
+      "encoded_fps": 30,
+      "first_capture_timestamp": 1793720949.745321,
+      "last_capture_timestamp": 1793720957.661923,
+      "entrance": false
+    },
+    "product-1440-spin.png": {
+      "sha256": "4d84c7ddae4172e617d23c59bc2ce88ade90fc64b08665afc33fb514bb2e0e8f",
+      "decoded_video_second": 4.5
+    },
+    "product-390.mp4": {
+      "sha256": "6b706c6ae36896aaed7d286d9bded5564d144ec2f3257b0f034e1deb7c7078c0",
+      "file": "product-390.mp4",
+      "target_duration_seconds": 8,
+      "duration_seconds": 8.0,
+      "decoded_frames": 240,
+      "captured_frames": 239,
+      "captured_elapsed_seconds": 7.9332239627838135,
+      "average_capture_fps": 30.126465749762286,
+      "encoded_fps": 30,
+      "first_capture_timestamp": 1793720962.728663,
+      "last_capture_timestamp": 1793720970.661887,
+      "entrance": false
+    },
+    "product-390-spin.png": {
+      "sha256": "75fff63dd4457bb626145c2e1362e936175ccb1d629e00c1fb30fe626ed62cca",
+      "decoded_video_second": 4.5
+    }
+  }
+}

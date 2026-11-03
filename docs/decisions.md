@@ -333,3 +333,6 @@ Người dùng cho phép tái cấu trúc riêng Hero với CSS3D/JS, giữ màu
 
 
 Hero3D đã có Preview READY/source113khớp nhưng UI URL thật vẫn bịVercelAuthchặn. Quyết định giữ bảo vệ và dừng trướcProduction theo yêu cầu; không gọi đây là nghiệm thu Preview. Main/Production/env/auth không đổi. Source b72c1ac, receipt docs/bee-hero-3d-preview.json.
+
+### Ưu tiên bản tham chiếu Bee đã duyệt — 03/11/2026
+Người dùng cung cấp HTMLthamchiếu và yêu cầu đọc/chạy trước sửa. Đã thực hiện, file giữ nguyên; dùng thiết kế scene540PC/500mobile thực tế, world nghiêng chung, path/compass và5keyframes nguyên gốc. Chấp nhận cách đan mép thẻ/la bàn của reference mới thay tiêu chí bbox tách rời cũ, giữ tâmPlay có hit-target; không nhập modal/nav/device-switch hoặc ảnhbase64giả. ChỉHero/nhánhriêng/Preview; giữ chức năng thật, tôn trọngreduce và bảo vệVercel; chưamain/Production. Xem docs/bee-hero-reference-checkpoint.md.
