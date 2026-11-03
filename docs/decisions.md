@@ -318,3 +318,5 @@ Người dùng cho phép tăng kích thước/tinh chỉnh vị trí và chiều
 ### Hero có chuyển động tự động — đã xác nhận 03/11/2026
 
 Yêu cầu mới bổ sung fade/nâng lệch nhau và float tự động trên PC/mobile; giữ các góc/nguồn/bố cục và reduced-motion. Dùng wrapper riêng, không ghi đè transform tương tác; không ép bật animation khi giảm chuyển động. Pause thẻ đúngID trong toàn thời gian hộp phát mở, giữ timeline, resume khi đóng/rời focus; không sửa player/API. Chỉ commit thay đổi thuộc nhiệm vụ và tạo Preview project hiện có, không main/Production/database/env. Kiểm thử phải có số đo theo thời gian, không chỉ screenshot hoặc tênCSS; đã có chuỗi mẫu local sáu viewport, không được coi là điện thoại thật/PreviewUI. Xem `docs/bee-hero-motion-checkpoint.md`.
+
+Đã tạo Preview d5557d2/78rxTUurp READY và xác minh source111file; giữ cấu hình/xác thực/Production. Số đo motion/pause-resume là local; URL302 khiến hậu kiểm UI Preview còn BLOCKED. Không cấp quyền main/Production hoặc thay chính sách bảo vệ để vượt blocker này.

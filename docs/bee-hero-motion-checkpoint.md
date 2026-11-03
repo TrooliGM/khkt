@@ -36,3 +36,11 @@ Ví dụ390px, giá trị translateY thực của ba lớp float: t0ms `[1,3456;
 - Hồi quy local sáu viewport: section VTV3cộtPC/1cộtmobile, tab/keyboard/đổi nhanh/cảnh/lựa chọn/reload/BackForward PASS. Python5/5, Node11/11, JS syntax và diff-check PASS. Không sửa Truyện/Chat hoặc backend/API/auth/database/quota.
 - Bằng chứng đã lưu: `docs/bee-hero-motion-qa.json`; raw đầy đủ `artifacts/hero-motion-qa.json`, trước sửa `artifacts/hero-motion-before.json`. Ảnh local390/1440: `artifacts/hero-motion-390.png`, `artifacts/hero-motion-1440.png`; ảnh chỉ minh họa, bằng chứng chuyển động là chuỗi số đo.
 - Chưa điện thoại thật, Google/Member/Neon/DeepSeek LIVE mới. Preview mới chưa được tạo ở mốc local này; kết quả local không được ghi thành PASS giao diện Preview. Chỉ được commit nhánh hiện tại/tạo Preview; không push main/Production/env/database.
+
+## Preview đã tạo và đối chiếu — 03/11/2026
+
+- Source **`d5557d2419a8dcffe58c1370e90708d13ad934bb`**, gitDirty0. Runtime chỉ `index.html`, `public/index.html`, `public/assets/home-vtv.css`, `public/assets/home-vtv.js`; hai bài browser test và tài liệu liên quan commit cùng nhiệm vụ. Các file hiệu ứng cũ/nguồn/player/Truyện/Chat/backend không đổi.
+- **https://khkt-c7d1zfk7s-khkt3.vercel.app**, deployment **`dpl_78rxTUurp4ty4w48t4kUQNY3Gfso`**, **READY**, targetnull/Preview, đúng project hiện có **khkt3/khkt**, ID `prj_ZYNrx6mJp1SUWEX7vGO8c98G7489`. CLI dry đúng worktree sạch; source Vercel **111/111file SHA-1 khớp** file đã upload, không có env/artifacts/tests/docs/secrets.
+- Kế thừa cấu hình Preview đầy đủ từ `dpl_AB2hXUwnmhsT4mQQKEzFZURQkfrW`. Project/env/auth fingerprint trước/sau giống nhau. Production vẫn `dpl_7vghFyBNZTqNyDLsGMaZ8N71S693`, SHA ea8d53c; không đổi domain/config/database, không deploy Production hoặc push/merge main.
+- URL trả **302 sang Vercel Authentication**. Kiểm chuyển động trực tiếp trên Preview **BLOCKED** nếu chưa đăng nhập tài khoản có quyền project; không tạo bypass/tắt bảo vệ. READY/sourcehash không phải bằng chứng animation đã được quan sát trên Preview.
+- Bằng chứng thực thi là đo Chrome **local** sáu viewport, có mẫu opacity/transform/bounding-box trước/sau và pause/resume cùng hai video LIVE. Không đổi nhãn thành điện thoại thật, kiểm Preview hoặc AI/auth/database LIVE. Receipt `docs/bee-hero-motion-preview.json`; tài liệu hậu kiểm commit riêng, không redeploy docs-only.
