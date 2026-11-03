@@ -308,3 +308,8 @@ Người dùng yêu cầu tiếp tục từ51c43eb, thực sự thay3thẻ Hero 
 ### Preview VTV/tab — kết quả và giới hạn đã ghi nhận 2026-11-02
 
 Đã tạo đúng Preview của ea8d53c bằng project hiện có, kiểm source111file/SHA/READY và giữ nguyên Production. Không thay Authentication để vượt302; không coi metadata/sourcehash là bằng chứng tương tác Preview. Hai nhúng VTV1 đã PLAYING/time-tăng tại local; VTV24 xử lý bằng link nguồn theo chỉ thị mới nên không bypass hoặc thayclip. Biên bản ở docs/bee-vtv-preview-deployment.json; chưa cấp quyền Production/main.
+
+
+# Khung Hero VTV lớn hơn — yêu cầu đã xác nhận 03/11/2026
+
+Người dùng cho phép tăng kích thước/tinh chỉnh vị trí và chiều cao Hero, giữ hai vùng PC/nội dung trái/chi tiết trang trí, không thêm section. Tên ngắn theo yêu cầu dùng riêng trên ba thẻ; tên video gốc và nguồn phát sóng/kênh đăng vẫn đầy đủ ở nội dung đã có. Giữ góc nghiêng đã duyệt; CSS bổ trợ chỉ nâng hover/focus lên4px, không sửa commit51c43eb. Được commit nhánh hiện tại và tạo Preview project hiện có, không Production/main/env/database/auth. Kiểm local không được gọi PASS Preview nếu bị Authentication chặn; nguồn VTV24 vẫn link-only. Xem `docs/bee-hero-video-layout-checkpoint.md`.

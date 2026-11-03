@@ -385,3 +385,8 @@ Theo yêu cầu mới, thay đúng3thẻ Hero bằng thumbnail/Play/tên VTV, gi
 ### VTV Hero/tab Preview — đã READY 2026-11-02
 
 Đã commit nguồn ea8d53c (giữ51c43eb) và tạo https://khkt-fonbmdvmq-khkt3.vercel.app, dpl_6hz6daDLjZ4xc861jycrVCtdvjyG READY/Preview/SHA khớp/111sourcefile khớp. Cấu hình Preview kế thừa9nUF; ProductionDYibhD2P, env/auth/project không đổi. HTTP302VercelAuthentication giữ nguyên; UI trực tiếp trên Preview BLOCKED, cần tài khoản có quyền. Local6width/2LIVEVTV1 và VTV24sourceLink PASS là bằng chứng riêng. Không push main hoặc Production/migration/reset. docs/bee-vtv-tabs-checkpoint.md và bee-vtv-preview-deployment.json.
+
+
+# Hero video dễ đọc hơn — 03/11/2026
+
+Theo yêu cầu mới, tăng ba khung VTV quanh la bàn thành thẻ thumbnail16:9 lớn, Play44px, nguồn11px/tên14px và ba tiêu đề ngắn đã duyệt. Chỉ HTML/CSS Hero, giữ góc−5/+4/−3 và chức năng cũ; không sửa player/nguồn/tab/truyện/backend/dữ liệu. Mảng cam là dấu tích SVG có sẵn, đã giữ và tránh bị thẻ che. Chrome mô phỏng6width320/360/390/412/1280/1440/hover/focus/chạm nhanh/reduced-motion/Video-Truyện/state PASS; hai nhúng VTV1 LIVE mới PASS, VTV24 chỉ link nguồn, không vượt hạn chế. Python5/Node11 PASS; chưa điện thoại thật/AI-auth-DB LIVE mới. Đang chốt commit/Preview, chưa Production hoặc push main. Chi tiết `docs/bee-hero-video-layout-checkpoint.md`.

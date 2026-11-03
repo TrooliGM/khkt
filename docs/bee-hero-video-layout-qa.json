@@ -1,0 +1,970 @@
+{
+  "status": "PASS",
+  "origin": "http://127.0.0.1:8078",
+  "environment": "Chrome desktop/mobile viewport emulation; not physical phones",
+  "fixtures": false,
+  "widths": {
+    "320": {
+      "before_card_boxes": [
+        {
+          "x": 10,
+          "y": 49,
+          "w": 203,
+          "h": 63
+        },
+        {
+          "x": 66,
+          "y": 263,
+          "w": 204,
+          "h": 63
+        },
+        {
+          "x": 12,
+          "y": 348,
+          "w": 176,
+          "h": 63
+        }
+      ],
+      "after_card_boxes": [
+        {
+          "x": 18,
+          "y": 52,
+          "w": 176,
+          "h": 175
+        },
+        {
+          "x": 86,
+          "y": 410,
+          "w": 176,
+          "h": 175
+        },
+        {
+          "x": 18,
+          "y": 635,
+          "w": 176,
+          "h": 175
+        }
+      ],
+      "hero_height": 900,
+      "thumbnails": [
+        {
+          "width": 158,
+          "height": 89,
+          "url": "https://i.ytimg.com/vi/STMVMqsehH8/hqdefault.jpg"
+        },
+        {
+          "width": 158,
+          "height": 89,
+          "url": "https://i.ytimg.com/vi/S2jMYvxqau4/hqdefault.jpg"
+        },
+        {
+          "width": 158,
+          "height": 89,
+          "url": "https://i.ytimg.com/vi/N43JWY1-4BU/hqdefault.jpg"
+        }
+      ],
+      "visible_titles": [
+        "Hướng nghiệp học sinh",
+        "Ngành Công tác xã hội",
+        "Giám sát hàng hóa thông minh"
+      ],
+      "visual_bounds": {
+        "cards": [
+          {
+            "x": 11,
+            "y": 45,
+            "w": 191,
+            "h": 190
+          },
+          {
+            "x": 80,
+            "y": 404,
+            "w": 188,
+            "h": 187
+          },
+          {
+            "x": 14,
+            "y": 631,
+            "w": 185,
+            "h": 184
+          }
+        ],
+        "compass": {
+          "x": 106,
+          "y": 276,
+          "w": 90,
+          "h": 90
+        },
+        "badge": {
+          "x": 43,
+          "y": 377,
+          "w": 24,
+          "h": 24
+        },
+        "orbit": {
+          "x": 101,
+          "y": 0,
+          "w": 161,
+          "h": 41
+        }
+      },
+      "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+      "converted_hero_hover_touch_keyboard_rapid_reduced_motion": "PASS",
+      "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS",
+      "segmented_tabs_keyboard_rapid_state_reload_history_reduced_motion": "PASS"
+    },
+    "360": {
+      "before_card_boxes": [
+        {
+          "x": 10,
+          "y": 49,
+          "w": 203,
+          "h": 63
+        },
+        {
+          "x": 106,
+          "y": 263,
+          "w": 204,
+          "h": 63
+        },
+        {
+          "x": 12,
+          "y": 348,
+          "w": 176,
+          "h": 63
+        }
+      ],
+      "after_card_boxes": [
+        {
+          "x": 18,
+          "y": 52,
+          "w": 187,
+          "h": 181
+        },
+        {
+          "x": 115,
+          "y": 410,
+          "w": 187,
+          "h": 181
+        },
+        {
+          "x": 18,
+          "y": 635,
+          "w": 187,
+          "h": 181
+        }
+      ],
+      "hero_height": 900,
+      "thumbnails": [
+        {
+          "width": 169,
+          "height": 95,
+          "url": "https://i.ytimg.com/vi/STMVMqsehH8/hqdefault.jpg"
+        },
+        {
+          "width": 169,
+          "height": 95,
+          "url": "https://i.ytimg.com/vi/S2jMYvxqau4/hqdefault.jpg"
+        },
+        {
+          "width": 169,
+          "height": 95,
+          "url": "https://i.ytimg.com/vi/N43JWY1-4BU/hqdefault.jpg"
+        }
+      ],
+      "visible_titles": [
+        "Hướng nghiệp học sinh",
+        "Ngành Công tác xã hội",
+        "Giám sát hàng hóa thông minh"
+      ],
+      "visual_bounds": {
+        "cards": [
+          {
+            "x": 10,
+            "y": 44,
+            "w": 202,
+            "h": 197
+          },
+          {
+            "x": 109,
+            "y": 404,
+            "w": 199,
+            "h": 194
+          },
+          {
+            "x": 13,
+            "y": 630,
+            "w": 196,
+            "h": 191
+          }
+        ],
+        "compass": {
+          "x": 121,
+          "y": 270,
+          "w": 102,
+          "h": 102
+        },
+        "badge": {
+          "x": 49,
+          "y": 386,
+          "w": 27,
+          "h": 27
+        },
+        "orbit": {
+          "x": 141,
+          "y": 0,
+          "w": 161,
+          "h": 41
+        }
+      },
+      "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+      "converted_hero_hover_touch_keyboard_rapid_reduced_motion": "PASS",
+      "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS",
+      "segmented_tabs_keyboard_rapid_state_reload_history_reduced_motion": "PASS"
+    },
+    "390": {
+      "before_card_boxes": [
+        {
+          "x": 10,
+          "y": 49,
+          "w": 203,
+          "h": 63
+        },
+        {
+          "x": 136,
+          "y": 263,
+          "w": 204,
+          "h": 63
+        },
+        {
+          "x": 12,
+          "y": 348,
+          "w": 176,
+          "h": 63
+        }
+      ],
+      "after_card_boxes": [
+        {
+          "x": 18,
+          "y": 52,
+          "w": 203,
+          "h": 190
+        },
+        {
+          "x": 129,
+          "y": 410,
+          "w": 203,
+          "h": 190
+        },
+        {
+          "x": 18,
+          "y": 635,
+          "w": 203,
+          "h": 190
+        }
+      ],
+      "hero_height": 900,
+      "thumbnails": [
+        {
+          "width": 185,
+          "height": 104,
+          "url": "https://i.ytimg.com/vi/STMVMqsehH8/hqdefault.jpg"
+        },
+        {
+          "width": 185,
+          "height": 104,
+          "url": "https://i.ytimg.com/vi/S2jMYvxqau4/hqdefault.jpg"
+        },
+        {
+          "width": 185,
+          "height": 104,
+          "url": "https://i.ytimg.com/vi/N43JWY1-4BU/hqdefault.jpg"
+        }
+      ],
+      "visible_titles": [
+        "Hướng nghiệp học sinh",
+        "Ngành Công tác xã hội",
+        "Giám sát hàng hóa thông minh"
+      ],
+      "visual_bounds": {
+        "cards": [
+          {
+            "x": 10,
+            "y": 44,
+            "w": 219,
+            "h": 207
+          },
+          {
+            "x": 123,
+            "y": 403,
+            "w": 216,
+            "h": 204
+          },
+          {
+            "x": 13,
+            "y": 630,
+            "w": 212,
+            "h": 200
+          }
+        ],
+        "compass": {
+          "x": 133,
+          "y": 266,
+          "w": 112,
+          "h": 112
+        },
+        "badge": {
+          "x": 54,
+          "y": 392,
+          "w": 30,
+          "h": 30
+        },
+        "orbit": {
+          "x": 171,
+          "y": 0,
+          "w": 161,
+          "h": 41
+        }
+      },
+      "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+      "converted_hero_hover_touch_keyboard_rapid_reduced_motion": "PASS",
+      "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS",
+      "segmented_tabs_keyboard_rapid_state_reload_history_reduced_motion": "PASS"
+    },
+    "412": {
+      "before_card_boxes": [
+        {
+          "x": 10,
+          "y": 49,
+          "w": 203,
+          "h": 63
+        },
+        {
+          "x": 158,
+          "y": 263,
+          "w": 204,
+          "h": 63
+        },
+        {
+          "x": 12,
+          "y": 348,
+          "w": 176,
+          "h": 63
+        }
+      ],
+      "after_card_boxes": [
+        {
+          "x": 18,
+          "y": 52,
+          "w": 214,
+          "h": 196
+        },
+        {
+          "x": 140,
+          "y": 410,
+          "w": 214,
+          "h": 196
+        },
+        {
+          "x": 18,
+          "y": 635,
+          "w": 214,
+          "h": 196
+        }
+      ],
+      "hero_height": 900,
+      "thumbnails": [
+        {
+          "width": 196,
+          "height": 110,
+          "url": "https://i.ytimg.com/vi/STMVMqsehH8/hqdefault.jpg"
+        },
+        {
+          "width": 196,
+          "height": 110,
+          "url": "https://i.ytimg.com/vi/S2jMYvxqau4/hqdefault.jpg"
+        },
+        {
+          "width": 196,
+          "height": 110,
+          "url": "https://i.ytimg.com/vi/N43JWY1-4BU/hqdefault.jpg"
+        }
+      ],
+      "visible_titles": [
+        "Hướng nghiệp học sinh",
+        "Ngành Công tác xã hội",
+        "Giám sát hàng hóa thông minh"
+      ],
+      "visual_bounds": {
+        "cards": [
+          {
+            "x": 10,
+            "y": 43,
+            "w": 231,
+            "h": 214
+          },
+          {
+            "x": 133,
+            "y": 403,
+            "w": 227,
+            "h": 211
+          },
+          {
+            "x": 13,
+            "y": 630,
+            "w": 224,
+            "h": 207
+          }
+        ],
+        "compass": {
+          "x": 141,
+          "y": 263,
+          "w": 119,
+          "h": 119
+        },
+        "badge": {
+          "x": 57,
+          "y": 397,
+          "w": 32,
+          "h": 32
+        },
+        "orbit": {
+          "x": 193,
+          "y": 0,
+          "w": 161,
+          "h": 41
+        }
+      },
+      "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+      "converted_hero_hover_touch_keyboard_rapid_reduced_motion": "PASS",
+      "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS",
+      "segmented_tabs_keyboard_rapid_state_reload_history_reduced_motion": "PASS"
+    },
+    "1280": {
+      "before_card_boxes": [
+        {
+          "x": 12,
+          "y": 74,
+          "w": 247,
+          "h": 73
+        },
+        {
+          "x": 298,
+          "y": 185,
+          "w": 248,
+          "h": 73
+        },
+        {
+          "x": 24,
+          "y": 362,
+          "w": 217,
+          "h": 73
+        }
+      ],
+      "after_card_boxes": [
+        {
+          "x": 20,
+          "y": 20,
+          "w": 230,
+          "h": 205
+        },
+        {
+          "x": 308,
+          "y": 430,
+          "w": 230,
+          "h": 205
+        },
+        {
+          "x": 28,
+          "y": 489,
+          "w": 230,
+          "h": 205
+        }
+      ],
+      "hero_height": 720,
+      "thumbnails": [
+        {
+          "width": 212,
+          "height": 119,
+          "url": "https://i.ytimg.com/vi/STMVMqsehH8/hqdefault.jpg"
+        },
+        {
+          "width": 212,
+          "height": 119,
+          "url": "https://i.ytimg.com/vi/S2jMYvxqau4/hqdefault.jpg"
+        },
+        {
+          "width": 212,
+          "height": 119,
+          "url": "https://i.ytimg.com/vi/N43JWY1-4BU/hqdefault.jpg"
+        }
+      ],
+      "visible_titles": [
+        "Hướng nghiệp học sinh",
+        "Ngành Công tác xã hội",
+        "Giám sát hàng hóa thông minh"
+      ],
+      "visual_bounds": {
+        "cards": [
+          {
+            "x": 11,
+            "y": 10,
+            "w": 247,
+            "h": 225
+          },
+          {
+            "x": 301,
+            "y": 422,
+            "w": 244,
+            "h": 221
+          },
+          {
+            "x": 23,
+            "y": 483,
+            "w": 241,
+            "h": 217
+          }
+        ],
+        "compass": {
+          "x": 220,
+          "y": 246,
+          "w": 158,
+          "h": 158
+        },
+        "badge": {
+          "x": 108,
+          "y": 424,
+          "w": 42,
+          "h": 42
+        },
+        "orbit": {
+          "x": 357,
+          "y": 21,
+          "w": 173,
+          "h": 41
+        }
+      },
+      "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+      "converted_hero_hover_touch_keyboard_rapid_reduced_motion": "PASS",
+      "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS",
+      "segmented_tabs_keyboard_rapid_state_reload_history_reduced_motion": "PASS"
+    },
+    "1440": {
+      "before_card_boxes": [
+        {
+          "x": 12,
+          "y": 74,
+          "w": 247,
+          "h": 73
+        },
+        {
+          "x": 336,
+          "y": 185,
+          "w": 248,
+          "h": 73
+        },
+        {
+          "x": 24,
+          "y": 362,
+          "w": 217,
+          "h": 73
+        }
+      ],
+      "after_card_boxes": [
+        {
+          "x": 20,
+          "y": 20,
+          "w": 240,
+          "h": 211
+        },
+        {
+          "x": 336,
+          "y": 430,
+          "w": 240,
+          "h": 211
+        },
+        {
+          "x": 28,
+          "y": 483,
+          "w": 240,
+          "h": 211
+        }
+      ],
+      "hero_height": 720,
+      "thumbnails": [
+        {
+          "width": 222,
+          "height": 125,
+          "url": "https://i.ytimg.com/vi/STMVMqsehH8/hqdefault.jpg"
+        },
+        {
+          "width": 222,
+          "height": 125,
+          "url": "https://i.ytimg.com/vi/S2jMYvxqau4/hqdefault.jpg"
+        },
+        {
+          "width": 222,
+          "height": 125,
+          "url": "https://i.ytimg.com/vi/N43JWY1-4BU/hqdefault.jpg"
+        }
+      ],
+      "visible_titles": [
+        "Hướng nghiệp học sinh",
+        "Ngành Công tác xã hội",
+        "Giám sát hàng hóa thông minh"
+      ],
+      "visual_bounds": {
+        "cards": [
+          {
+            "x": 11,
+            "y": 10,
+            "w": 257,
+            "h": 231
+          },
+          {
+            "x": 329,
+            "y": 422,
+            "w": 254,
+            "h": 227
+          },
+          {
+            "x": 23,
+            "y": 477,
+            "w": 251,
+            "h": 223
+          }
+        ],
+        "compass": {
+          "x": 239,
+          "y": 246,
+          "w": 158,
+          "h": 158
+        },
+        "badge": {
+          "x": 127,
+          "y": 424,
+          "w": 42,
+          "h": 42
+        },
+        "orbit": {
+          "x": 395,
+          "y": 21,
+          "w": 173,
+          "h": 41
+        }
+      },
+      "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+      "converted_hero_hover_touch_keyboard_rapid_reduced_motion": "PASS",
+      "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS",
+      "segmented_tabs_keyboard_rapid_state_reload_history_reduced_motion": "PASS"
+    }
+  },
+  "playback": {
+    "STMVMqsehH8": {
+      "url": "https://www.youtube.com/watch?v=STMVMqsehH8",
+      "expected_id": "STMVMqsehH8",
+      "source_label": "VTV24",
+      "channel_name": "VTV24",
+      "status": "SOURCE_LINK_PASS",
+      "embed": "BLOCKED_BY_PUBLISHER_NOT_RETRIED",
+      "iframe_created": false
+    },
+    "S2jMYvxqau4": {
+      "url": "https://www.youtube.com/watch?v=S2jMYvxqau4",
+      "expected_id": "S2jMYvxqau4",
+      "source_label": "VTV1",
+      "channel_name": "VIỆN ĐÀO TẠO Y HỌC DỰ PHÒNG & Y TẾ CÔNG CỘNG",
+      "status": "PASS",
+      "live_state": 1,
+      "actual_id": "S2jMYvxqau4",
+      "clock_from": 1.0025970400543214,
+      "clock_to": 2.5123321258850098,
+      "duration": 143.281
+    },
+    "N43JWY1-4BU": {
+      "url": "https://www.youtube.com/watch?v=N43JWY1-4BU",
+      "expected_id": "N43JWY1-4BU",
+      "source_label": "VTV1",
+      "channel_name": "HẢI QUAN VIỆT NAM - VIETNAM CUSTOMS",
+      "status": "PASS",
+      "live_state": 1,
+      "actual_id": "N43JWY1-4BU",
+      "clock_from": 1.0984450190734862,
+      "clock_to": 2.6037009904632566,
+      "duration": 345.461
+    }
+  },
+  "ai_auth_database": "Not exercised; no website data writes",
+  "revision": "Large Hero posters; source/player unchanged from ea8d53c",
+  "js_errors": 0,
+  "playback_live": true,
+  "all_video_frames_destroyed_on_close": true,
+  "date": "2026-11-03",
+  "base_commit": "08ea7dfedb6e6da74f38c6ed9a4a67c1941cd35d",
+  "inherited_runtime": "ea8d53cda15c986ab6da08a46feb357af9182f71",
+  "scope_checks": {
+    "homepage_outside_hero_unchanged": true,
+    "root_public_html_equal": true,
+    "svg_decorations_unchanged": true,
+    "fullsize_section_and_modal_css_unchanged": true,
+    "protected_paths_unchanged": [
+      "public/assets/home-premium.css",
+      "public/assets/interaction-motion.js",
+      "public/assets/home-vtv.js",
+      "public/assets/home-vtv-videos.js",
+      "public/assets/youtube-player.js",
+      "stories.html",
+      "public/stories.html",
+      "public/assets/stories.js",
+      "public/assets/story-tabs.css",
+      "data",
+      "advisor",
+      "app.py",
+      "firebase_auth.py",
+      "vercel.json"
+    ],
+    "tilt_commit_is_ancestor": true
+  },
+  "python_tests": {
+    "passed": 5,
+    "failed": 0
+  },
+  "node_tests": {
+    "passed": 11,
+    "failed": 0
+  },
+  "final_screenshot_layout_checks": {
+    "390": {
+      "before_card_boxes": [
+        {
+          "x": 10,
+          "y": 49,
+          "w": 203,
+          "h": 63
+        },
+        {
+          "x": 136,
+          "y": 263,
+          "w": 204,
+          "h": 63
+        },
+        {
+          "x": 12,
+          "y": 348,
+          "w": 176,
+          "h": 63
+        }
+      ],
+      "after_card_boxes": [
+        {
+          "x": 18,
+          "y": 52,
+          "w": 203,
+          "h": 190
+        },
+        {
+          "x": 129,
+          "y": 410,
+          "w": 203,
+          "h": 190
+        },
+        {
+          "x": 18,
+          "y": 635,
+          "w": 203,
+          "h": 190
+        }
+      ],
+      "hero_height": 900,
+      "thumbnails": [
+        {
+          "width": 185,
+          "height": 104,
+          "url": "https://i.ytimg.com/vi/STMVMqsehH8/hqdefault.jpg"
+        },
+        {
+          "width": 185,
+          "height": 104,
+          "url": "https://i.ytimg.com/vi/S2jMYvxqau4/hqdefault.jpg"
+        },
+        {
+          "width": 185,
+          "height": 104,
+          "url": "https://i.ytimg.com/vi/N43JWY1-4BU/hqdefault.jpg"
+        }
+      ],
+      "visible_titles": [
+        "Hướng nghiệp học sinh",
+        "Ngành Công tác xã hội",
+        "Giám sát hàng hóa thông minh"
+      ],
+      "visual_bounds": {
+        "cards": [
+          {
+            "x": 10,
+            "y": 44,
+            "w": 219,
+            "h": 207
+          },
+          {
+            "x": 123,
+            "y": 403,
+            "w": 216,
+            "h": 204
+          },
+          {
+            "x": 13,
+            "y": 630,
+            "w": 212,
+            "h": 200
+          }
+        ],
+        "compass": {
+          "x": 133,
+          "y": 266,
+          "w": 112,
+          "h": 112
+        },
+        "badge": {
+          "x": 54,
+          "y": 392,
+          "w": 30,
+          "h": 30
+        },
+        "orbit": {
+          "x": 171,
+          "y": 0,
+          "w": 161,
+          "h": 41
+        }
+      },
+      "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+      "converted_hero_hover_touch_keyboard_rapid_reduced_motion": "PASS",
+      "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS"
+    },
+    "1440": {
+      "before_card_boxes": [
+        {
+          "x": 12,
+          "y": 74,
+          "w": 247,
+          "h": 73
+        },
+        {
+          "x": 336,
+          "y": 185,
+          "w": 248,
+          "h": 73
+        },
+        {
+          "x": 24,
+          "y": 362,
+          "w": 217,
+          "h": 73
+        }
+      ],
+      "after_card_boxes": [
+        {
+          "x": 20,
+          "y": 20,
+          "w": 240,
+          "h": 211
+        },
+        {
+          "x": 336,
+          "y": 430,
+          "w": 240,
+          "h": 211
+        },
+        {
+          "x": 28,
+          "y": 483,
+          "w": 240,
+          "h": 211
+        }
+      ],
+      "hero_height": 720,
+      "thumbnails": [
+        {
+          "width": 222,
+          "height": 125,
+          "url": "https://i.ytimg.com/vi/STMVMqsehH8/hqdefault.jpg"
+        },
+        {
+          "width": 222,
+          "height": 125,
+          "url": "https://i.ytimg.com/vi/S2jMYvxqau4/hqdefault.jpg"
+        },
+        {
+          "width": 222,
+          "height": 125,
+          "url": "https://i.ytimg.com/vi/N43JWY1-4BU/hqdefault.jpg"
+        }
+      ],
+      "visible_titles": [
+        "Hướng nghiệp học sinh",
+        "Ngành Công tác xã hội",
+        "Giám sát hàng hóa thông minh"
+      ],
+      "visual_bounds": {
+        "cards": [
+          {
+            "x": 11,
+            "y": 10,
+            "w": 257,
+            "h": 231
+          },
+          {
+            "x": 329,
+            "y": 422,
+            "w": 254,
+            "h": 227
+          },
+          {
+            "x": 23,
+            "y": 477,
+            "w": 251,
+            "h": 223
+          }
+        ],
+        "compass": {
+          "x": 239,
+          "y": 246,
+          "w": 158,
+          "h": 158
+        },
+        "badge": {
+          "x": 127,
+          "y": 424,
+          "w": 42,
+          "h": 42
+        },
+        "orbit": {
+          "x": 395,
+          "y": 21,
+          "w": 173,
+          "h": 41
+        }
+      },
+      "hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link": "PASS",
+      "converted_hero_hover_touch_keyboard_rapid_reduced_motion": "PASS",
+      "three_cards_responsive_real_thumbnails_no_eager_iframes": "PASS"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "artifacts/vtv-hero-large-390.png",
+      "sha256": "111a54e84bf4dec65b22fdd1912ae936ad1f871567c12a214b4ad7825e4a35bb"
+    },
+    {
+      "file": "artifacts/vtv-hero-large-1440.png",
+      "sha256": "6513e736265f81304c6e3123cc901b6be5d0064325c49feb7d5f05b92091c46a"
+    }
+  ],
+  "limits": [
+    "Chrome emulation, not physical phones",
+    "VTV24 embedding remains prohibited; source link only",
+    "No new Google/Member/Neon/DeepSeek LIVE test",
+    "Preview UI is separate from local evidence"
+  ]
+}
