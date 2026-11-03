@@ -341,3 +341,5 @@ Người dùng cung cấp HTMLthamchiếu và yêu cầu đọc/chạy trước 
 
 ### Gọn Hero và thay nguồn theo nghề — 03/11/2026
 Người dùng yêu cầu bỏ controls, giữ thiết kế3D và chỉđổi3videoHero. Đã tách hero-vtv-videos.js khỏi sectiondưới/catalog200. Chọn phi công/báochí/mỹthuật từVTV24chínhthức; kếtquả IFrame thực ownerblocked được ưu tiên hơn metadata playableInEmbedtrue, chuyển cả3thành nativeanchornguồn. Khôngcốvượtchặn hoặc đưa3thẻ lỗi vào modal. Giữreducedmotion, chỉcommitnhánh/Preview, khôngProduction/main/API/DB/quota. Xem docs/bee-hero-careers-checkpoint.md.
+
+Preview910d4a2 READY/source114khớp, vẫnAuth302 nên chưa nghiệmthuUIđãdeploy. Giữpolicynguồnchínhthức cho3nhúng bịpublisherchặn, khôngbypass; Production/main/cấuhình nguyêntrạng. Receipt docs/bee-hero-careers-preview.json.

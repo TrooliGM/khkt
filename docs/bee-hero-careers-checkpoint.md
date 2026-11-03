@@ -33,4 +33,8 @@ Cả ba do kênh **VTV24** chính thức `https://www.youtube.com/@vtv24`, chann
 
 ## Preview
 
-Chỉ tạo Preview project Vercel hiện có, đúng runtime SHA sau commit; receipt sẽ ở `docs/bee-hero-careers-preview.json`. Nếu URL yêu cầu Vercel Authentication thì UI Preview BLOCKED, không dùng local PASS hoặc sourcehash thay thế. Không tự tắt bảo vệ, push/merge main hoặc deploy Production. Production baseline5b5cceb/9AnSnFSz, main775019c; hậu kiểm fingerprint riêng sau Preview.
+**Runtime SHA `910d4a24269acebb9d15d134505242de2bcf4fce`**, Preview **https://khkt-56ppfg120-khkt3.vercel.app/**, deployment **`dpl_8Kc2rgx6YijmC8zLac4ALnBPeDWY`**, READY/target Preview; **114/114 source file SHA-1 khớp** commit. Project hiện có `khkt3/khkt`, không đổi ID; kế thừa cấu hình Preview đầy đủ từ `dpl_5Y86nASuRPo3fAoRssHaPFLhhLCB`, không tải docs/tests/tools/secrets hoặc QA env. Receipt `docs/bee-hero-careers-preview.json`.
+
+**UI Preview BLOCKED**: HTTP302 và Chrome156 mở đúng URL mới chuyển tới `https://vercel.com/login`. Không đọc được computed styles/animation ứng dụng trên Preview; không dùng local PASS/READY/sourcehash thay cho UI PASS. Giữ Authentication, không tạo bypass.
+
+Hậu kiểm Vercel xác minh Production vẫn5b5cceb/9AnSnFSz, main775019c và project/env/auth/config fingerprint không đổi. Không push/merge main, deploy Production, migration/reset dữ liệu/quota hoặc thay API. Commit hậu kiểm chỉ docs, runtime vẫn910d4a2.

@@ -418,3 +418,5 @@ Preview reference9d6f037/5Y86nASu đã READY ở https://khkt-cy6zgpigq-khkt3.ve
 
 ### Hero ba nghề VTV — 03/11/2026
 Nhánh feat/bee-hero-careers-20261103 từd0e2a18: bỏ hint/nút pause và khoảngtrống, giữ 3D/anchors/keyframes/reduce. ChỉHero đổi sang phi công/phóngviên/họasĩ trên VTV24chínhthức. Metadatacho nhúng nhưng IFrame thật cả3báo ownerblocked nên dùngPlay/linknguồn, khôngbypass. Chrome6width UI/motion và6lượt click/touch/source/Back PASS0JSerrors;5Python+7subtestsPASS, khôngphát200video. ModuleHeroriêng, sectionVTVdưới/data200/backenddịchvụ khôngđổi. Đangcommit/Preview; chưamain/Production. Chi tiết docs/bee-hero-careers-checkpoint.md và source/QAjson.
+
+Preview Hero3nghề910d4a2/8Kc2rgx6 đã READY tại https://khkt-56ppfg120-khkt3.vercel.app,114/114sourcefilekhớp. ChromeURLthậtVercelLogin nên PreviewUIBLOCKED; giữbảovệ, khônglocalPASSthay. Production5b5cceb/9AnSnFSz/main775019c/env/auth/API/DB khôngđổi. Cả3thẻ mởnguồnYouTube đúngURL; receipt docs/bee-hero-careers-preview.json.

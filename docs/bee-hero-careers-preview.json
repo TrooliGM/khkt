@@ -1,0 +1,46 @@
+{
+  "id": "dpl_8Kc2rgx6YijmC8zLac4ALnBPeDWY",
+  "url": "https://khkt-56ppfg120-khkt3.vercel.app",
+  "state": "READY",
+  "target": null,
+  "project_id": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+  "source_sha": "910d4a24269acebb9d15d134505242de2bcf4fce",
+  "git_dirty": "0",
+  "source_files_verified": 114,
+  "production_unchanged": true,
+  "project_env_and_auth_config_unchanged": true,
+  "url_http": 302,
+  "url_requires_vercel_authentication": true,
+  "runtime_ui_check": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION",
+  "browser_check": {
+    "requested_url": "https://khkt-56ppfg120-khkt3.vercel.app",
+    "deployment": "dpl_8Kc2rgx6YijmC8zLac4ALnBPeDWY",
+    "source_sha": "910d4a24269acebb9d15d134505242de2bcf4fce",
+    "browser": {
+      "protocolVersion": "1.3",
+      "product": "Chrome/156.0.8078.80",
+      "revision": "@fb096c0011f9d50f0a264a9376420cdea9c421e3",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+      "jsVersion": "15.6.75.27"
+    },
+    "landed_origin": "https://vercel.com",
+    "landed_path": "/login",
+    "title": "",
+    "hero_reference_count": 0,
+    "runtime_ui": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION"
+  },
+  "branch": "feat/bee-hero-careers-20261103",
+  "worktree": "D:/ui-resources/bee-hero-reference-20261103",
+  "preview_configuration_inherited_from": "dpl_5Y86nASuRPo3fAoRssHaPFLhhLCB",
+  "github_main_before_and_after": "775019cf70c52fc5090a2eeedf142ebbfe82f4bb",
+  "production_before_and_after": {
+    "id": "dpl_9AnSnFSzZjnyNuF6vWvDYVk3wfwP",
+    "sha": "5b5cceb0eea1707febcb499b44cf06e4212fe108",
+    "url": "https://labanhuongnghiep.vercel.app/"
+  },
+  "main_pushed": false,
+  "production_deployed": false,
+  "database_api_environment_auth_changed": false,
+  "hero_video_behavior": "All three official VTV24 sources use native same-tab YouTube links after actual IFrame publisher denial",
+  "lower_homepage_vtv_and_200_catalog_changed": false
+}

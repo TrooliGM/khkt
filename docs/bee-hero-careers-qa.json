@@ -3426,5 +3426,7 @@
     "hero-careers-embedding-audit.json": "f0d335e8250a1a4b87aa3a2db35ece33cbc0ce5311baf0c24d7d7c871e12c130",
     "hero-career-sources-raw.json": "a677166d5a687b29b9b1a13153bc20d5333877ae04b70c12554eda26bd23335d"
   },
-  "preview_runtime": "Pending deployment check"
+  "preview_runtime": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION",
+  "runtime_sha": "910d4a24269acebb9d15d134505242de2bcf4fce",
+  "preview_url": "https://khkt-56ppfg120-khkt3.vercel.app"
 }
