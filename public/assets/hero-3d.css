@@ -1,0 +1,116 @@
+/* Bee Hero only. Native controls and the existing VTV player stay unchanged. */
+.home-premium .bee-hero-3d {
+  --bee-tilt-x: 0deg; --bee-tilt-y: 0deg;
+  --bee-forest: #193e33; --bee-paper: #faf8f0; --bee-pastel: #e5efe5;
+  min-height: 880px; perspective: 1200px;
+  background: radial-gradient(ellipse at 55% 42%, #faf8f0b3, transparent 56%), #e5efe5;
+}
+.home-premium .bee-hero-3d .journey-map {
+  top: 120px; transform: rotateX(calc(var(--bee-tilt-x) * .25)) rotateY(calc(var(--bee-tilt-y) * .25)) translateZ(-20px);
+  transition: transform .22s ease-out; pointer-events: none;
+}
+.home-premium .bee-hero-3d .hero-vtv-slot { --bee-float-distance: 16px; --bee-float-period: 5.4s; }
+.home-premium .bee-hero-3d .hero-vtv-slot-design { top: 550px; --bee-float-distance: 20px; --bee-float-period: 6.2s; }
+.home-premium .bee-hero-3d .hero-vtv-slot-health { top: 570px; bottom: auto; --bee-float-distance: 13px; --bee-float-period: 5.8s; }
+.home-premium .bee-hero-3d .hero-vtv-card { translate: 0 0 12px; transform-style: preserve-3d; }
+.home-premium .bee-hero-3d .hero-vtv-float { perspective: 1100px; }
+.home-premium .bee-hero-3d .hero-vtv-card:focus-visible { rotate: 0deg; translate: 0 -8px 32px; scale: 1.04; }
+.home-premium .bee-hero-3d .hero-vtv-card:is(:active, [data-laban-pressed]) { translate: 0 -1px 12px; scale: .985; }
+.home-premium .bee-compass-mount {
+  position: absolute; top: 386px; left: 55%; width: 176px; height: 176px;
+  translate: -50% -50%; perspective: 800px; z-index: 1;
+}
+.home-premium .bee-compass {
+  display: block; width: 100%; height: 100%; padding: 0; border: 0; border-radius: 30%;
+  background: transparent; color: var(--bee-forest); touch-action: manipulation; perspective: 800px;
+}
+.home-premium .bee-compass-object {
+  display: block; position: relative; width: 100%; height: 100%; transform-style: preserve-3d;
+  transform: rotateX(calc(12deg + var(--bee-tilt-x))) rotateY(calc(-10deg + var(--bee-tilt-y))) rotateZ(-7deg);
+  transition: transform .22s ease-out;
+}
+.home-premium .bee-compass-object > span { position: absolute; display: block; pointer-events: none; }
+.home-premium .bee-compass-halo {
+  inset: -22px; border: 1px solid #f4c274b3; border-radius: 50%; transform: translateZ(-22px);
+  box-shadow: 0 0 0 9px #f4c27414, 0 0 38px #f4c27480;
+}
+.home-premium .bee-compass-base {
+  inset: 0; border-radius: 28%; background: linear-gradient(135deg,#406754,var(--bee-forest) 50%,#0f2922);
+  transform: translateZ(-8px); box-shadow: 0 8px 0 #183c30, 0 15px 0 #102c24, 0 25px 24px #193e3340;
+}
+.home-premium .bee-compass-rim {
+  inset: 0; border-radius: 28%; transform: translateZ(7px);
+  background: linear-gradient(135deg,#6f947b,var(--bee-forest) 45%,#0e2921);
+  border: 1px solid #faf8f05c; box-shadow: inset 0 2px 2px #faf8f04d;
+}
+.home-premium .bee-compass-face {
+  inset: 13%; border-radius: 50%; transform: translateZ(17px);
+  background: radial-gradient(circle at 32% 24%,#f5faf0,var(--bee-pastel) 65%,#adc9b5);
+  border: 4px solid #b3ccb7; box-shadow: 0 0 0 3px #102b2373, inset 0 2px 6px #193e3333;
+}
+.home-premium .bee-compass-ticks {
+  position: absolute; inset: 7%; border-radius: 50%;
+  background: repeating-conic-gradient(from -1deg,#193e3366 0deg 1deg,transparent 1deg 15deg);
+  mask: radial-gradient(transparent 64%,#000 66%);
+}
+.home-premium .bee-compass-face > :not(.bee-compass-ticks) { position: absolute; font-size: 9px; font-weight: 700; line-height: 1; }
+.home-premium .bee-compass-north { top: 6%; left: 47%; color: #ac442e; }
+.home-premium .bee-compass-south { bottom: 6%; left: 47%; }
+.home-premium .bee-compass-east { right: 6%; top: 47%; }
+.home-premium .bee-compass-west { left: 6%; top: 47%; }
+.home-premium .bee-compass-needle { inset: 23% 39%; transform: translateZ(27px); filter: drop-shadow(3px 4px 2px #193e334d); }
+.home-premium .bee-compass-needle > span {
+  display: block; height: 100%; background: linear-gradient(#ef8c70 0 50%,#faf8f0 50%);
+  clip-path: polygon(50% 0,100% 50%,50% 100%,0 50%); transform-origin: center;
+}
+.home-premium .bee-compass-pin {
+  inset: 46%; background: #f4c274; border: 2px solid var(--bee-forest); border-radius: 50%;
+  transform: translateZ(32px); box-shadow: 1px 2px 3px #193e334d;
+}
+.home-premium .bee-compass-glass {
+  inset: 14%; border-radius: 50%; transform: translateZ(35px);
+  background: linear-gradient(130deg,#ffffff38,transparent 40% 70%,#faf8f014); border-top: 1px solid #ffffff80;
+}
+.home-premium #bee-compass-hint { display: block; text-align: center; font-size: 11px; margin-top: 20px; color: #52665c; }
+.home-premium .bee-compass:focus-visible { outline: 3px solid #a83e25; outline-offset: 20px; }
+.home-premium .bee-compass:is(:active, [data-laban-pressed]) .bee-compass-object { scale: .97; }
+.home-premium .bee-motion-toggle {
+  position: absolute; left: 18px; bottom: 14px; z-index: 2; min-height: 44px;
+  max-width: 170px; padding: 8px 10px; border: 1px solid #193e3333; border-radius: 10px;
+  font-size: 11px; color: var(--bee-forest); background: #faf8f0e6;
+}
+.home-premium .bee-motion-toggle:disabled { cursor: default; opacity: .85; }
+.home-premium .bee-hero-3d .art-caption { bottom: 14px; }
+@keyframes bee-journey-dash { to { stroke-dashoffset: -160; } }
+@keyframes bee-compass-turn { from { rotate: 0deg; } to { rotate: 360deg; } }
+@media (prefers-reduced-motion: no-preference) {
+  .home-premium .bee-journey-light { animation: bee-journey-dash 16s linear infinite; }
+  .home-premium .bee-compass[data-spinning] .bee-compass-needle > span { animation: bee-compass-turn 1.2s cubic-bezier(.2,.6,.2,1) both; }
+  .home-premium .bee-hero-3d[data-motion-paused] :is(.hero-vtv-slot,.hero-vtv-float,.bee-journey-light,.bee-compass-needle > span) { animation-play-state: paused; }
+}
+@media (hover: hover) and (pointer: fine) {
+  .home-premium .bee-hero-3d .hero-vtv-card:hover { rotate: 0deg; translate: 0 -8px 32px; scale: 1.04; box-shadow: 0 22px 40px #193e3533; }
+  .home-premium .bee-compass:hover .bee-compass-rim { border-color: #f4c274; }
+  .home-premium .bee-motion-toggle:hover { background: #e5efe5; }
+}
+@media (max-width: 1199px) {
+  .home-premium .bee-hero-3d { min-height: 1040px; }
+  .home-premium .bee-hero-3d .hero-vtv-slot { width: clamp(176px, 52vw, 200px); --bee-float-distance: 9px; }
+  .home-premium .bee-hero-3d .hero-vtv-slot-design { top: 470px; --bee-float-distance: 11px; }
+  .home-premium .bee-hero-3d .hero-vtv-slot-health { top: 730px; --bee-float-distance: 8px; }
+  .home-premium .bee-compass-mount { width: 150px; height: 150px; top: 345px; left: 54%; }
+  .home-premium .bee-hero-3d .hero-vtv-card:focus-visible { translate: 0 -3px 12px; scale: 1.01; }
+  .home-premium .bee-hero-3d .art-caption { bottom: 18px; right: 18px; font-size: 10px; width: calc(50% - 28px); max-width: none; }
+  .home-premium .bee-motion-toggle { bottom: 18px; width: calc(50% - 28px); max-width: none; font-size: 10px; }
+  .home-premium #bee-compass-hint { margin-top: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-premium .bee-hero-3d :is(.journey-map,.bee-compass-object) { transition: none; }
+  .home-premium .bee-hero-3d .journey-map { transform: none; }
+  .home-premium .bee-hero-3d .hero-vtv-card:is(:hover,:focus-visible,:active,[data-laban-pressed]) { rotate: var(--bee-hero-card-tilt); translate: none; scale: none; }
+  .home-premium .bee-compass:is(:active,[data-laban-pressed]) .bee-compass-object { scale: none; }
+}
+@supports not (transform-style: preserve-3d) {
+  .home-premium .bee-compass-object > span { transform: none; }
+  .home-premium .bee-compass-object { transform: rotate(-7deg); }
+}

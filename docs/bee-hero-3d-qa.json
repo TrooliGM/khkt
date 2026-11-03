@@ -1,0 +1,2384 @@
+{
+  "status": "PASS",
+  "origin": "http://127.0.0.1:8078",
+  "environment": "Chrome desktop/mobile viewport and touch emulation; not physical phones",
+  "fixtures": false,
+  "playback": {
+    "STMVMqsehH8": {
+      "status": "SOURCE_LINK_PASS",
+      "embedding": "BLOCKED_BY_PUBLISHER_NOT_RETRIED"
+    },
+    "S2jMYvxqau4": {
+      "status": "PASS",
+      "id": "S2jMYvxqau4",
+      "time": 1.0996658378753663,
+      "state": 1,
+      "clock_to": 2.1433160019073485,
+      "pause_close_destroy_resume": "PASS"
+    },
+    "N43JWY1-4BU": {
+      "status": "PASS",
+      "id": "N43JWY1-4BU",
+      "time": 1.110596948501587,
+      "state": 1,
+      "clock_to": 2.1269479446868895,
+      "pause_close_destroy_resume": "PASS"
+    }
+  },
+  "native_default_reduce": true,
+  "initial_reduced_motion": "PASS",
+  "story_tabs_state_history": "PASS",
+  "js_errors": 0,
+  "widths": {
+    "320": {
+      "dash_motion": "PASS",
+      "keyboard_enter_space_rapid_click": "PASS",
+      "pause_resume": "PASS",
+      "reduced_motion": "PASS",
+      "status": "PASS",
+      "idle_samples": {
+        "count": 46,
+        "first": {
+          "t": 1556.300000000745,
+          "cards": [
+            {
+              "box": {
+                "x": 30.120370864868164,
+                "y": 100.04086303710938,
+                "w": 191.75924682617188,
+                "h": 190.71832275390625,
+                "right": 221.87961769104004,
+                "bottom": 290.7591857910156
+              },
+              "floatY": 3.27503,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-4.67498deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 99.83065795898438,
+                "y": 527.4273071289062,
+                "w": 188.33868408203125,
+                "h": 187.27239990234375,
+                "right": 288.1693420410156,
+                "bottom": 714.69970703125
+              },
+              "floatY": 10.9385,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.47779deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 32.246185302734375,
+                "y": 780.9865112304688,
+                "w": 187.50762939453125,
+                "h": 186.43536376953125,
+                "right": 219.75381469726562,
+                "bottom": 967.421875
+              },
+              "floatY": 4.07919,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-3.19121deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 20,
+            "y": 52.6875,
+            "w": 280,
+            "h": 1040,
+            "right": 300,
+            "bottom": 1092.6875
+          },
+          "compass": {
+            "x": 91.63782501220703,
+            "y": 314.23095703125,
+            "w": 164.8214111328125,
+            "h": 168.2349853515625,
+            "right": 256.45923614501953,
+            "bottom": 482.4659423828125
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "",
+          "tiltY": "",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "none",
+          "dashOffset": -11.3335
+        },
+        "last": {
+          "t": 8040.9000000003725,
+          "cards": [
+            {
+              "box": {
+                "x": 29.123289108276367,
+                "y": 104.17594909667969,
+                "w": 193.75341796875,
+                "h": 192.72779846191406,
+                "right": 222.87670707702637,
+                "bottom": 296.90374755859375
+              },
+              "floatY": 8.41485,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.38678deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 99.90874481201172,
+                "y": 527.5375366210938,
+                "w": 188.1824951171875,
+                "h": 187.11505126953125,
+                "right": 288.0912399291992,
+                "bottom": 714.652587890625
+              },
+              "floatY": 10.9701,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.42381deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 32.90412139892578,
+                "y": 778.7807006835938,
+                "w": 186.19174194335938,
+                "h": 185.11004638671875,
+                "right": 219.09586334228516,
+                "bottom": 963.8907470703125
+              },
+              "floatY": 1.21073,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.74072deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 20,
+            "y": 52.6875,
+            "w": 280,
+            "h": 1040,
+            "right": 300,
+            "bottom": 1092.6875
+          },
+          "compass": {
+            "x": 91.63782501220703,
+            "y": 314.23095703125,
+            "w": 164.8214111328125,
+            "h": 168.2349853515625,
+            "right": 256.45923614501953,
+            "bottom": 482.4659423828125
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "",
+          "tiltY": "",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "none",
+          "dashOffset": -76.1665
+        }
+      },
+      "needle_samples": {
+        "count": 7,
+        "first": {
+          "t": 8221.300000000745,
+          "cards": [
+            {
+              "box": {
+                "x": 29.010772705078125,
+                "y": 279.4275207519531,
+                "w": 193.97845458984375,
+                "h": 192.95462036132812,
+                "right": 222.98922729492188,
+                "bottom": 472.38214111328125
+              },
+              "floatY": 8.77983,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.46778deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 99.91768646240234,
+                "y": 702.3736572265625,
+                "w": 188.16464233398438,
+                "h": 187.0970458984375,
+                "right": 288.0823287963867,
+                "bottom": 889.470703125
+              },
+              "floatY": 10.7972,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.41764deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 33.05083465576172,
+                "y": 953.4183349609375,
+                "w": 185.8983154296875,
+                "h": 184.8145751953125,
+                "right": 218.94915008544922,
+                "bottom": 1138.23291015625
+              },
+              "floatY": 0.700579,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.6408deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 20,
+            "y": 227.6875,
+            "w": 280,
+            "h": 1040,
+            "right": 300,
+            "bottom": 1267.6875
+          },
+          "compass": {
+            "x": 91.63782501220703,
+            "y": 489.23095703125,
+            "w": 164.8214111328125,
+            "h": 168.2349853515625,
+            "right": 256.45923614501953,
+            "bottom": 657.4659423828125
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "",
+          "tiltY": "",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "0deg",
+          "dashOffset": -77.9995
+        },
+        "last": {
+          "t": 8732.5,
+          "cards": [
+            {
+              "box": {
+                "x": 28.85918426513672,
+                "y": 279.3815612792969,
+                "w": 194.2816162109375,
+                "h": 193.2601318359375,
+                "right": 223.14080047607422,
+                "bottom": 472.6416931152344
+              },
+              "floatY": 8.88662,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.57713deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 99.8077621459961,
+                "y": 700.8841552734375,
+                "w": 188.38446044921875,
+                "h": 187.3184814453125,
+                "right": 288.19222259521484,
+                "bottom": 888.20263671875
+              },
+              "floatY": 9.41842,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.49363deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 33.324363708496094,
+                "y": 953.005859375,
+                "w": 185.35125732421875,
+                "h": 184.263671875,
+                "right": 218.67562103271484,
+                "bottom": 1137.26953125
+              },
+              "floatY": 0.0126497,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.45502deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 20,
+            "y": 227.6875,
+            "w": 280,
+            "h": 1040,
+            "right": 300,
+            "bottom": 1267.6875
+          },
+          "compass": {
+            "x": 91.63782501220703,
+            "y": 489.23095703125,
+            "w": 164.8214111328125,
+            "h": 168.2349853515625,
+            "right": 256.45923614501953,
+            "bottom": 657.4659423828125
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "",
+          "tiltY": "",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "307.993deg",
+          "dashOffset": -83.1665
+        }
+      },
+      "float_ranges_px": [
+        8.9869317,
+        10.989727929999999,
+        7.99798999568412
+      ]
+    },
+    "360": {
+      "dash_motion": "PASS",
+      "keyboard_enter_space_rapid_click": "PASS",
+      "pause_resume": "PASS",
+      "reduced_motion": "PASS",
+      "status": "PASS",
+      "idle_samples": {
+        "count": 45,
+        "first": {
+          "t": 1299.7000000011176,
+          "cards": [
+            {
+              "box": {
+                "x": 29.72817039489746,
+                "y": 99.92579650878906,
+                "w": 203.73117065429688,
+                "h": 198.1577911376953,
+                "right": 233.45934104919434,
+                "bottom": 298.0835876464844
+              },
+              "floatY": 3.83282,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-4.73709deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 128.44810485839844,
+                "y": 527.064208984375,
+                "w": 199.91627502441406,
+                "h": 194.1959228515625,
+                "right": 328.3643798828125,
+                "bottom": 721.2601318359375
+              },
+              "floatY": 10.9903,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.44513deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 32.12180709838867,
+                "y": 780.1826782226562,
+                "w": 198.94387817382812,
+                "h": 193.18719482421875,
+                "right": 231.0656852722168,
+                "bottom": 973.369873046875
+              },
+              "floatY": 3.60437,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-3.12124deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 20,
+            "y": 52.59375,
+            "w": 320,
+            "h": 1040,
+            "right": 340,
+            "bottom": 1092.59375
+          },
+          "compass": {
+            "x": 113.24720001220703,
+            "y": 314.13720703125,
+            "w": 164.8214111328125,
+            "h": 168.2349853515625,
+            "right": 278.06861114501953,
+            "bottom": 482.3721923828125
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "0deg",
+          "tiltY": "0deg",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "none",
+          "dashOffset": -12.3336
+        },
+        "last": {
+          "t": 7656.60000000149,
+          "cards": [
+            {
+              "box": {
+                "x": 28.812789916992188,
+                "y": 103.47030639648438,
+                "w": 205.56192016601562,
+                "h": 200.06155395507812,
+                "right": 234.3747100830078,
+                "bottom": 303.5318603515625
+              },
+              "floatY": 8.32922,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.36986deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 128.4756622314453,
+                "y": 527.0872802734375,
+                "w": 199.86119079589844,
+                "h": 194.13873291015625,
+                "right": 328.33685302734375,
+                "bottom": 721.2260131835938
+              },
+              "floatY": 10.9848,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.42672deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 32.66724395751953,
+                "y": 778.461669921875,
+                "w": 197.85299682617188,
+                "h": 192.05596923828125,
+                "right": 230.5202407836914,
+                "bottom": 970.5176391601562
+              },
+              "floatY": 1.31776,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.76038deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 20,
+            "y": 52.59375,
+            "w": 320,
+            "h": 1040,
+            "right": 340,
+            "bottom": 1092.59375
+          },
+          "compass": {
+            "x": 113.24720001220703,
+            "y": 314.13720703125,
+            "w": 164.8214111328125,
+            "h": 168.2349853515625,
+            "right": 278.06861114501953,
+            "bottom": 482.3721923828125
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "0deg",
+          "tiltY": "0deg",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "none",
+          "dashOffset": -75.8346
+        }
+      },
+      "needle_samples": {
+        "count": 7,
+        "first": {
+          "t": 7837.5,
+          "cards": [
+            {
+              "box": {
+                "x": 28.69103240966797,
+                "y": 278.7415771484375,
+                "w": 205.80545043945312,
+                "h": 200.31491088867188,
+                "right": 234.4964828491211,
+                "bottom": 479.0564880371094
+              },
+              "floatY": 8.72715,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.45468deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 128.48944091796875,
+                "y": 701.95703125,
+                "w": 199.8336181640625,
+                "h": 194.11016845703125,
+                "right": 328.32305908203125,
+                "bottom": 896.0671997070312
+              },
+              "floatY": 10.8403,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.41751deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 32.82304382324219,
+                "y": 953.0880126953125,
+                "w": 197.54141235351562,
+                "h": 191.73291015625,
+                "right": 230.3644561767578,
+                "bottom": 1144.8209228515625
+              },
+              "floatY": 0.782598,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.65777deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 20,
+            "y": 227.59375,
+            "w": 320,
+            "h": 1040,
+            "right": 340,
+            "bottom": 1267.59375
+          },
+          "compass": {
+            "x": 113.24720001220703,
+            "y": 489.13720703125,
+            "w": 164.8214111328125,
+            "h": 168.2349853515625,
+            "right": 278.06861114501953,
+            "bottom": 657.3721923828125
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "0deg",
+          "tiltY": "0deg",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "0deg",
+          "dashOffset": -77.6676
+        },
+        "last": {
+          "t": 8344.200000001118,
+          "cards": [
+            {
+              "box": {
+                "x": 28.52123260498047,
+                "y": 278.7569274902344,
+                "w": 206.14505004882812,
+                "h": 200.66830444335938,
+                "right": 234.6662826538086,
+                "bottom": 479.42523193359375
+              },
+              "floatY": 8.9192,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.57324deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 128.38949584960938,
+                "y": 700.5606689453125,
+                "w": 200.03350830078125,
+                "h": 194.317626953125,
+                "right": 328.4230041503906,
+                "bottom": 894.8782958984375
+              },
+              "floatY": 9.54764,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.48432deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 33.11636734008789,
+                "y": 952.6343383789062,
+                "w": 196.95477294921875,
+                "h": 191.12493896484375,
+                "right": 230.07114028930664,
+                "bottom": 1143.75927734375
+              },
+              "floatY": 0.0248978,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.46517deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 20,
+            "y": 227.59375,
+            "w": 320,
+            "h": 1040,
+            "right": 340,
+            "bottom": 1267.59375
+          },
+          "compass": {
+            "x": 113.24720001220703,
+            "y": 489.13720703125,
+            "w": 164.8214111328125,
+            "h": 168.2349853515625,
+            "right": 278.06861114501953,
+            "bottom": 657.3721923828125
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "0deg",
+          "tiltY": "0deg",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "308.01deg",
+          "dashOffset": -82.8336
+        }
+      },
+      "float_ranges_px": [
+        8.99671399,
+        10.993991170000001,
+        7.983918249999999
+      ]
+    },
+    "390": {
+      "dash_motion": "PASS",
+      "keyboard_enter_space_rapid_click": "PASS",
+      "pause_resume": "PASS",
+      "reduced_motion": "PASS",
+      "status": "PASS",
+      "idle_samples": {
+        "count": 46,
+        "first": {
+          "t": 1156.7999999988824,
+          "cards": [
+            {
+              "box": {
+                "x": 29.499229431152344,
+                "y": 99.0357666015625,
+                "w": 217.00155639648438,
+                "h": 206.24139404296875,
+                "right": 246.50078582763672,
+                "bottom": 305.27716064453125
+              },
+              "floatY": 3.09397,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-4.65709deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 145.31637573242188,
+                "y": 526.7998046875,
+                "w": 213.36727905273438,
+                "h": 202.34735107421875,
+                "right": 358.68365478515625,
+                "bottom": 729.1471557617188
+              },
+              "floatY": 10.911,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.47154deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 31.727964401245117,
+                "y": 780.5667724609375,
+                "w": 212.5440673828125,
+                "h": 201.466796875,
+                "right": 244.27203178405762,
+                "bottom": 982.0335693359375
+              },
+              "floatY": 4.23768,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-3.20709deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 20,
+            "y": 52.875,
+            "w": 350,
+            "h": 1040,
+            "right": 370,
+            "bottom": 1092.875
+          },
+          "compass": {
+            "x": 129.4503173828125,
+            "y": 314.41845703125,
+            "w": 164.8214111328125,
+            "h": 168.2349853515625,
+            "right": 294.271728515625,
+            "bottom": 482.6534423828125
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "0deg",
+          "tiltY": "0deg",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "none",
+          "dashOffset": -10.9999
+        },
+        "last": {
+          "t": 7653.5,
+          "cards": [
+            {
+              "box": {
+                "x": 28.416393280029297,
+                "y": 103.15142822265625,
+                "w": 219.16720581054688,
+                "h": 208.5673828125,
+                "right": 247.58359909057617,
+                "bottom": 311.71881103515625
+              },
+              "floatY": 8.37263,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.37836deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 145.38832092285156,
+                "y": 526.94384765625,
+                "w": 213.22337341308594,
+                "h": 202.193359375,
+                "right": 358.6116943359375,
+                "bottom": 729.13720703125
+              },
+              "floatY": 10.9781,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.42521deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 32.44384002685547,
+                "y": 778.3580932617188,
+                "w": 211.1123046875,
+                "h": 199.9366455078125,
+                "right": 243.55614471435547,
+                "bottom": 978.2947387695312
+              },
+              "floatY": 1.2639,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.75055deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 20,
+            "y": 52.875,
+            "w": 350,
+            "h": 1040,
+            "right": 370,
+            "bottom": 1092.875
+          },
+          "compass": {
+            "x": 129.4503173828125,
+            "y": 314.41845703125,
+            "w": 164.8214111328125,
+            "h": 168.2349853515625,
+            "right": 294.271728515625,
+            "bottom": 482.6534423828125
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "0deg",
+          "tiltY": "0deg",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "none",
+          "dashOffset": -75.9999
+        }
+      },
+      "needle_samples": {
+        "count": 7,
+        "first": {
+          "t": 7839,
+          "cards": [
+            {
+              "box": {
+                "x": 28.292861938476562,
+                "y": 278.4002685546875,
+                "w": 219.41427612304688,
+                "h": 208.8330078125,
+                "right": 247.70713806152344,
+                "bottom": 487.2332763671875
+              },
+              "floatY": 8.75428,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.46138deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 145.40028381347656,
+                "y": 701.7979736328125,
+                "w": 213.19944763183594,
+                "h": 202.167724609375,
+                "right": 358.5997314453125,
+                "bottom": 903.9656982421875
+              },
+              "floatY": 10.8193,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.4175deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 32.603759765625,
+                "y": 953.0059204101562,
+                "w": 210.79248046875,
+                "h": 199.59503173828125,
+                "right": 243.396240234375,
+                "bottom": 1152.6009521484375
+              },
+              "floatY": 0.740918,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.64915deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 20,
+            "y": 227.875,
+            "w": 350,
+            "h": 1040,
+            "right": 370,
+            "bottom": 1267.875
+          },
+          "compass": {
+            "x": 129.4503173828125,
+            "y": 489.41845703125,
+            "w": 164.8214111328125,
+            "h": 168.2349853515625,
+            "right": 294.271728515625,
+            "bottom": 657.6534423828125
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "0deg",
+          "tiltY": "0deg",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "0deg",
+          "dashOffset": -77.8339
+        },
+        "last": {
+          "t": 8347,
+          "cards": [
+            {
+              "box": {
+                "x": 28.12392807006836,
+                "y": 278.36785888671875,
+                "w": 219.75213623046875,
+                "h": 209.19635009765625,
+                "right": 247.8760643005371,
+                "bottom": 487.564208984375
+              },
+              "floatY": 8.90353,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.57517deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 145.28945922851562,
+                "y": 700.3433837890625,
+                "w": 213.42108154296875,
+                "h": 202.4049072265625,
+                "right": 358.7105407714844,
+                "bottom": 902.748291015625
+              },
+              "floatY": 9.48337,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.48888deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 32.90266418457031,
+                "y": 952.6023559570312,
+                "w": 210.19467163085938,
+                "h": 198.95672607421875,
+                "right": 243.0973358154297,
+                "bottom": 1151.55908203125
+              },
+              "floatY": 0.0182208,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.46017deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 20,
+            "y": 227.875,
+            "w": 350,
+            "h": 1040,
+            "right": 370,
+            "bottom": 1267.875
+          },
+          "compass": {
+            "x": 129.4503173828125,
+            "y": 489.41845703125,
+            "w": 164.8214111328125,
+            "h": 168.2349853515625,
+            "right": 294.271728515625,
+            "bottom": 657.6534423828125
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "0deg",
+          "tiltY": "0deg",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "308.021deg",
+          "dashOffset": -83.0009
+        }
+      },
+      "float_ranges_px": [
+        8.99412135,
+        10.98913348,
+        7.99093938
+      ]
+    },
+    "412": {
+      "dash_motion": "PASS",
+      "keyboard_enter_space_rapid_click": "PASS",
+      "pause_resume": "PASS",
+      "reduced_motion": "PASS",
+      "status": "PASS",
+      "idle_samples": {
+        "count": 46,
+        "first": {
+          "t": 1156,
+          "cards": [
+            {
+              "box": {
+                "x": 29.513233184814453,
+                "y": 98.50872802734375,
+                "w": 216.97354125976562,
+                "h": 206.21133422851562,
+                "right": 246.48677444458008,
+                "bottom": 304.7200622558594
+              },
+              "floatY": 3.00502,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-4.64784deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 167.3103485107422,
+                "y": 526.3246459960938,
+                "w": 213.37928771972656,
+                "h": 202.36016845703125,
+                "right": 380.68963623046875,
+                "bottom": 728.684814453125
+              },
+              "floatY": 10.8954,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.47542deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 31.7119083404541,
+                "y": 780.1751708984375,
+                "w": 212.576171875,
+                "h": 201.50115966796875,
+                "right": 244.2880802154541,
+                "bottom": 981.6763305664062
+              },
+              "floatY": 4.31639,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-3.21738deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 20,
+            "y": 52.421875,
+            "w": 372,
+            "h": 1040,
+            "right": 392,
+            "bottom": 1092.421875
+          },
+          "compass": {
+            "x": 141.3253173828125,
+            "y": 313.96533203125,
+            "w": 164.8214111328125,
+            "h": 168.2349853515625,
+            "right": 306.146728515625,
+            "bottom": 482.2003173828125
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "0deg",
+          "tiltY": "0deg",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "none",
+          "dashOffset": -10.8339
+        },
+        "last": {
+          "t": 7654.4000000003725,
+          "cards": [
+            {
+              "box": {
+                "x": 28.42934226989746,
+                "y": 102.66810607910156,
+                "w": 219.14132690429688,
+                "h": 208.53953552246094,
+                "right": 247.57066917419434,
+                "bottom": 311.2076416015625
+              },
+              "floatY": 8.32851,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.36966deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 167.3859100341797,
+                "y": 526.4949951171875,
+                "w": 213.22816467285156,
+                "h": 202.198486328125,
+                "right": 380.61407470703125,
+                "bottom": 728.6934814453125
+              },
+              "floatY": 10.9848,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.42676deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 32.428009033203125,
+                "y": 777.9427490234375,
+                "w": 211.14398193359375,
+                "h": 199.97052001953125,
+                "right": 243.57199096679688,
+                "bottom": 977.9132690429688
+              },
+              "floatY": 1.31864,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.7606deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 20,
+            "y": 52.421875,
+            "w": 372,
+            "h": 1040,
+            "right": 392,
+            "bottom": 1092.421875
+          },
+          "compass": {
+            "x": 141.3253173828125,
+            "y": 313.96533203125,
+            "w": 164.8214111328125,
+            "h": 168.2349853515625,
+            "right": 306.146728515625,
+            "bottom": 482.2003173828125
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "0deg",
+          "tiltY": "0deg",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "none",
+          "dashOffset": -75.8319
+        }
+      },
+      "needle_samples": {
+        "count": 7,
+        "first": {
+          "t": 7835.10000000149,
+          "cards": [
+            {
+              "box": {
+                "x": 28.30276870727539,
+                "y": 277.9305419921875,
+                "w": 219.39447021484375,
+                "h": 208.81170654296875,
+                "right": 247.69723892211914,
+                "bottom": 486.74224853515625
+              },
+              "floatY": 8.72704,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.45472deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 167.40028381347656,
+                "y": 701.3658447265625,
+                "w": 213.19944763183594,
+                "h": 202.167724609375,
+                "right": 380.5997314453125,
+                "bottom": 903.5335693359375
+              },
+              "floatY": 10.8403,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.41751deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 32.590206146240234,
+                "y": 952.5801391601562,
+                "w": 210.819580078125,
+                "h": 199.62396240234375,
+                "right": 243.40978622436523,
+                "bottom": 1152.2041015625
+              },
+              "floatY": 0.782768,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.65773deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 20,
+            "y": 227.421875,
+            "w": 372,
+            "h": 1040,
+            "right": 392,
+            "bottom": 1267.421875
+          },
+          "compass": {
+            "x": 141.3253173828125,
+            "y": 488.96533203125,
+            "w": 164.8214111328125,
+            "h": 168.2349853515625,
+            "right": 306.146728515625,
+            "bottom": 657.2003173828125
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "0deg",
+          "tiltY": "0deg",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "0deg",
+          "dashOffset": -77.6669
+        },
+        "last": {
+          "t": 8345.5,
+          "cards": [
+            {
+              "box": {
+                "x": 28.125316619873047,
+                "y": 277.9320373535156,
+                "w": 219.74935913085938,
+                "h": 209.19338989257812,
+                "right": 247.87467575073242,
+                "bottom": 487.12542724609375
+              },
+              "floatY": 8.91935,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.57423deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 167.29661560058594,
+                "y": 699.962890625,
+                "w": 213.40675354003906,
+                "h": 202.3895263671875,
+                "right": 380.703369140625,
+                "bottom": 902.3524169921875
+              },
+              "floatY": 9.54827,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.48426deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 32.896728515625,
+                "y": 952.1495971679688,
+                "w": 210.20654296875,
+                "h": 198.96954345703125,
+                "right": 243.103271484375,
+                "bottom": 1151.119140625
+              },
+              "floatY": 0.0249697,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.46392deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 20,
+            "y": 227.421875,
+            "w": 372,
+            "h": 1040,
+            "right": 392,
+            "bottom": 1267.421875
+          },
+          "compass": {
+            "x": 141.3253173828125,
+            "y": 488.96533203125,
+            "w": 164.8214111328125,
+            "h": 168.2349853515625,
+            "right": 306.146728515625,
+            "bottom": 657.2003173828125
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "0deg",
+          "tiltY": "0deg",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "307.98deg",
+          "dashOffset": -82.8319
+        }
+      },
+      "float_ranges_px": [
+        8.998706148,
+        10.994003259,
+        7.987389380000001
+      ]
+    },
+    "1280": {
+      "dash_motion": "PASS",
+      "keyboard_enter_space_rapid_click": "PASS",
+      "pointer_media": {
+        "fine": true,
+        "width": 1280
+      },
+      "tilt_reset": "PASS",
+      "pause_resume": "PASS",
+      "reduced_motion": "PASS",
+      "status": "PASS",
+      "idle_samples": {
+        "count": 46,
+        "first": {
+          "t": 1173.0999999996275,
+          "cards": [
+            {
+              "box": {
+                "x": 685.8436279296875,
+                "y": 148.11181640625,
+                "w": 248.328369140625,
+                "h": 225.1597900390625,
+                "right": 934.1719970703125,
+                "bottom": 373.2716064453125
+              },
+              "floatY": 5.66046,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-4.4442deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 975.8706665039062,
+                "y": 694.8572387695312,
+                "w": 243.86810302734375,
+                "h": 220.07666015625,
+                "right": 1219.73876953125,
+                "bottom": 914.9338989257812
+              },
+              "floatY": 19.8643,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.11269deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 695.7091064453125,
+                "y": 701.3361206054688,
+                "w": 244.597412109375,
+                "h": 220.90570068359375,
+                "right": 940.3065185546875,
+                "bottom": 922.2418212890625
+              },
+              "floatY": 6.75769,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-3.32773deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 674.8125,
+            "y": 132.296875,
+            "w": 558.1875,
+            "h": 880,
+            "right": 1233,
+            "bottom": 1012.296875
+          },
+          "compass": {
+            "x": 889.013916015625,
+            "y": 420.5066833496094,
+            "w": 193.4783935546875,
+            "h": 197.40029907226562,
+            "right": 1082.4923095703125,
+            "bottom": 617.906982421875
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "",
+          "tiltY": "",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "none",
+          "dashOffset": -11.1665
+        },
+        "last": {
+          "t": 7672.5,
+          "cards": [
+            {
+              "box": {
+                "x": 683.890380859375,
+                "y": 155.17208862304688,
+                "w": 252.23486328125,
+                "h": 229.638671875,
+                "right": 936.125244140625,
+                "bottom": 384.8107604980469
+              },
+              "floatY": 14.9602,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.64471deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 975.994873046875,
+                "y": 695.0794677734375,
+                "w": 243.61962890625,
+                "h": 219.7945556640625,
+                "right": 1219.614501953125,
+                "bottom": 914.8740234375
+              },
+              "floatY": 19.9455,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.0397deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 697.0054931640625,
+                "y": 698.0172119140625,
+                "w": 242.004638671875,
+                "h": 217.96197509765625,
+                "right": 939.0101318359375,
+                "bottom": 915.9791870117188
+              },
+              "floatY": 1.96693,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.56778deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 674.8125,
+            "y": 132.296875,
+            "w": 558.1875,
+            "h": 880,
+            "right": 1233,
+            "bottom": 1012.296875
+          },
+          "compass": {
+            "x": 889.013916015625,
+            "y": 420.5066833496094,
+            "w": 193.4783935546875,
+            "h": 197.40029907226562,
+            "right": 1082.4923095703125,
+            "bottom": 617.906982421875
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "",
+          "tiltY": "",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "none",
+          "dashOffset": -76.1675
+        }
+      },
+      "pointer_sweep": {
+        "count": 15,
+        "first": {
+          "t": 10884.199999999255,
+          "cards": [
+            {
+              "box": {
+                "x": 686.4503173828125,
+                "y": 181.1454315185547,
+                "w": 247.114990234375,
+                "h": 223.77394104003906,
+                "right": 933.5653076171875,
+                "bottom": 404.91937255859375
+              },
+              "floatY": 0.00115252,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-4.07803deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 972.7818603515625,
+                "y": 709.6588745117188,
+                "w": 250.0455322265625,
+                "h": 227.1253662109375,
+                "right": 1222.827392578125,
+                "bottom": 936.7842407226562
+              },
+              "floatY": 0.190307,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "4.96777deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 695.1065063476562,
+                "y": 744.1626586914062,
+                "w": 245.80267333984375,
+                "h": 222.27764892578125,
+                "right": 940.9091796875,
+                "bottom": 966.4403076171875
+              },
+              "floatY": 12.2702,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-3.68536deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 674.8125,
+            "y": 170.296875,
+            "w": 558.1875,
+            "h": 880,
+            "right": 1233,
+            "bottom": 1050.296875
+          },
+          "compass": {
+            "x": 897.1798706054688,
+            "y": 455.6831970214844,
+            "w": 183.31402587890625,
+            "h": 203.43887329101562,
+            "right": 1080.493896484375,
+            "bottom": 659.1220703125
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "9.00deg",
+          "tiltY": "-11.70deg",
+          "compassTransform": "matrix3d(0.922207, -0.245293, 0.298941, 0, 0.113233, 0.910473, 0.397765, 0, -0.369747, -0.332971, 0.86742, 0, 0, 0, 0, 1)",
+          "needleRotate": "none",
+          "dashOffset": -108.166
+        },
+        "last": {
+          "t": 13472.5,
+          "cards": [
+            {
+              "box": {
+                "x": 683.4996337890625,
+                "y": 193.73318481445312,
+                "w": 253.016357421875,
+                "h": 230.537841796875,
+                "right": 936.5159912109375,
+                "bottom": 424.2710266113281
+              },
+              "floatY": 15.9709,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.88901deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 975.7862548828125,
+                "y": 732.56884765625,
+                "w": 244.036865234375,
+                "h": 220.2684326171875,
+                "right": 1219.8231201171875,
+                "bottom": 952.8372802734375
+              },
+              "floatY": 19.6718,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.16237deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 697.0006713867188,
+                "y": 736.01171875,
+                "w": 242.0142822265625,
+                "h": 217.97296142578125,
+                "right": 939.0149536132812,
+                "bottom": 953.9846801757812
+              },
+              "floatY": 1.96693,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.57059deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 674.8125,
+            "y": 170.296875,
+            "w": 558.1875,
+            "h": 880,
+            "right": 1233,
+            "bottom": 1050.296875
+          },
+          "compass": {
+            "x": 889.013916015625,
+            "y": 458.5066833496094,
+            "w": 193.4783935546875,
+            "h": 197.40029907226562,
+            "right": 1082.4923095703125,
+            "bottom": 655.906982421875
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "0.00deg",
+          "tiltY": "0.00deg",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "none",
+          "dashOffset": -134.167
+        }
+      },
+      "needle_samples": {
+        "count": 7,
+        "first": {
+          "t": 7858.299999998882,
+          "cards": [
+            {
+              "box": {
+                "x": 683.67431640625,
+                "y": 193.572021484375,
+                "w": 252.6669921875,
+                "h": 230.1356201171875,
+                "right": 936.34130859375,
+                "bottom": 423.7076416015625
+              },
+              "floatY": 15.6086,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.77959deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 976.0123291015625,
+                "y": 732.7850952148438,
+                "w": 243.584716796875,
+                "h": 219.75469970703125,
+                "right": 1219.5970458984375,
+                "bottom": 952.539794921875
+              },
+              "floatY": 19.6312,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.02941deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 697.292236328125,
+                "y": 735.5135498046875,
+                "w": 241.43115234375,
+                "h": 217.31231689453125,
+                "right": 938.723388671875,
+                "bottom": 952.8258666992188
+              },
+              "floatY": 1.13845,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.40138deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 674.8125,
+            "y": 170.296875,
+            "w": 558.1875,
+            "h": 880,
+            "right": 1233,
+            "bottom": 1050.296875
+          },
+          "compass": {
+            "x": 889.013916015625,
+            "y": 458.5066833496094,
+            "w": 193.4783935546875,
+            "h": 197.40029907226562,
+            "right": 1082.4923095703125,
+            "bottom": 655.906982421875
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "",
+          "tiltY": "",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "0deg",
+          "dashOffset": -77.9995
+        },
+        "last": {
+          "t": 8356.099999999627,
+          "cards": [
+            {
+              "box": {
+                "x": 683.3887329101562,
+                "y": 193.46302795410156,
+                "w": 253.2381591796875,
+                "h": 230.7932586669922,
+                "right": 936.6268920898438,
+                "bottom": 424.25628662109375
+              },
+              "floatY": 15.8284,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.95862deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 975.8104248046875,
+                "y": 730.16650390625,
+                "w": 243.988525390625,
+                "h": 220.213623046875,
+                "right": 1219.7989501953125,
+                "bottom": 950.380126953125
+              },
+              "floatY": 17.2421,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.14816deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 697.8136596679688,
+                "y": 734.994873046875,
+                "w": 240.38836669921875,
+                "h": 216.1319580078125,
+                "right": 938.2020263671875,
+                "bottom": 951.1268310546875
+              },
+              "floatY": 0.0295747,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.10027deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 674.8125,
+            "y": 170.296875,
+            "w": 558.1875,
+            "h": 880,
+            "right": 1233,
+            "bottom": 1050.296875
+          },
+          "compass": {
+            "x": 889.013916015625,
+            "y": 458.5066833496094,
+            "w": 193.4783935546875,
+            "h": 197.40029907226562,
+            "right": 1082.4923095703125,
+            "bottom": 655.906982421875
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "",
+          "tiltY": "",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "304.235deg",
+          "dashOffset": -83.0015
+        }
+      },
+      "float_ranges_px": [
+        15.988283099999999,
+        19.98577799,
+        12.98945335
+      ]
+    },
+    "1440": {
+      "dash_motion": "PASS",
+      "keyboard_enter_space_rapid_click": "PASS",
+      "pointer_media": {
+        "fine": true,
+        "width": 1440
+      },
+      "tilt_reset": "PASS",
+      "pause_resume": "PASS",
+      "reduced_motion": "PASS",
+      "status": "PASS",
+      "idle_samples": {
+        "count": 45,
+        "first": {
+          "t": 1176.199999999255,
+          "cards": [
+            {
+              "box": {
+                "x": 767.151123046875,
+                "y": 147.58511352539062,
+                "w": 258.38525390625,
+                "h": 231.30068969726562,
+                "right": 1025.536376953125,
+                "bottom": 378.88580322265625
+              },
+              "floatY": 5.50109,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-4.4286deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 1085.5557861328125,
+                "y": 694.528564453125,
+                "w": 253.8885498046875,
+                "h": 226.08819580078125,
+                "right": 1339.4443359375,
+                "bottom": 920.6167602539062
+              },
+              "floatY": 19.8383,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.11918deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 777.0069580078125,
+                "y": 701.1221923828125,
+                "w": 254.673583984375,
+                "h": 226.99566650390625,
+                "right": 1031.6805419921875,
+                "bottom": 928.1178588867188
+              },
+              "floatY": 6.88567,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-3.34501deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 756.34375,
+            "y": 132.296875,
+            "w": 596.15625,
+            "h": 880,
+            "right": 1352.5,
+            "bottom": 1012.296875
+          },
+          "compass": {
+            "x": 991.420166015625,
+            "y": 420.5066833496094,
+            "w": 193.4783935546875,
+            "h": 197.40029907226562,
+            "right": 1184.8985595703125,
+            "bottom": 617.906982421875
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "",
+          "tiltY": "",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "none",
+          "dashOffset": -11.0006
+        },
+        "last": {
+          "t": 7581.5999999996275,
+          "cards": [
+            {
+              "box": {
+                "x": 765.2689819335938,
+                "y": 154.35617065429688,
+                "w": 262.14947509765625,
+                "h": 235.692626953125,
+                "right": 1027.41845703125,
+                "bottom": 390.0487976074219
+              },
+              "floatY": 14.4681,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.55617deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 1085.6640625,
+                "y": 694.8142700195312,
+                "w": 253.671875,
+                "h": 225.83807373046875,
+                "right": 1339.3359375,
+                "bottom": 920.65234375
+              },
+              "floatY": 19.9989,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.0571deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 778.1881103515625,
+                "y": 698.1134033203125,
+                "w": 252.311279296875,
+                "h": 224.26806640625,
+                "right": 1030.4993896484375,
+                "bottom": 922.3814697265625
+              },
+              "floatY": 2.51303,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.66885deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 756.34375,
+            "y": 132.296875,
+            "w": 596.15625,
+            "h": 880,
+            "right": 1352.5,
+            "bottom": 1012.296875
+          },
+          "compass": {
+            "x": 991.420166015625,
+            "y": 420.5066833496094,
+            "w": 193.4783935546875,
+            "h": 197.40029907226562,
+            "right": 1184.8985595703125,
+            "bottom": 617.906982421875
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "",
+          "tiltY": "",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "none",
+          "dashOffset": -75.1656
+        }
+      },
+      "pointer_sweep": {
+        "count": 15,
+        "first": {
+          "t": 10636.300000000745,
+          "cards": [
+            {
+              "box": {
+                "x": 767.5647583007812,
+                "y": 180.7992706298828,
+                "w": 257.55804443359375,
+                "h": 230.3390350341797,
+                "right": 1025.122802734375,
+                "bottom": 411.1383056640625
+              },
+              "floatY": 0.2344,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-4.18474deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 1082.466796875,
+                "y": 709.1093139648438,
+                "w": 260.06640625,
+                "h": 233.2589111328125,
+                "right": 1342.533203125,
+                "bottom": 942.3682250976562
+              },
+              "floatY": 0.00439185,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "4.92847deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 776.7822875976562,
+                "y": 743.2576293945312,
+                "w": 255.12298583984375,
+                "h": 227.515625,
+                "right": 1031.9052734375,
+                "bottom": 970.7732543945312
+              },
+              "floatY": 11.2811,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-3.4748deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 756.34375,
+            "y": 170.296875,
+            "w": 596.15625,
+            "h": 880,
+            "right": 1352.5,
+            "bottom": 1050.296875
+          },
+          "compass": {
+            "x": 999.5861206054688,
+            "y": 455.6831970214844,
+            "w": 183.31402587890625,
+            "h": 203.43887329101562,
+            "right": 1182.900146484375,
+            "bottom": 659.1220703125
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "9.00deg",
+          "tiltY": "-11.70deg",
+          "compassTransform": "matrix3d(0.922207, -0.245293, 0.298941, 0, 0.113233, 0.910473, 0.397765, 0, -0.369747, -0.332971, 0.86742, 0, 0, 0, 0, 1)",
+          "needleRotate": "none",
+          "dashOffset": -105.667
+        },
+        "last": {
+          "t": 13231.699999999255,
+          "cards": [
+            {
+              "box": {
+                "x": 764.9375610351562,
+                "y": 193.01486206054688,
+                "w": 262.81243896484375,
+                "h": 236.46893310546875,
+                "right": 1027.75,
+                "bottom": 429.4837951660156
+              },
+              "floatY": 15.515,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.75794deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 1085.2320556640625,
+                "y": 731.1183471679688,
+                "w": 254.5357666015625,
+                "h": 226.83636474609375,
+                "right": 1339.767822265625,
+                "bottom": 957.9547119140625
+              },
+              "floatY": 18.8021,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.3053deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 777.9061279296875,
+                "y": 736.7159423828125,
+                "w": 252.875244140625,
+                "h": 224.91845703125,
+                "right": 1030.7813720703125,
+                "bottom": 961.6343994140625
+              },
+              "floatY": 3.4408,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.82939deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 756.34375,
+            "y": 170.296875,
+            "w": 596.15625,
+            "h": 880,
+            "right": 1352.5,
+            "bottom": 1050.296875
+          },
+          "compass": {
+            "x": 991.420166015625,
+            "y": 458.5066833496094,
+            "w": 193.4783935546875,
+            "h": 197.40029907226562,
+            "right": 1184.8985595703125,
+            "bottom": 655.906982421875
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "0.00deg",
+          "tiltY": "0.00deg",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "none",
+          "dashOffset": -131.668
+        }
+      },
+      "needle_samples": {
+        "count": 7,
+        "first": {
+          "t": 7752.300000000745,
+          "cards": [
+            {
+              "box": {
+                "x": 765.0361328125,
+                "y": 192.84832763671875,
+                "w": 262.615234375,
+                "h": 236.23797607421875,
+                "right": 1027.6513671875,
+                "bottom": 429.0863037109375
+              },
+              "floatY": 15.233,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.69783deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 1085.70654296875,
+                "y": 732.7289428710938,
+                "w": 253.5869140625,
+                "h": 225.73974609375,
+                "right": 1339.29345703125,
+                "bottom": 958.4686889648438
+              },
+              "floatY": 19.8644,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.03272deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 778.4780883789062,
+                "y": 735.5745239257812,
+                "w": 251.73138427734375,
+                "h": 223.59991455078125,
+                "right": 1030.20947265625,
+                "bottom": 959.1744384765625
+              },
+              "floatY": 1.6401,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.5044deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 756.34375,
+            "y": 170.296875,
+            "w": 596.15625,
+            "h": 880,
+            "right": 1352.5,
+            "bottom": 1050.296875
+          },
+          "compass": {
+            "x": 991.420166015625,
+            "y": 458.5066833496094,
+            "w": 193.4783935546875,
+            "h": 197.40029907226562,
+            "right": 1184.8985595703125,
+            "bottom": 655.906982421875
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "",
+          "tiltY": "",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "0deg",
+          "dashOffset": -76.8326
+        },
+        "last": {
+          "t": 8266.800000000745,
+          "cards": [
+            {
+              "box": {
+                "x": 764.6318359375,
+                "y": 193.09927368164062,
+                "w": 263.423828125,
+                "h": 237.18576049804688,
+                "right": 1028.0556640625,
+                "bottom": 430.2850341796875
+              },
+              "floatY": 15.9578,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-5.94493deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 1085.57763671875,
+                "y": 730.6190795898438,
+                "w": 253.8447265625,
+                "h": 226.03759765625,
+                "right": 1339.42236328125,
+                "bottom": 956.6566772460938
+              },
+              "floatY": 17.9035,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "3.10664deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            },
+            {
+              "box": {
+                "x": 779.122314453125,
+                "y": 734.7960815429688,
+                "w": 250.44287109375,
+                "h": 222.11724853515625,
+                "right": 1029.565185546875,
+                "bottom": 956.913330078125
+              },
+              "floatY": 0.120339,
+              "animation": "bee-hero-float",
+              "state": "running",
+              "rotate": "-2.14107deg",
+              "scale": "none",
+              "translate": "0px 0px 12px",
+              "active": false
+            }
+          ],
+          "hero": {
+            "x": 756.34375,
+            "y": 170.296875,
+            "w": 596.15625,
+            "h": 880,
+            "right": 1352.5,
+            "bottom": 1050.296875
+          },
+          "compass": {
+            "x": 991.420166015625,
+            "y": 458.5066833496094,
+            "w": 193.4783935546875,
+            "h": 197.40029907226562,
+            "right": 1184.8985595703125,
+            "bottom": 655.906982421875
+          },
+          "clear": true,
+          "overflow": false,
+          "tiltX": "",
+          "tiltY": "",
+          "compassTransform": "matrix3d(0.977467, -0.155041, 0.143249, 0, 0.120018, 0.966457, 0.227062, 0, -0.173648, -0.204753, 0.963287, 0, 0, 0, 0, 1)",
+          "needleRotate": "308.023deg",
+          "dashOffset": -82.0006
+        }
+      },
+      "float_ranges_px": [
+        15.9767225,
+        19.9812677,
+        12.99919999600116
+      ]
+    }
+  },
+  "runtime_sha": "See bee-hero-3d-preview.json after commit",
+  "remote_ui": "Not measured by this local suite",
+  "raw_evidence_sha256": "9990bb832b2022dff8f77387d8dba2d94b0bbcf1f1497c9a947ef6a12c3362d8",
+  "source_sha256": {
+    "index.html": "8260525be3a3d1d9326b493975e124e606cf2dd58f6832541c8f92946e363512",
+    "public/index.html": "8260525be3a3d1d9326b493975e124e606cf2dd58f6832541c8f92946e363512",
+    "public/assets/hero-3d.css": "1dcfd7eada06b927ac4d56869a7b62fc5fc726f2e646c898f5769015d0e51e58",
+    "public/assets/hero-3d.js": "2254f0f3950d934ece38900f91505c0b7d1753974d93b54ba4a417840b8b01ef"
+  },
+  "python_brand_tests": "5 passed, 7 subtests passed",
+  "node_regressions": "11 passed",
+  "physical_devices": "NOT_TESTED",
+  "screen_reader": "Native semantics inspected; NVDA/VoiceOver not tested",
+  "legacy_3d_unsupported_browser": "CSS static fallback implemented; no legacy browser available"
+}

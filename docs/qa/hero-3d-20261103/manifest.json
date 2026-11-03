@@ -1,0 +1,62 @@
+{
+  "environment": "Local Chrome viewport/touch emulation, not physical devices",
+  "capture": "Chrome Page.screencastFrame JPEG, captured from rendered page",
+  "motion_preference": "QA emulates no-preference for motion recording; native reduced-motion true is separately honored",
+  "speed": "Real compositor timestamps, no speed change",
+  "files": {
+    "hero-3d-320.png": {
+      "sha256": "e71d0b05e184bff16dbe2f1d94440217eee6d1f7620eaf9643632f472577583a"
+    },
+    "hero-3d-360.png": {
+      "sha256": "0945bf5fcb78f5c2075fd7de583cb02a128522b625324296886059a69b64a894"
+    },
+    "hero-3d-390.png": {
+      "sha256": "27347ecc89986e53d5377d3cda0e02a1ef0104d627e46a2d91791518a9124784"
+    },
+    "hero-3d-412.png": {
+      "sha256": "bbfb89fa25a5365958778f3fc9c88c81262d7cd1e51dd27634c8d2e5228de9bb"
+    },
+    "hero-3d-1280.png": {
+      "sha256": "18e166ed77328b113015b2e4b5a0d57ff6c3c1746d439012c4ca7d34a4ed6baf"
+    },
+    "hero-3d-1440.png": {
+      "sha256": "bf5332bb374eb37298de5246ce5150b4339576c045a6c59338756c4d70d916d8"
+    },
+    "hero-3d-1440.mp4": {
+      "file": "hero-3d-1440.mp4",
+      "target_duration_seconds": 8,
+      "duration_seconds": 7.83,
+      "decoded_frames": 235,
+      "captured_frames": 234,
+      "captured_elapsed_seconds": 7.783312082290649,
+      "average_capture_fps": 30.064321914114124,
+      "encoded_fps": 30,
+      "first_capture_timestamp": 1793718377.313891,
+      "last_capture_timestamp": 1793718385.097203,
+      "entrance": false,
+      "sha256": "bb5a8010c2643b9ef05d8e12a7fd900db22a0ec11240cd5ea26577ef029da42f"
+    },
+    "hero-3d-390.mp4": {
+      "file": "hero-3d-390.mp4",
+      "target_duration_seconds": 8,
+      "duration_seconds": 8.0,
+      "decoded_frames": 240,
+      "captured_frames": 239,
+      "captured_elapsed_seconds": 7.933428049087524,
+      "average_capture_fps": 30.125690750732776,
+      "encoded_fps": 30,
+      "first_capture_timestamp": 1793718390.830488,
+      "last_capture_timestamp": 1793718398.763916,
+      "entrance": false,
+      "sha256": "4f36880791483918dbfcb0f2af7c2270fd34b985a6b0ae749dbdac0eb90dd273"
+    },
+    "hero-3d-1440-spin.png": {
+      "sha256": "014444a662b87cbab3fc36e5ac4fa84af9f1ca9c80130e319e9ec7240a9371b0",
+      "decoded_video_second": 4.5
+    },
+    "hero-3d-390-spin.png": {
+      "sha256": "50289c6c886ecadee3ad2e163523205adcd13716a1d73b1b0928f964f404bf55",
+      "decoded_video_second": 4.5
+    }
+  }
+}

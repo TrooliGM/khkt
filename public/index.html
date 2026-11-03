@@ -12,6 +12,8 @@
   <link href="/assets/home-premium.css?v=navhero2" rel="stylesheet">
   <link href="/assets/home-vtv.css?v=hero-depth-1" rel="stylesheet">
   <script type="module" src="/assets/home-vtv.js?v=hero-motion-1"></script>
+  <link href="/assets/hero-3d.css?v=bee-space-1" rel="stylesheet">
+  <script src="/assets/hero-3d.js?v=bee-space-1" defer></script>
   <script src="/assets/home-premium.js?v=navhero2" defer></script>
 <link rel="stylesheet" href="/assets/career-library.css?v=2"><script type="module" src="/assets/career-library.js?v=task44-2"></script>
   <meta name="application-name" content="Bee – La Bàn Hướng Nghiệp">
@@ -34,17 +36,28 @@
     <div class="hero-actions"><a href="/ai-career-advisor?mode=career_discovery" class="btn btn-coral">Bắt đầu khám phá <span aria-hidden="true">↗</span></a><button class="btn btn-ink nav-cta" id="account-button" data-open-auth><span class="account-avatar" id="account-avatar" hidden></span><span id="account-label">Đăng nhập</span><span aria-hidden="true">↗</span></button></div>
     <div class="hero-note"><span class="mini-stars" aria-hidden="true">✦ ✦ ✦</span><span>Dành cho học sinh THCS & THPT<br><strong>Không cần biết trước. Chỉ cần muốn tìm hiểu.</strong></span></div>
   </div>
-  <div class="hero-art" aria-label="Minh họa các con đường khám phá nghề nghiệp">
+  <div class="hero-art bee-hero-3d" aria-label="Không gian khám phá nghề nghiệp Bee">
     <div class="orbit-label">YOUR FUTURE IS YOURS <span>✦</span></div>
     <svg class="journey-map" viewBox="0 0 540 470" role="img" aria-label="Con đường nối các nghề công nghệ, y tế và sáng tạo">
       <defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#b8c9b9"/></pattern></defs>
       <rect x="15" y="25" width="510" height="420" rx="170" fill="url(#dots)"/>
       <path d="M95 340C-5 160 265 385 230 155S550 40 450 290S210 235 280 430" fill="none" stroke="#f1c373" stroke-width="30" stroke-linecap="round"/>
-      <path d="M95 340C-5 160 265 385 230 155S550 40 450 290S210 235 280 430" fill="none" stroke="#fffaf0" stroke-width="2" stroke-dasharray="7 9"/>
-      <g transform="translate(205 178) rotate(-7)"><rect width="155" height="155" rx="32" fill="#203c36"/><circle cx="77" cy="77" r="54" fill="#c9ead9"/><path d="M77 26L96 79L77 127L58 79Z" fill="#fffaf0"/><path d="M77 26L96 79L77 77Z" fill="#ef7356"/><circle cx="77" cy="77" r="6" fill="#203c36"/><text x="77" y="16" text-anchor="middle" fill="#fffaf0" font-size="10">N</text></g>
+      <path d="M95 340C-5 160 265 385 230 155S550 40 450 290S210 235 280 430" fill="none" class="bee-journey-light" stroke="#fffaf0" stroke-width="2" stroke-dasharray="7 9"/>
       <g fill="#203c36"><path d="M105 80l7 18 19 4-18 8-4 19-8-18-19-4 18-8z"/><path d="M425 360l5 13 14 3-13 6-3 14-6-13-14-3 13-6z"/></g>
       <g transform="translate(106 377)"><circle r="23" fill="#ef7356"/><path d="M-8 2l7 7L10-8" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/></g>
     </svg>
+    <div class="bee-compass-mount">
+      <button class="bee-compass" type="button" aria-label="Xoay kim một vòng" aria-describedby="bee-compass-hint">
+        <span class="bee-compass-object" aria-hidden="true">
+          <span class="bee-compass-halo"></span><span class="bee-compass-base"></span>
+          <span class="bee-compass-rim"></span>
+          <span class="bee-compass-face"><span class="bee-compass-ticks"></span><span class="bee-compass-north">N</span><span class="bee-compass-east">E</span><span class="bee-compass-south">S</span><span class="bee-compass-west">W</span></span>
+          <span class="bee-compass-needle"><span></span></span><span class="bee-compass-pin"></span><span class="bee-compass-glass"></span>
+        </span>
+      </button>
+      <span id="bee-compass-hint">Chạm để xoay kim</span>
+    </div>
+    <button class="bee-motion-toggle" type="button" aria-pressed="false">Tạm dừng chuyển động</button>
     <div class="hero-vtv-slot hero-vtv-slot-code"><div class="hero-vtv-float"><a class="floating-card card-code hero-vtv-card" data-home-vtv-id="STMVMqsehH8" href="https://www.youtube.com/watch?v=STMVMqsehH8" aria-label="Xem video tại YouTube chính thức: Hướng nghiệp cho học sinh không chỉ dừng lại ở việc dạy các em chọn nghề gì | VTV24" title="Hướng nghiệp cho học sinh không chỉ dừng lại ở việc dạy các em chọn nghề gì | VTV24"><span class="hero-vtv-thumb"><img src="https://i.ytimg.com/vi/STMVMqsehH8/hqdefault.jpg" width="128" height="72" alt="" referrerpolicy="no-referrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7Z" fill="currentColor"/></svg></span><span class="hero-vtv-copy"><small class="hero-vtv-source">VTV24 &#8599;</small><strong class="hero-vtv-title">Hướng nghiệp học sinh</strong></span></a></div></div>
     <div class="hero-vtv-slot hero-vtv-slot-design"><div class="hero-vtv-float"><button class="floating-card card-design hero-vtv-card" data-home-vtv-id="S2jMYvxqau4" type="button" aria-haspopup="dialog" aria-label="Xem video: VTV1- Giới thiệu về Ngành Công tác xã hội" title="VTV1- Giới thiệu về Ngành Công tác xã hội"><span class="hero-vtv-thumb"><img src="https://i.ytimg.com/vi/S2jMYvxqau4/hqdefault.jpg" width="128" height="72" alt="" referrerpolicy="no-referrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7Z" fill="currentColor"/></svg></span><span class="hero-vtv-copy"><small class="hero-vtv-source">VTV1</small><strong class="hero-vtv-title">Ngành Công tác xã hội</strong></span></button></div></div>
     <div class="hero-vtv-slot hero-vtv-slot-health"><div class="hero-vtv-float"><button class="floating-card card-health hero-vtv-card" data-home-vtv-id="N43JWY1-4BU" type="button" aria-haspopup="dialog" aria-label="Xem video: HẢI QUAN VIỆT NAM - THỰC HIỆN GIÁM SÁT HÀNG HOÁ THÔNG MINH" title="HẢI QUAN VIỆT NAM - THỰC HIỆN GIÁM SÁT HÀNG HOÁ THÔNG MINH"><span class="hero-vtv-thumb"><img src="https://i.ytimg.com/vi/N43JWY1-4BU/hqdefault.jpg" width="128" height="72" alt="" referrerpolicy="no-referrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7Z" fill="currentColor"/></svg></span><span class="hero-vtv-copy"><small class="hero-vtv-source">VTV1</small><strong class="hero-vtv-title">Giám sát hàng hóa thông minh</strong></span></button></div></div>
