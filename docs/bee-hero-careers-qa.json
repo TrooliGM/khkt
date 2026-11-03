@@ -1,0 +1,3430 @@
+{
+  "status": "PASS",
+  "origin": "http://127.0.0.1:8078",
+  "environment": "Chrome Windows desktop/mobile emulation; not physical devices or Preview",
+  "playback": {
+    "ssArUHkixHI": {
+      "status": "SOURCE_LINK_PASS",
+      "embed": "PUBLISHER_BLOCKED_OR_DISABLED_CONFIRMED_SEPARATELY"
+    },
+    "LBLVtjS2H1k": {
+      "status": "SOURCE_LINK_PASS",
+      "embed": "PUBLISHER_BLOCKED_OR_DISABLED_CONFIRMED_SEPARATELY"
+    },
+    "LanmEWhDnfI": {
+      "status": "SOURCE_LINK_PASS",
+      "embed": "PUBLISHER_BLOCKED_OR_DISABLED_CONFIRMED_SEPARATELY"
+    }
+  },
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/156.0.8078.80",
+    "revision": "@fb096c0011f9d50f0a264a9376420cdea9c421e3",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "jsVersion": "15.6.75.27"
+  },
+  "js_errors": 0,
+  "widths": {
+    "320": {
+      "status": "PASS",
+      "static": {
+        "t": 833,
+        "scene": {
+          "w": 282,
+          "h": 500,
+          "perspective": "950px"
+        },
+        "compass": {
+          "box": {
+            "x": 58.77626037597656,
+            "y": 162.31646728515625,
+            "w": 164.44747924804688,
+            "h": 164.447509765625
+          },
+          "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+          "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+        },
+        "world": "none",
+        "rx": "0deg",
+        "ry": "0deg",
+        "dash": "0px",
+        "needle": "none",
+        "cards": [
+          {
+            "box": {
+              "x": -17.631052017211914,
+              "y": 50.1358642578125,
+              "w": 146.7782745361328,
+              "h": 164.1512451171875
+            },
+            "slot": {
+              "x": 0,
+              "y": 70,
+              "w": 124,
+              "h": 142
+            },
+            "translate": "none",
+            "animation": "none",
+            "state": "running",
+            "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+            "rotate": "none",
+            "titleSize": "10px",
+            "titleHeight": 28,
+            "titleScroll": 28,
+            "playHit": true
+          },
+          {
+            "box": {
+              "x": 154.50682067871094,
+              "y": 218.511474609375,
+              "w": 143.47019958496094,
+              "h": 150.18408203125
+            },
+            "slot": {
+              "x": 158,
+              "y": 225,
+              "w": 124,
+              "h": 131
+            },
+            "translate": "none",
+            "animation": "none",
+            "state": "running",
+            "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+            "rotate": "none",
+            "titleSize": "10px",
+            "titleHeight": 28,
+            "titleScroll": 28,
+            "playHit": true
+          },
+          {
+            "box": {
+              "x": -8.746188163757324,
+              "y": 353.7027587890625,
+              "w": 141.15341186523438,
+              "h": 148.0010986328125
+            },
+            "slot": {
+              "x": 6,
+              "y": 349,
+              "w": 124,
+              "h": 131
+            },
+            "translate": "none",
+            "animation": "none",
+            "state": "running",
+            "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+            "rotate": "none",
+            "titleSize": "10px",
+            "titleHeight": 28,
+            "titleScroll": 28,
+            "playHit": true
+          }
+        ],
+        "overflow": false
+      },
+      "float_ranges": [
+        15.9988,
+        21.9891,
+        12.9926
+      ],
+      "idle": {
+        "count": 46,
+        "first": {
+          "t": 1281.5,
+          "scene": {
+            "w": 282,
+            "h": 500,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 58.77626037597656,
+              "y": 162.31646728515625,
+              "w": 164.44747924804688,
+              "h": 164.447509765625
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "0px",
+          "needle": "none",
+          "cards": [
+            {
+              "box": {
+                "x": -17.631052017211914,
+                "y": 50.1358642578125,
+                "w": 146.7782745361328,
+                "h": 164.1512451171875
+              },
+              "slot": {
+                "x": 0,
+                "y": 70,
+                "w": 124,
+                "h": 142
+              },
+              "translate": "0px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 154.50682067871094,
+                "y": 210.95465087890625,
+                "w": 143.47019958496094,
+                "h": 150.18414306640625
+              },
+              "slot": {
+                "x": 158,
+                "y": 225,
+                "w": 124,
+                "h": 131
+              },
+              "translate": "0px -7px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": -8.746188163757324,
+                "y": 353.7027587890625,
+                "w": 141.15341186523438,
+                "h": 148.0010986328125
+              },
+              "slot": {
+                "x": 6,
+                "y": 349,
+                "w": 124,
+                "h": 131
+              },
+              "translate": "0px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        },
+        "last": {
+          "t": 7757.099999997765,
+          "scene": {
+            "w": 282,
+            "h": 500,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 58.77626037597656,
+              "y": 162.31646728515625,
+              "w": 164.44747924804688,
+              "h": 164.447509765625
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "-123.84px",
+          "needle": "none",
+          "cards": [
+            {
+              "box": {
+                "x": -17.631052017211914,
+                "y": 44.707366943359375,
+                "w": 146.7782745361328,
+                "h": 164.15121459960938
+              },
+              "slot": {
+                "x": 0,
+                "y": 70,
+                "w": 124,
+                "h": 142
+              },
+              "translate": "0px -5.02851px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 154.50682067871094,
+                "y": 211.2568359375,
+                "w": 143.47019958496094,
+                "h": 150.18414306640625
+              },
+              "slot": {
+                "x": 158,
+                "y": 225,
+                "w": 124,
+                "h": 131
+              },
+              "translate": "0px -6.72005px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": -8.746188163757324,
+                "y": 352.25421142578125,
+                "w": 141.15341186523438,
+                "h": 148.00115966796875
+              },
+              "slot": {
+                "x": 6,
+                "y": 349,
+                "w": 124,
+                "h": 131
+              },
+              "translate": "0px -1.34178px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        }
+      },
+      "needle": {
+        "count": 5,
+        "first": {
+          "t": 7935.099999997765,
+          "scene": {
+            "w": 282,
+            "h": 500,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 58.77626037597656,
+              "y": 162.31646728515625,
+              "w": 164.44747924804688,
+              "h": 164.447509765625
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "-127.361px",
+          "needle": "matrix(1, 0, 0, 1, 0, 0)",
+          "cards": [
+            {
+              "box": {
+                "x": -17.631052017211914,
+                "y": 42.779693603515625,
+                "w": 146.7782745361328,
+                "h": 164.15121459960938
+              },
+              "slot": {
+                "x": 0,
+                "y": 70,
+                "w": 124,
+                "h": 142
+              },
+              "translate": "0px -6.81414px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 154.50682067871094,
+                "y": 211.88397216796875,
+                "w": 143.47019958496094,
+                "h": 150.18414306640625
+              },
+              "slot": {
+                "x": 158,
+                "y": 225,
+                "w": 124,
+                "h": 131
+              },
+              "translate": "0px -6.13915px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": -8.746188163757324,
+                "y": 351.29290771484375,
+                "w": 141.15341186523438,
+                "h": 148.00115966796875
+              },
+              "slot": {
+                "x": 6,
+                "y": 349,
+                "w": 124,
+                "h": 131
+              },
+              "translate": "0px -2.23228px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        },
+        "last": {
+          "t": 8519.300000000745,
+          "scene": {
+            "w": 282,
+            "h": 500,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 58.77626037597656,
+              "y": 162.31646728515625,
+              "w": 164.44747924804688,
+              "h": 164.447509765625
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "-138.558px",
+          "needle": "matrix(0.52863, -0.848852, 0.848852, 0.52863, 0, 0)",
+          "cards": [
+            {
+              "box": {
+                "x": -17.631052017211914,
+                "y": 36.71990966796875,
+                "w": 146.7782745361328,
+                "h": 164.15118408203125
+              },
+              "slot": {
+                "x": 0,
+                "y": 70,
+                "w": 124,
+                "h": 142
+              },
+              "translate": "0px -12.4274px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 154.50682067871094,
+                "y": 216.28167724609375,
+                "w": 143.47019958496094,
+                "h": 150.18414306640625
+              },
+              "slot": {
+                "x": 158,
+                "y": 225,
+                "w": 124,
+                "h": 131
+              },
+              "translate": "0px -2.06545px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": -8.746188163757324,
+                "y": 346.9644775390625,
+                "w": 141.15341186523438,
+                "h": 148.0010986328125
+              },
+              "slot": {
+                "x": 6,
+                "y": 349,
+                "w": 124,
+                "h": 131
+              },
+              "translate": "0px -6.2418px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        }
+      }
+    },
+    "360": {
+      "status": "PASS",
+      "static": {
+        "t": 195.5,
+        "scene": {
+          "w": 322,
+          "h": 500,
+          "perspective": "950px"
+        },
+        "compass": {
+          "box": {
+            "x": 78.77626037597656,
+            "y": 162.31646728515625,
+            "w": 164.44749450683594,
+            "h": 164.447509765625
+          },
+          "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+          "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+        },
+        "world": "none",
+        "rx": "0deg",
+        "ry": "0deg",
+        "dash": "0px",
+        "needle": "none",
+        "cards": [
+          {
+            "box": {
+              "x": -19.134368896484375,
+              "y": 49.305908203125,
+              "w": 165.59632873535156,
+              "h": 164.63037109375
+            },
+            "slot": {
+              "x": 0,
+              "y": 70,
+              "w": 142,
+              "h": 141
+            },
+            "translate": "none",
+            "animation": "none",
+            "state": "running",
+            "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+            "rotate": "none",
+            "titleSize": "10px",
+            "titleHeight": 28,
+            "titleScroll": 28,
+            "playHit": true
+          },
+          {
+            "box": {
+              "x": 176.75460815429688,
+              "y": 217.862060546875,
+              "w": 163.16317749023438,
+              "h": 162.17718505859375
+            },
+            "slot": {
+              "x": 180,
+              "y": 225,
+              "w": 142,
+              "h": 141
+            },
+            "translate": "none",
+            "animation": "none",
+            "state": "running",
+            "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+            "rotate": "none",
+            "titleSize": "10px",
+            "titleHeight": 28,
+            "titleScroll": 28,
+            "playHit": true
+          },
+          {
+            "box": {
+              "x": -9.726799011230469,
+              "y": 342.518798828125,
+              "w": 160.68032836914062,
+              "h": 159.67474365234375
+            },
+            "slot": {
+              "x": 6,
+              "y": 339,
+              "w": 142,
+              "h": 141
+            },
+            "translate": "none",
+            "animation": "none",
+            "state": "running",
+            "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+            "rotate": "none",
+            "titleSize": "10px",
+            "titleHeight": 28,
+            "titleScroll": 28,
+            "playHit": true
+          }
+        ],
+        "overflow": false
+      },
+      "float_ranges": [
+        15.9988,
+        21.9891,
+        12.9968
+      ],
+      "idle": {
+        "count": 46,
+        "first": {
+          "t": 347.30000000074506,
+          "scene": {
+            "w": 322,
+            "h": 500,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 78.77626037597656,
+              "y": 162.31646728515625,
+              "w": 164.44749450683594,
+              "h": 164.447509765625
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "0px",
+          "needle": "none",
+          "cards": [
+            {
+              "box": {
+                "x": -19.134368896484375,
+                "y": 49.305938720703125,
+                "w": 165.59632873535156,
+                "h": 164.63034057617188
+              },
+              "slot": {
+                "x": 0,
+                "y": 70,
+                "w": 142,
+                "h": 141
+              },
+              "translate": "0px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 176.75460815429688,
+                "y": 210.30517578125,
+                "w": 163.16317749023438,
+                "h": 162.17724609375
+              },
+              "slot": {
+                "x": 180,
+                "y": 225,
+                "w": 142,
+                "h": 141
+              },
+              "translate": "0px -7px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": -9.726799011230469,
+                "y": 342.518798828125,
+                "w": 160.68032836914062,
+                "h": 159.67474365234375
+              },
+              "slot": {
+                "x": 6,
+                "y": 339,
+                "w": 142,
+                "h": 141
+              },
+              "translate": "0px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        },
+        "last": {
+          "t": 6817.199999999255,
+          "scene": {
+            "w": 322,
+            "h": 500,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 78.77626037597656,
+              "y": 162.31646728515625,
+              "w": 164.44749450683594,
+              "h": 164.447509765625
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "-123.842px",
+          "needle": "none",
+          "cards": [
+            {
+              "box": {
+                "x": -19.134368896484375,
+                "y": 43.87640380859375,
+                "w": 165.59632873535156,
+                "h": 164.63031005859375
+              },
+              "slot": {
+                "x": 0,
+                "y": 70,
+                "w": 142,
+                "h": 141
+              },
+              "translate": "0px -5.02947px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 176.75460815429688,
+                "y": 210.607666015625,
+                "w": 163.16317749023438,
+                "h": 162.17724609375
+              },
+              "slot": {
+                "x": 180,
+                "y": 225,
+                "w": 142,
+                "h": 141
+              },
+              "translate": "0px -6.71981px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": -9.726799011230469,
+                "y": 341.06982421875,
+                "w": 160.68032836914062,
+                "h": 159.67474365234375
+              },
+              "slot": {
+                "x": 6,
+                "y": 339,
+                "w": 142,
+                "h": 141
+              },
+              "translate": "0px -1.34222px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        }
+      },
+      "needle": {
+        "count": 5,
+        "first": {
+          "t": 6997.400000002235,
+          "scene": {
+            "w": 322,
+            "h": 500,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 78.77626037597656,
+              "y": 162.31646728515625,
+              "w": 164.44749450683594,
+              "h": 164.447509765625
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "-127.359px",
+          "needle": "matrix(1, 0, 0, 1, 0, 0)",
+          "cards": [
+            {
+              "box": {
+                "x": -19.134368896484375,
+                "y": 41.9508056640625,
+                "w": 165.59632873535156,
+                "h": 164.63031005859375
+              },
+              "slot": {
+                "x": 0,
+                "y": 70,
+                "w": 142,
+                "h": 141
+              },
+              "translate": "0px -6.81316px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 176.75460815429688,
+                "y": 211.234130859375,
+                "w": 163.16317749023438,
+                "h": 162.17724609375
+              },
+              "slot": {
+                "x": 180,
+                "y": 225,
+                "w": 142,
+                "h": 141
+              },
+              "translate": "0px -6.13954px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": -9.726799011230469,
+                "y": 340.1094970703125,
+                "w": 160.68032836914062,
+                "h": 159.6748046875
+              },
+              "slot": {
+                "x": 6,
+                "y": 339,
+                "w": 142,
+                "h": 141
+              },
+              "translate": "0px -2.23175px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        },
+        "last": {
+          "t": 7577.800000000745,
+          "scene": {
+            "w": 322,
+            "h": 500,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 78.77626037597656,
+              "y": 162.31646728515625,
+              "w": 164.44749450683594,
+              "h": 164.447509765625
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "-138.56px",
+          "needle": "matrix(0.511731, -0.859146, 0.859146, 0.511731, 0, 0)",
+          "cards": [
+            {
+              "box": {
+                "x": -19.134368896484375,
+                "y": 35.889068603515625,
+                "w": 165.59632873535156,
+                "h": 164.63034057617188
+              },
+              "slot": {
+                "x": 0,
+                "y": 70,
+                "w": 142,
+                "h": 141
+              },
+              "translate": "0px -12.4283px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 176.75460815429688,
+                "y": 215.63336181640625,
+                "w": 163.16317749023438,
+                "h": 162.17718505859375
+              },
+              "slot": {
+                "x": 180,
+                "y": 225,
+                "w": 142,
+                "h": 141
+              },
+              "translate": "0px -2.06445px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": -9.726799011230469,
+                "y": 335.7796630859375,
+                "w": 160.68032836914062,
+                "h": 159.67474365234375
+              },
+              "slot": {
+                "x": 6,
+                "y": 339,
+                "w": 142,
+                "h": 141
+              },
+              "translate": "0px -6.24259px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        }
+      }
+    },
+    "390": {
+      "status": "PASS",
+      "static": {
+        "t": 206.90000000223517,
+        "scene": {
+          "w": 352,
+          "h": 500,
+          "perspective": "950px"
+        },
+        "compass": {
+          "box": {
+            "x": 93.77626037597656,
+            "y": 162.31646728515625,
+            "w": 164.44749450683594,
+            "h": 164.447509765625
+          },
+          "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+          "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+        },
+        "world": "none",
+        "rx": "0deg",
+        "ry": "0deg",
+        "dash": "0px",
+        "needle": "none",
+        "cards": [
+          {
+            "box": {
+              "x": -20.649587631225586,
+              "y": 48.7000732421875,
+              "w": 180.4937744140625,
+              "h": 173.85430908203125
+            },
+            "slot": {
+              "x": 0,
+              "y": 70,
+              "w": 155,
+              "h": 148
+            },
+            "translate": "none",
+            "animation": "none",
+            "state": "running",
+            "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+            "rotate": "none",
+            "titleSize": "10px",
+            "titleHeight": 28,
+            "titleScroll": 28,
+            "playHit": true
+          },
+          {
+            "box": {
+              "x": 193.4323272705078,
+              "y": 217.3746337890625,
+              "w": 177.9407501220703,
+              "h": 171.16424560546875
+            },
+            "slot": {
+              "x": 197,
+              "y": 225,
+              "w": 155,
+              "h": 148
+            },
+            "translate": "none",
+            "animation": "none",
+            "state": "running",
+            "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+            "rotate": "none",
+            "titleSize": "10px",
+            "titleHeight": 28,
+            "titleScroll": 28,
+            "playHit": true
+          },
+          {
+            "box": {
+              "x": -10.478898048400879,
+              "y": 334.1390380859375,
+              "w": 175.33351135253906,
+              "h": 168.4219970703125
+            },
+            "slot": {
+              "x": 7,
+              "y": 332,
+              "w": 155,
+              "h": 148
+            },
+            "translate": "none",
+            "animation": "none",
+            "state": "running",
+            "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+            "rotate": "none",
+            "titleSize": "10px",
+            "titleHeight": 28,
+            "titleScroll": 28,
+            "playHit": true
+          }
+        ],
+        "overflow": false
+      },
+      "float_ranges": [
+        15.9988,
+        21.9891,
+        12.9967
+      ],
+      "idle": {
+        "count": 46,
+        "first": {
+          "t": 380.30000000074506,
+          "scene": {
+            "w": 352,
+            "h": 500,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 93.77626037597656,
+              "y": 162.31646728515625,
+              "w": 164.44749450683594,
+              "h": 164.447509765625
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "0px",
+          "needle": "none",
+          "cards": [
+            {
+              "box": {
+                "x": -20.649587631225586,
+                "y": 48.700042724609375,
+                "w": 180.4937744140625,
+                "h": 173.85433959960938
+              },
+              "slot": {
+                "x": 0,
+                "y": 70,
+                "w": 155,
+                "h": 148
+              },
+              "translate": "0px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 193.4323272705078,
+                "y": 209.81787109375,
+                "w": 177.9407501220703,
+                "h": 171.1641845703125
+              },
+              "slot": {
+                "x": 197,
+                "y": 225,
+                "w": 155,
+                "h": 148
+              },
+              "translate": "0px -7px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": -10.478898048400879,
+                "y": 334.1390380859375,
+                "w": 175.33351135253906,
+                "h": 168.4219970703125
+              },
+              "slot": {
+                "x": 7,
+                "y": 332,
+                "w": 155,
+                "h": 148
+              },
+              "translate": "0px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        },
+        "last": {
+          "t": 6861.10000000149,
+          "scene": {
+            "w": 352,
+            "h": 500,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 93.77626037597656,
+              "y": 162.31646728515625,
+              "w": 164.44749450683594,
+              "h": 164.447509765625
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "-124.16px",
+          "needle": "none",
+          "cards": [
+            {
+              "box": {
+                "x": -20.649587631225586,
+                "y": 43.102996826171875,
+                "w": 180.4937744140625,
+                "h": 173.85433959960938
+              },
+              "slot": {
+                "x": 0,
+                "y": 70,
+                "w": 155,
+                "h": 148
+              },
+              "translate": "0px -5.18463px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 193.4323272705078,
+                "y": 210.16253662109375,
+                "w": 177.9407501220703,
+                "h": 171.16424560546875
+              },
+              "slot": {
+                "x": 197,
+                "y": 225,
+                "w": 155,
+                "h": 148
+              },
+              "translate": "0px -6.68067px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": -10.478898048400879,
+                "y": 332.613037109375,
+                "w": 175.33351135253906,
+                "h": 168.42193603515625
+              },
+              "slot": {
+                "x": 7,
+                "y": 332,
+                "w": 155,
+                "h": 148
+              },
+              "translate": "0px -1.41362px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        }
+      },
+      "needle": {
+        "count": 5,
+        "first": {
+          "t": 7031.300000000745,
+          "scene": {
+            "w": 352,
+            "h": 500,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 93.77626037597656,
+              "y": 162.31646728515625,
+              "w": 164.44749450683594,
+              "h": 164.447509765625
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "-127.361px",
+          "needle": "matrix(1, 0, 0, 1, 0, 0)",
+          "cards": [
+            {
+              "box": {
+                "x": -20.649587631225586,
+                "y": 41.34381103515625,
+                "w": 180.4937744140625,
+                "h": 173.85430908203125
+              },
+              "slot": {
+                "x": 0,
+                "y": 70,
+                "w": 155,
+                "h": 148
+              },
+              "translate": "0px -6.81421px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 193.4323272705078,
+                "y": 210.7471923828125,
+                "w": 177.9407501220703,
+                "h": 171.16424560546875
+              },
+              "slot": {
+                "x": 197,
+                "y": 225,
+                "w": 155,
+                "h": 148
+              },
+              "translate": "0px -6.13912px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": -10.478898048400879,
+                "y": 331.7291259765625,
+                "w": 175.33351135253906,
+                "h": 168.4219970703125
+              },
+              "slot": {
+                "x": 7,
+                "y": 332,
+                "w": 155,
+                "h": 148
+              },
+              "translate": "0px -2.23232px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        },
+        "last": {
+          "t": 7608.300000000745,
+          "scene": {
+            "w": 352,
+            "h": 500,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 93.77626037597656,
+              "y": 162.31646728515625,
+              "w": 164.44749450683594,
+              "h": 164.447509765625
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "-138.24px",
+          "needle": "matrix(0.492777, -0.870156, 0.870156, 0.492777, 0, 0)",
+          "cards": [
+            {
+              "box": {
+                "x": -20.649587631225586,
+                "y": 35.430816650390625,
+                "w": 180.4937744140625,
+                "h": 173.85433959960938
+              },
+              "slot": {
+                "x": 0,
+                "y": 70,
+                "w": 155,
+                "h": 148
+              },
+              "translate": "0px -12.2915px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 193.4323272705078,
+                "y": 214.97149658203125,
+                "w": 177.9407501220703,
+                "h": 171.16424560546875
+              },
+              "slot": {
+                "x": 197,
+                "y": 225,
+                "w": 155,
+                "h": 148
+              },
+              "translate": "0px -2.22607px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": -10.478898048400879,
+                "y": 327.5389404296875,
+                "w": 175.33351135253906,
+                "h": 168.4219970703125
+              },
+              "slot": {
+                "x": 7,
+                "y": 332,
+                "w": 155,
+                "h": 148
+              },
+              "translate": "0px -6.11376px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        }
+      }
+    },
+    "412": {
+      "status": "PASS",
+      "static": {
+        "t": 217.60000000149012,
+        "scene": {
+          "w": 358,
+          "h": 500,
+          "perspective": "950px"
+        },
+        "compass": {
+          "box": {
+            "x": 96.77626037597656,
+            "y": 162.31646728515625,
+            "w": 164.44749450683594,
+            "h": 164.447509765625
+          },
+          "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+          "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+        },
+        "world": "none",
+        "rx": "0deg",
+        "ry": "0deg",
+        "dash": "0px",
+        "needle": "none",
+        "cards": [
+          {
+            "box": {
+              "x": -20.9526309967041,
+              "y": 48.578857421875,
+              "w": 183.4732666015625,
+              "h": 175.69915771484375
+            },
+            "slot": {
+              "x": 0,
+              "y": 70,
+              "w": 158,
+              "h": 150
+            },
+            "translate": "none",
+            "animation": "none",
+            "state": "running",
+            "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+            "rotate": "none",
+            "titleSize": "10px",
+            "titleHeight": 28,
+            "titleScroll": 28,
+            "playHit": true
+          },
+          {
+            "box": {
+              "x": 196.7678680419922,
+              "y": 217.27716064453125,
+              "w": 180.89625549316406,
+              "h": 172.96160888671875
+            },
+            "slot": {
+              "x": 200,
+              "y": 225,
+              "w": 158,
+              "h": 150
+            },
+            "translate": "none",
+            "animation": "none",
+            "state": "running",
+            "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+            "rotate": "none",
+            "titleSize": "10px",
+            "titleHeight": 28,
+            "titleScroll": 28,
+            "playHit": true
+          },
+          {
+            "box": {
+              "x": -10.622570037841797,
+              "y": 332.463134765625,
+              "w": 178.26414489746094,
+              "h": 170.17138671875
+            },
+            "slot": {
+              "x": 7,
+              "y": 330,
+              "w": 158,
+              "h": 150
+            },
+            "translate": "none",
+            "animation": "none",
+            "state": "running",
+            "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+            "rotate": "none",
+            "titleSize": "10px",
+            "titleHeight": 28,
+            "titleScroll": 28,
+            "playHit": true
+          }
+        ],
+        "overflow": false
+      },
+      "float_ranges": [
+        15.9895,
+        21.980600000000003,
+        13.0
+      ],
+      "idle": {
+        "count": 46,
+        "first": {
+          "t": 437,
+          "scene": {
+            "w": 358,
+            "h": 500,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 96.77626037597656,
+              "y": 162.31646728515625,
+              "w": 164.44749450683594,
+              "h": 164.447509765625
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "0px",
+          "needle": "none",
+          "cards": [
+            {
+              "box": {
+                "x": -20.9526309967041,
+                "y": 48.578857421875,
+                "w": 183.4732666015625,
+                "h": 175.69915771484375
+              },
+              "slot": {
+                "x": 0,
+                "y": 70,
+                "w": 158,
+                "h": 150
+              },
+              "translate": "0px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 196.7678680419922,
+                "y": 209.7203369140625,
+                "w": 180.89625549316406,
+                "h": 172.961669921875
+              },
+              "slot": {
+                "x": 200,
+                "y": 225,
+                "w": 158,
+                "h": 150
+              },
+              "translate": "0px -7px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": -10.622570037841797,
+                "y": 332.463134765625,
+                "w": 178.26414489746094,
+                "h": 170.17138671875
+              },
+              "slot": {
+                "x": 7,
+                "y": 330,
+                "w": 158,
+                "h": 150
+              },
+              "translate": "0px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        },
+        "last": {
+          "t": 6933.300000000745,
+          "scene": {
+            "w": 358,
+            "h": 500,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 96.77626037597656,
+              "y": 162.31646728515625,
+              "w": 164.44749450683594,
+              "h": 164.447509765625
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "-124.48px",
+          "needle": "none",
+          "cards": [
+            {
+              "box": {
+                "x": -20.9526309967041,
+                "y": 42.81231689453125,
+                "w": 183.4732666015625,
+                "h": 175.69915771484375
+              },
+              "slot": {
+                "x": 0,
+                "y": 70,
+                "w": 158,
+                "h": 150
+              },
+              "translate": "0px -5.34166px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 196.7678680419922,
+                "y": 210.11029052734375,
+                "w": 180.89625549316406,
+                "h": 172.96160888671875
+              },
+              "slot": {
+                "x": 200,
+                "y": 225,
+                "w": 158,
+                "h": 150
+              },
+              "translate": "0px -6.6388px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": -10.622570037841797,
+                "y": 330.8577880859375,
+                "w": 178.26414489746094,
+                "h": 170.17138671875
+              },
+              "slot": {
+                "x": 7,
+                "y": 330,
+                "w": 158,
+                "h": 150
+              },
+              "translate": "0px -1.48704px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        }
+      },
+      "needle": {
+        "count": 5,
+        "first": {
+          "t": 7110.300000000745,
+          "scene": {
+            "w": 358,
+            "h": 500,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 96.77626037597656,
+              "y": 162.31646728515625,
+              "w": 164.44749450683594,
+              "h": 164.447509765625
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "-127.999px",
+          "needle": "matrix(1, 0, 0, 1, 0, 0)",
+          "cards": [
+            {
+              "box": {
+                "x": -20.9526309967041,
+                "y": 40.8602294921875,
+                "w": 183.4732666015625,
+                "h": 175.69915771484375
+              },
+              "slot": {
+                "x": 0,
+                "y": 70,
+                "w": 158,
+                "h": 150
+              },
+              "translate": "0px -7.14989px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 196.7678680419922,
+                "y": 210.8016357421875,
+                "w": 180.89625549316406,
+                "h": 172.961669921875
+              },
+              "slot": {
+                "x": 200,
+                "y": 225,
+                "w": 158,
+                "h": 150
+              },
+              "translate": "0px -5.99837px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": -10.622570037841797,
+                "y": 329.85400390625,
+                "w": 178.26414489746094,
+                "h": 170.17144775390625
+              },
+              "slot": {
+                "x": 7,
+                "y": 330,
+                "w": 158,
+                "h": 150
+              },
+              "translate": "0px -2.41683px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        },
+        "last": {
+          "t": 7694.800000000745,
+          "scene": {
+            "w": 358,
+            "h": 500,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 96.77626037597656,
+              "y": 162.31646728515625,
+              "w": 164.44749450683594,
+              "h": 164.447509765625
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -65, -65, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "-139.199px",
+          "needle": "matrix(0.528681, -0.848821, 0.848821, 0.528681, 0, 0)",
+          "cards": [
+            {
+              "box": {
+                "x": -20.9526309967041,
+                "y": 34.87530517578125,
+                "w": 183.4732666015625,
+                "h": 175.69915771484375
+              },
+              "slot": {
+                "x": 0,
+                "y": 70,
+                "w": 158,
+                "h": 150
+              },
+              "translate": "0px -12.6938px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 196.7678680419922,
+                "y": 215.40338134765625,
+                "w": 180.89625549316406,
+                "h": 172.96160888671875
+              },
+              "slot": {
+                "x": 200,
+                "y": 225,
+                "w": 158,
+                "h": 150
+              },
+              "translate": "0px -1.73574px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": -10.622570037841797,
+                "y": 325.4466552734375,
+                "w": 178.26414489746094,
+                "h": 170.17138671875
+              },
+              "slot": {
+                "x": 7,
+                "y": 330,
+                "w": 158,
+                "h": 150
+              },
+              "translate": "0px -6.49944px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "10px",
+              "titleHeight": 28,
+              "titleScroll": 28,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        }
+      }
+    },
+    "1280": {
+      "status": "PASS",
+      "static": {
+        "t": 195.09999999776483,
+        "scene": {
+          "w": 589,
+          "h": 540,
+          "perspective": "950px"
+        },
+        "compass": {
+          "box": {
+            "x": 185.26666259765625,
+            "y": 154.67578125,
+            "w": 218.8416748046875,
+            "h": 218.8416748046875
+          },
+          "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+          "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -86.5, -86.5, 80, 1)"
+        },
+        "world": "none",
+        "rx": "0deg",
+        "ry": "0deg",
+        "dash": "0px",
+        "needle": "none",
+        "cards": [
+          {
+            "box": {
+              "x": -32.65057373046875,
+              "y": 25.874130249023438,
+              "w": 279.28106689453125,
+              "h": 244.61183166503906
+            },
+            "slot": {
+              "x": 0,
+              "y": 54,
+              "w": 242,
+              "h": 206
+            },
+            "translate": "none",
+            "animation": "none",
+            "state": "running",
+            "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+            "rotate": "none",
+            "titleSize": "13px",
+            "titleHeight": 36,
+            "titleScroll": 36,
+            "playHit": true
+          },
+          {
+            "box": {
+              "x": 344.5035400390625,
+              "y": 202.87741088867188,
+              "w": 275.7630615234375,
+              "h": 240.37796020507812
+            },
+            "slot": {
+              "x": 348,
+              "y": 216,
+              "w": 242,
+              "h": 206
+            },
+            "translate": "none",
+            "animation": "none",
+            "state": "running",
+            "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+            "rotate": "none",
+            "titleSize": "13px",
+            "titleHeight": 36,
+            "titleScroll": 36,
+            "playHit": true
+          },
+          {
+            "box": {
+              "x": 2.72235107421875,
+              "y": 314.60479736328125,
+              "w": 272.16094970703125,
+              "h": 236.0709228515625
+            },
+            "slot": {
+              "x": 29,
+              "y": 318,
+              "w": 242,
+              "h": 206
+            },
+            "translate": "none",
+            "animation": "none",
+            "state": "running",
+            "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+            "rotate": "none",
+            "titleSize": "13px",
+            "titleHeight": 36,
+            "titleScroll": 36,
+            "playHit": true
+          }
+        ],
+        "overflow": false
+      },
+      "float_ranges": [
+        15.9895,
+        21.980600000000003,
+        12.9992
+      ],
+      "idle": {
+        "count": 46,
+        "first": {
+          "t": 460.5,
+          "scene": {
+            "w": 589,
+            "h": 540,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 185.26666259765625,
+              "y": 154.67578125,
+              "w": 218.8416748046875,
+              "h": 218.8416748046875
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -86.5, -86.5, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "0px",
+          "needle": "none",
+          "cards": [
+            {
+              "box": {
+                "x": -32.65057373046875,
+                "y": 25.874130249023438,
+                "w": 279.28106689453125,
+                "h": 244.61183166503906
+              },
+              "slot": {
+                "x": 0,
+                "y": 54,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 344.5035400390625,
+                "y": 195.32058715820312,
+                "w": 275.7630615234375,
+                "h": 240.37802124023438
+              },
+              "slot": {
+                "x": 348,
+                "y": 216,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -7px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 2.72235107421875,
+                "y": 314.60479736328125,
+                "w": 272.16094970703125,
+                "h": 236.0709228515625
+              },
+              "slot": {
+                "x": 29,
+                "y": 318,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        },
+        "last": {
+          "t": 6947.599999997765,
+          "scene": {
+            "w": 589,
+            "h": 540,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 185.26666259765625,
+              "y": 154.67578125,
+              "w": 218.8416748046875,
+              "h": 218.8416748046875
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -86.5, -86.5, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "-124.481px",
+          "needle": "none",
+          "cards": [
+            {
+              "box": {
+                "x": -32.65057373046875,
+                "y": 20.10711669921875,
+                "w": 279.28106689453125,
+                "h": 244.61181640625
+              },
+              "slot": {
+                "x": 0,
+                "y": 54,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -5.34208px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 344.5035400390625,
+                "y": 195.71063232421875,
+                "w": 275.7630615234375,
+                "h": 240.37799072265625
+              },
+              "slot": {
+                "x": 348,
+                "y": 216,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -6.63869px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 2.72235107421875,
+                "y": 312.9992370605469,
+                "w": 272.16094970703125,
+                "h": 236.07095336914062
+              },
+              "slot": {
+                "x": 29,
+                "y": 318,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -1.48723px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        }
+      },
+      "needle": {
+        "count": 5,
+        "first": {
+          "t": 7115.29999999702,
+          "scene": {
+            "w": 589,
+            "h": 540,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 185.26666259765625,
+              "y": 154.67578125,
+              "w": 218.8416748046875,
+              "h": 218.8416748046875
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -86.5, -86.5, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "-127.679px",
+          "needle": "matrix(1, 0, 0, 1, 0, 0)",
+          "cards": [
+            {
+              "box": {
+                "x": -32.65057373046875,
+                "y": 18.33721923828125,
+                "w": 279.28106689453125,
+                "h": 244.61181640625
+              },
+              "slot": {
+                "x": 0,
+                "y": 54,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -6.98156px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 344.5035400390625,
+                "y": 196.3243408203125,
+                "w": 275.7630615234375,
+                "h": 240.37799072265625
+              },
+              "slot": {
+                "x": 348,
+                "y": 216,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -6.07021px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 2.72235107421875,
+                "y": 312.0963439941406,
+                "w": 272.16094970703125,
+                "h": 236.07095336914062
+              },
+              "slot": {
+                "x": 29,
+                "y": 318,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -2.32361px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        },
+        "last": {
+          "t": 7696.79999999702,
+          "scene": {
+            "w": 589,
+            "h": 540,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 185.26666259765625,
+              "y": 154.67578125,
+              "w": 218.8416748046875,
+              "h": 218.8416748046875
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -86.5, -86.5, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "-138.881px",
+          "needle": "matrix(0.51168, -0.859176, 0.859176, 0.51168, 0, 0)",
+          "cards": [
+            {
+              "box": {
+                "x": -32.65057373046875,
+                "y": 12.312118530273438,
+                "w": 279.28106689453125,
+                "h": 244.61183166503906
+              },
+              "slot": {
+                "x": 0,
+                "y": 54,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -12.5627px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 344.5035400390625,
+                "y": 200.82562255859375,
+                "w": 275.7630615234375,
+                "h": 240.37799072265625
+              },
+              "slot": {
+                "x": 348,
+                "y": 216,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -1.90058px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 2.72235107421875,
+                "y": 307.7264709472656,
+                "w": 272.16094970703125,
+                "h": 236.07095336914062
+              },
+              "slot": {
+                "x": 29,
+                "y": 318,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -6.37149px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        }
+      },
+      "pointer_sweep": {
+        "count": 8,
+        "first": {
+          "t": 10927.699999999255,
+          "scene": {
+            "w": 589,
+            "h": 540,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 175.4755859375,
+              "y": 142.535888671875,
+              "w": 213.76593017578125,
+              "h": 219.7894287109375
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -86.5, -86.5, 80, 1)"
+          },
+          "world": "matrix3d(0.983571, -0.0251234, 0.178762, 0, 0, 0.990268, 0.139173, 0, -0.180519, -0.136887, 0.973999, 0, 0, 0, 0, 1)",
+          "rx": "8.00deg",
+          "ry": "-10.40deg",
+          "dash": "-8.63944px",
+          "needle": "none",
+          "cards": [
+            {
+              "box": {
+                "x": -57.837249755859375,
+                "y": 2.4544525146484375,
+                "w": 274.2159729003906,
+                "h": 248.6787567138672
+              },
+              "slot": {
+                "x": 0,
+                "y": 54,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -2.22557px",
+              "animation": "beeFloatA",
+              "state": "paused",
+              "transform": "matrix3d(1.06, 0, 0, 0, 0, 1.06, 0, 0, 0, 0, 1, 0, 0, 0, 140, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 331.189697265625,
+                "y": 200.71661376953125,
+                "w": 287.38330078125,
+                "h": 246.74871826171875
+              },
+              "slot": {
+                "x": 348,
+                "y": 216,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px 8.69454px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 7.96795654296875,
+                "y": 300.0168151855469,
+                "w": 252.48126220703125,
+                "h": 236.26358032226562
+              },
+              "slot": {
+                "x": 29,
+                "y": 318,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -4.24329px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        },
+        "last": {
+          "t": 13045.89999999851,
+          "scene": {
+            "w": 589,
+            "h": 540,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 172.624267578125,
+              "y": 166.69317626953125,
+              "w": 214.6427001953125,
+              "h": 212.36300659179688
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -86.5, -86.5, 80, 1)"
+          },
+          "world": "matrix3d(0.983571, 0.0251234, 0.178762, 0, 0, 0.990268, -0.139173, 0, -0.180519, 0.136887, 0.973999, 0, 0, 0, 0, 1)",
+          "rx": "-8.00deg",
+          "ry": "-10.40deg",
+          "dash": "-49.602px",
+          "needle": "none",
+          "cards": [
+            {
+              "box": {
+                "x": -31.02557373046875,
+                "y": 25.674346923828125,
+                "w": 265.22637939453125,
+                "h": 241.68966674804688
+              },
+              "slot": {
+                "x": 0,
+                "y": 54,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -5.50157px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 329.54425048828125,
+                "y": 206.8580322265625,
+                "w": 293.90618896484375,
+                "h": 251.54541015625
+              },
+              "slot": {
+                "x": 348,
+                "y": 216,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -6.8506px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": -26.28350830078125,
+                "y": 327.4649353027344,
+                "w": 274.9180908203125,
+                "h": 249.49526977539062
+              },
+              "slot": {
+                "x": 29,
+                "y": 318,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -0.730022px",
+              "animation": "beeFloatC",
+              "state": "paused",
+              "transform": "matrix3d(1.06, 0, 0, 0, 0, 1.06, 0, 0, 0, 0, 1, 0, 0, 0, 140, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        }
+      }
+    },
+    "1440": {
+      "status": "PASS",
+      "static": {
+        "t": 204.59999999776483,
+        "scene": {
+          "w": 589,
+          "h": 540,
+          "perspective": "950px"
+        },
+        "compass": {
+          "box": {
+            "x": 185.26666259765625,
+            "y": 154.67578125,
+            "w": 218.84173583984375,
+            "h": 218.8416748046875
+          },
+          "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+          "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -86.5, -86.5, 80, 1)"
+        },
+        "world": "none",
+        "rx": "0deg",
+        "ry": "0deg",
+        "dash": "0px",
+        "needle": "none",
+        "cards": [
+          {
+            "box": {
+              "x": -32.65057373046875,
+              "y": 25.874130249023438,
+              "w": 279.28106689453125,
+              "h": 244.61183166503906
+            },
+            "slot": {
+              "x": 0,
+              "y": 54,
+              "w": 242,
+              "h": 206
+            },
+            "translate": "none",
+            "animation": "none",
+            "state": "running",
+            "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+            "rotate": "none",
+            "titleSize": "13px",
+            "titleHeight": 36,
+            "titleScroll": 36,
+            "playHit": true
+          },
+          {
+            "box": {
+              "x": 344.5035400390625,
+              "y": 202.87741088867188,
+              "w": 275.7630615234375,
+              "h": 240.37796020507812
+            },
+            "slot": {
+              "x": 348,
+              "y": 216,
+              "w": 242,
+              "h": 206
+            },
+            "translate": "none",
+            "animation": "none",
+            "state": "running",
+            "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+            "rotate": "none",
+            "titleSize": "13px",
+            "titleHeight": 36,
+            "titleScroll": 36,
+            "playHit": true
+          },
+          {
+            "box": {
+              "x": 2.72235107421875,
+              "y": 314.60479736328125,
+              "w": 272.16094970703125,
+              "h": 236.0709228515625
+            },
+            "slot": {
+              "x": 29,
+              "y": 318,
+              "w": 242,
+              "h": 206
+            },
+            "translate": "none",
+            "animation": "none",
+            "state": "running",
+            "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+            "rotate": "none",
+            "titleSize": "13px",
+            "titleHeight": 36,
+            "titleScroll": 36,
+            "playHit": true
+          }
+        ],
+        "overflow": false
+      },
+      "float_ranges": [
+        15.9953,
+        21.980600000000003,
+        12.9992
+      ],
+      "idle": {
+        "count": 46,
+        "first": {
+          "t": 486.69999999925494,
+          "scene": {
+            "w": 589,
+            "h": 540,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 185.26666259765625,
+              "y": 154.67578125,
+              "w": 218.84173583984375,
+              "h": 218.8416748046875
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -86.5, -86.5, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "0px",
+          "needle": "none",
+          "cards": [
+            {
+              "box": {
+                "x": -32.65057373046875,
+                "y": 25.874130249023438,
+                "w": 279.28106689453125,
+                "h": 244.61183166503906
+              },
+              "slot": {
+                "x": 0,
+                "y": 54,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 344.5035400390625,
+                "y": 195.32058715820312,
+                "w": 275.7630615234375,
+                "h": 240.37802124023438
+              },
+              "slot": {
+                "x": 348,
+                "y": 216,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -7px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 2.72235107421875,
+                "y": 314.60479736328125,
+                "w": 272.16094970703125,
+                "h": 236.0709228515625
+              },
+              "slot": {
+                "x": 29,
+                "y": 318,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        },
+        "last": {
+          "t": 6964.89999999851,
+          "scene": {
+            "w": 589,
+            "h": 540,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 185.26666259765625,
+              "y": 154.67578125,
+              "w": 218.84173583984375,
+              "h": 218.8416748046875
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -86.5, -86.5, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "-124.481px",
+          "needle": "none",
+          "cards": [
+            {
+              "box": {
+                "x": -32.65057373046875,
+                "y": 20.10675048828125,
+                "w": 279.28106689453125,
+                "h": 244.61181640625
+              },
+              "slot": {
+                "x": 0,
+                "y": 54,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -5.34242px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 344.5035400390625,
+                "y": 195.71075439453125,
+                "w": 275.7630615234375,
+                "h": 240.37799072265625
+              },
+              "slot": {
+                "x": 348,
+                "y": 216,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -6.63859px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 2.72235107421875,
+                "y": 312.99908447265625,
+                "w": 272.16094970703125,
+                "h": 236.0709228515625
+              },
+              "slot": {
+                "x": 29,
+                "y": 318,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -1.48739px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        }
+      },
+      "needle": {
+        "count": 5,
+        "first": {
+          "t": 7140.89999999851,
+          "scene": {
+            "w": 589,
+            "h": 540,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 185.26666259765625,
+              "y": 154.67578125,
+              "w": 218.84173583984375,
+              "h": 218.8416748046875
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -86.5, -86.5, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "-127.68px",
+          "needle": "matrix(1, 0, 0, 1, 0, 0)",
+          "cards": [
+            {
+              "box": {
+                "x": -32.65057373046875,
+                "y": 18.336837768554688,
+                "w": 279.28106689453125,
+                "h": 244.61180114746094
+              },
+              "slot": {
+                "x": 0,
+                "y": 54,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -6.98192px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 344.5035400390625,
+                "y": 196.32452392578125,
+                "w": 275.7630615234375,
+                "h": 240.37799072265625
+              },
+              "slot": {
+                "x": 348,
+                "y": 216,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -6.07006px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 2.72235107421875,
+                "y": 312.0961608886719,
+                "w": 272.16094970703125,
+                "h": 236.07095336914062
+              },
+              "slot": {
+                "x": 29,
+                "y": 318,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -2.32381px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        },
+        "last": {
+          "t": 7725,
+          "scene": {
+            "w": 589,
+            "h": 540,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 185.26666259765625,
+              "y": 154.67578125,
+              "w": 218.84173583984375,
+              "h": 218.8416748046875
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -86.5, -86.5, 80, 1)"
+          },
+          "world": "matrix(1, 0, 0, 1, 0, 0)",
+          "rx": "0deg",
+          "ry": "0deg",
+          "dash": "-138.881px",
+          "needle": "matrix(0.492893, -0.87009, 0.87009, 0.492893, 0, 0)",
+          "cards": [
+            {
+              "box": {
+                "x": -32.65057373046875,
+                "y": 12.311813354492188,
+                "w": 279.28106689453125,
+                "h": 244.61180114746094
+              },
+              "slot": {
+                "x": 0,
+                "y": 54,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -12.563px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 344.5035400390625,
+                "y": 200.8260498046875,
+                "w": 275.7630615234375,
+                "h": 240.37799072265625
+              },
+              "slot": {
+                "x": 348,
+                "y": 216,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -1.90023px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 2.72235107421875,
+                "y": 307.7261962890625,
+                "w": 272.16094970703125,
+                "h": 236.0709228515625
+              },
+              "slot": {
+                "x": 29,
+                "y": 318,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -6.37177px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        }
+      },
+      "pointer_sweep": {
+        "count": 8,
+        "first": {
+          "t": 10959.599999997765,
+          "scene": {
+            "w": 589,
+            "h": 540,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 175.4755859375,
+              "y": 142.535888671875,
+              "w": 213.765869140625,
+              "h": 219.7894287109375
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -86.5, -86.5, 80, 1)"
+          },
+          "world": "matrix3d(0.983571, -0.0251234, 0.178762, 0, 0, 0.990268, 0.139173, 0, -0.180519, -0.136887, 0.973999, 0, 0, 0, 0, 1)",
+          "rx": "8.00deg",
+          "ry": "-10.40deg",
+          "dash": "-8.95885px",
+          "needle": "none",
+          "cards": [
+            {
+              "box": {
+                "x": -57.84326171875,
+                "y": 2.567138671875,
+                "w": 274.2205810546875,
+                "h": 248.68099975585938
+              },
+              "slot": {
+                "x": 0,
+                "y": 54,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -2.11919px",
+              "animation": "beeFloatA",
+              "state": "paused",
+              "transform": "matrix3d(1.06, 0, 0, 0, 0, 1.06, 0, 0, 0, 0, 1, 0, 0, 0, 140, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 331.1885986328125,
+                "y": 200.52566528320312,
+                "w": 287.3746337890625,
+                "h": 246.72415161132812
+              },
+              "slot": {
+                "x": 348,
+                "y": 216,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px 8.5144px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 7.96282958984375,
+                "y": 300.1431579589844,
+                "w": 252.4857177734375,
+                "h": 236.26644897460938
+              },
+              "slot": {
+                "x": 29,
+                "y": 318,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -4.12536px",
+              "animation": "beeFloatC",
+              "state": "running",
+              "transform": "matrix3d(0.99863, -0.052336, 0, 0, 0.052336, 0.99863, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        },
+        "last": {
+          "t": 13087.5,
+          "scene": {
+            "w": 589,
+            "h": 540,
+            "perspective": "950px"
+          },
+          "compass": {
+            "box": {
+              "x": 172.624267578125,
+              "y": 166.69317626953125,
+              "w": 214.6427001953125,
+              "h": 212.36300659179688
+            },
+            "background": "linear-gradient(135deg, rgb(62, 110, 88) 0%, rgb(26, 70, 56) 45%, rgb(12, 43, 34) 100%)",
+            "transform": "matrix3d(0.984808, -0.173648, 0, 0, 0.173648, 0.984808, 0, 0, 0, 0, 1, 0, -86.5, -86.5, 80, 1)"
+          },
+          "world": "matrix3d(0.983571, 0.0251234, 0.178762, 0, 0, 0.990268, -0.139173, 0, -0.180519, 0.136887, 0.973999, 0, 0, 0, 0, 1)",
+          "rx": "-8.00deg",
+          "ry": "-10.40deg",
+          "dash": "-49.9201px",
+          "needle": "none",
+          "cards": [
+            {
+              "box": {
+                "x": -31.0335693359375,
+                "y": 25.494003295898438,
+                "w": 265.23284912109375,
+                "h": 241.70921325683594
+              },
+              "slot": {
+                "x": 0,
+                "y": 54,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -5.66082px",
+              "animation": "beeFloatA",
+              "state": "running",
+              "transform": "matrix3d(0.996195, -0.0871557, 0, 0, 0.0871557, 0.996195, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": 329.5440673828125,
+                "y": 206.88958740234375,
+                "w": 293.9046630859375,
+                "h": 251.54461669921875
+              },
+              "slot": {
+                "x": 348,
+                "y": 216,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -6.82199px",
+              "animation": "beeFloatB",
+              "state": "running",
+              "transform": "matrix3d(0.997564, 0.0697565, 0, 0, -0.0697565, 0.997564, 0, 0, 0, 0, 1, 0, 0, 0, 70, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            },
+            {
+              "box": {
+                "x": -26.28619384765625,
+                "y": 327.408447265625,
+                "w": 274.92041015625,
+                "h": 249.49639892578125
+              },
+              "slot": {
+                "x": 29,
+                "y": 318,
+                "w": 242,
+                "h": 206
+              },
+              "translate": "0px -0.782587px",
+              "animation": "beeFloatC",
+              "state": "paused",
+              "transform": "matrix3d(1.06, 0, 0, 0, 0, 1.06, 0, 0, 0, 0, 1, 0, 0, 0, 140, 1)",
+              "rotate": "none",
+              "titleSize": "13px",
+              "titleHeight": 36,
+              "titleScroll": 36,
+              "playHit": true
+            }
+          ],
+          "overflow": false
+        }
+      }
+    }
+  },
+  "native_source_links": {
+    "status": "PASS",
+    "environment": "Chrome native mouse/touch in emulated desktop/mobile; not physical phones",
+    "checks": [
+      {
+        "width": 1440,
+        "video_id": "ssArUHkixHI",
+        "source_url": "https://www.youtube.com/watch?v=ssArUHkixHI",
+        "native_activation": "mouse",
+        "status": "PASS",
+        "same_tab_back": "PASS"
+      },
+      {
+        "width": 1440,
+        "video_id": "LBLVtjS2H1k",
+        "source_url": "https://www.youtube.com/watch?v=LBLVtjS2H1k",
+        "native_activation": "mouse",
+        "status": "PASS",
+        "same_tab_back": "PASS"
+      },
+      {
+        "width": 1440,
+        "video_id": "LanmEWhDnfI",
+        "source_url": "https://www.youtube.com/watch?v=LanmEWhDnfI",
+        "native_activation": "mouse",
+        "status": "PASS",
+        "same_tab_back": "PASS"
+      },
+      {
+        "width": 390,
+        "video_id": "ssArUHkixHI",
+        "source_url": "https://www.youtube.com/watch?v=ssArUHkixHI",
+        "native_activation": "touch",
+        "status": "PASS",
+        "same_tab_back": "PASS"
+      },
+      {
+        "width": 390,
+        "video_id": "LBLVtjS2H1k",
+        "source_url": "https://www.youtube.com/watch?v=LBLVtjS2H1k",
+        "native_activation": "touch",
+        "status": "PASS",
+        "same_tab_back": "PASS"
+      },
+      {
+        "width": 390,
+        "video_id": "LanmEWhDnfI",
+        "source_url": "https://www.youtube.com/watch?v=LanmEWhDnfI",
+        "native_activation": "touch",
+        "status": "PASS",
+        "same_tab_back": "PASS"
+      }
+    ],
+    "observed_browser_exceptions": 0,
+    "source_playback": "Not asserted; embedding denial is recorded separately"
+  },
+  "keyframes": {
+    "beeRoadV2": "UNCHANGED",
+    "beeCompassSpin": "UNCHANGED",
+    "beeFloatA": "UNCHANGED",
+    "beeFloatB": "UNCHANGED",
+    "beeFloatC": "UNCHANGED"
+  },
+  "python_tests": "5 passed, 7 subtests passed",
+  "physical_devices": "NOT_TESTED",
+  "source_watch_playback": "Not asserted; native source navigation verified, embedding denial recorded separately",
+  "source_sha256": {
+    "index.html": "133c70b6c7427d6f5cffe928eea927e4aa6b43af92ae74c1a5f6f3dee612faa3",
+    "public/index.html": "133c70b6c7427d6f5cffe928eea927e4aa6b43af92ae74c1a5f6f3dee612faa3",
+    "public/assets/hero-3d.css": "450fd7dff6128cd0d5d184a7039fdeb73e414ad658651be0768bf67cde87a1cf",
+    "public/assets/hero-3d.js": "26c38c8a7718f00d942ee10a27a7e73bb1af8864500d4c2b205db2b51e9ce053",
+    "public/assets/home-vtv.js": "6a046c12a4340f2e7fc648bff8381666127c1a1e86e6b23610358faefb3cb549",
+    "public/assets/hero-vtv-videos.js": "87f9feb7d3aa9aa118e0c1858e405177142e54583e6e764b02b970db71a1bfa4"
+  },
+  "raw_evidence_sha256": {
+    "hero-careers-qa.json": "96e75827f22f199a8dcd3a6dc9135f6f92b0430134caf460f98ac033fcf91ddf",
+    "hero-careers-source-links.json": "74cec6382c6d6e3c0c22a415f31831c59eee8a9cbfff4bc052315ca797c88ca5",
+    "hero-careers-embedding-audit.json": "f0d335e8250a1a4b87aa3a2db35ece33cbc0ce5311baf0c24d7d7c871e12c130",
+    "hero-career-sources-raw.json": "a677166d5a687b29b9b1a13153bc20d5333877ae04b70c12554eda26bd23335d"
+  },
+  "preview_runtime": "Pending deployment check"
+}

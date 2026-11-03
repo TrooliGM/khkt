@@ -1,4 +1,5 @@
 import {homeVtvVideos} from './home-vtv-videos.js';
+import {heroVtvVideos} from './hero-vtv-videos.js';
 import {YouTubePlayer} from './youtube-player.js';
 
 const grid = document.querySelector('#home-vtv-grid');
@@ -54,9 +55,9 @@ for (const video of homeVtvVideos) {
   card.append(cover, copy); grid.append(card);
   if (video.embeddable) for (const control of [cover, watch]) control.addEventListener('click', () => openVideo(video));
 }
-// Compact Hero cards use the same sources and player as the full-size section.
+// Hero selections are separate; keep the lower section sources and shared player intact.
 for (const control of document.querySelectorAll('.hero-vtv-card[data-home-vtv-id]')) {
-  const video = homeVtvVideos.find(item => item.youtube_video_id === control.dataset.homeVtvId);
+  const video = heroVtvVideos.find(item => item.youtube_video_id === control.dataset.homeVtvId);
   if (video?.embeddable) control.addEventListener('click', () => openVideo(video));
 }
 // Escape, the existing close control and backdrop all dispatch close. Stop audio and discard the frame.

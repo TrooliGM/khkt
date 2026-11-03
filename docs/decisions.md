@@ -338,3 +338,6 @@ Hero3D đã có Preview READY/source113khớp nhưng UI URL thật vẫn bịVer
 Người dùng cung cấp HTMLthamchiếu và yêu cầu đọc/chạy trước sửa. Đã thực hiện, file giữ nguyên; dùng thiết kế scene540PC/500mobile thực tế, world nghiêng chung, path/compass và5keyframes nguyên gốc. Chấp nhận cách đan mép thẻ/la bàn của reference mới thay tiêu chí bbox tách rời cũ, giữ tâmPlay có hit-target; không nhập modal/nav/device-switch hoặc ảnhbase64giả. ChỉHero/nhánhriêng/Preview; giữ chức năng thật, tôn trọngreduce và bảo vệVercel; chưamain/Production. Xem docs/bee-hero-reference-checkpoint.md.
 
 Đã tạo Preview đúng9d6f037, source113khớp; vẫnVercelAuth302 nên giữ bảo vệ và dừng ởPreview. Bộ đốichiếu reference/Bee local không thay thế nghiệm thu UI URL đãdeploy. Main/Production/env/auth/DB khôngđổi. Receipt docs/bee-hero-reference-preview.json.
+
+### Gọn Hero và thay nguồn theo nghề — 03/11/2026
+Người dùng yêu cầu bỏ controls, giữ thiết kế3D và chỉđổi3videoHero. Đã tách hero-vtv-videos.js khỏi sectiondưới/catalog200. Chọn phi công/báochí/mỹthuật từVTV24chínhthức; kếtquả IFrame thực ownerblocked được ưu tiên hơn metadata playableInEmbedtrue, chuyển cả3thành nativeanchornguồn. Khôngcốvượtchặn hoặc đưa3thẻ lỗi vào modal. Giữreducedmotion, chỉcommitnhánh/Preview, khôngProduction/main/API/DB/quota. Xem docs/bee-hero-careers-checkpoint.md.

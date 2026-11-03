@@ -1,0 +1,14 @@
+{
+  "environment": "Chrome Windows desktop/mobile emulation; not physical devices or Preview",
+  "files_sha256": {
+    "hero-careers-320.png": "b70ecdf5f939131933e351961803101edbeac48c21dfd994431e033352409c47",
+    "hero-careers-360.png": "bd79a8e7574a5f1be7dee1269b51bbd57d4276237e148423d88be8175d44ecdb",
+    "hero-careers-390.png": "a8191a82272e1f5e265290e036f196f1a0272cca5ec2fb329fa37d807892bf34",
+    "hero-careers-412.png": "ca99dced4c7c88d5500d4399a620a5f89a5bed57cfa664f8265d09e0b6e0caf3",
+    "hero-careers-1280.png": "85698c921c256196c42238f55732d2b5225aad12234764fb920e65eca02fcb9a",
+    "hero-careers-1440.png": "85698c921c256196c42238f55732d2b5225aad12234764fb920e65eca02fcb9a",
+    "embedding-blocked-ssArUHkixHI.png": "30255d8f951ce7a822f606b567b111870ef997475c2a3da74b11a0d6f1bc3567",
+    "embedding-blocked-LBLVtjS2H1k.png": "627a7b69eaa8b2420fd4233d385eae084df733e09fb3bb4b667fad209f4bc8b8",
+    "embedding-blocked-LanmEWhDnfI.png": "8e73fe8a4eaca6f60b255b588d9da95dde9c05d0f1aaa13e06f81cc1981e3042"
+  }
+}
