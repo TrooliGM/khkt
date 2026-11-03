@@ -330,3 +330,6 @@ Preview f0be84c/3aUTThz9 đã READY và khớp111file; VercelAuth302 giữ nguy�
 ### Hero 3D — yêu cầu xác nhận 03/11/2026
 
 Người dùng cho phép tái cấu trúc riêng Hero với CSS3D/JS, giữ màu Bee, ba nguồn VTV, nội dung/CTA/chức năng thật và path vàng. Tách lớp compass/float/interaction để không ghi đè transform; thêm pause chủ động, respect reduce, không thư viện mới. Chỉ A–C (code/test/commit/Preview) được thực hiện; D cần Preview được kiểm và người dùng duyệt riêng. Không ép tắt Auth, không lấy local PASS thay cho Preview runtime. Production đầu lượt đã ở5b5cceb/9AnSnFSz (khác chẩn đoán cũ), giữ nguyên. Không đưa QA env/fixture vào website. Chi tiết docs/bee-hero-3d-checkpoint.md.
+
+
+Hero3D đã có Preview READY/source113khớp nhưng UI URL thật vẫn bịVercelAuthchặn. Quyết định giữ bảo vệ và dừng trướcProduction theo yêu cầu; không gọi đây là nghiệm thu Preview. Main/Production/env/auth không đổi. Source b72c1ac, receipt docs/bee-hero-3d-preview.json.

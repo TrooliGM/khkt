@@ -2367,8 +2367,8 @@
       ]
     }
   },
-  "runtime_sha": "See bee-hero-3d-preview.json after commit",
-  "remote_ui": "Not measured by this local suite",
+  "runtime_sha": "b72c1ac95a79d5ebf665dad787a5720fa0557a36",
+  "remote_ui": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION",
   "raw_evidence_sha256": "9990bb832b2022dff8f77387d8dba2d94b0bbcf1f1497c9a947ef6a12c3362d8",
   "source_sha256": {
     "index.html": "8260525be3a3d1d9326b493975e124e606cf2dd58f6832541c8f92946e363512",
@@ -2380,5 +2380,6 @@
   "node_regressions": "11 passed",
   "physical_devices": "NOT_TESTED",
   "screen_reader": "Native semantics inspected; NVDA/VoiceOver not tested",
-  "legacy_3d_unsupported_browser": "CSS static fallback implemented; no legacy browser available"
+  "legacy_3d_unsupported_browser": "CSS static fallback implemented; no legacy browser available",
+  "preview_url": "https://khkt-6838nslfw-khkt3.vercel.app"
 }

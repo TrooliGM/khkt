@@ -43,8 +43,12 @@ Hash, độ dài và số frame trong `manifest.json`; footage mô phỏng local
 
 ## Preview và giới hạn
 
-- Bản được commit và receipt Preview sẽ ghi chính xác trong `docs/bee-hero-3d-preview.json` sau khi Vercel trả kết quả. Chỉ tạo Preview project hiện có, kế thừa cấu hình Preview đầy đủ đã có; không mang cấu hình QA local vào Vercel.
-- Không lấy local PASS để công bố Preview PASS. Nếu URL chuyển sang Vercel login, ghi BLOCKED, không tắt Authentication hoặc tạo bypass.
+- Runtime commit **`b72c1ac95a79d5ebf665dad787a5720fa0557a36`**. Preview **https://khkt-6838nslfw-khkt3.vercel.app/**, deployment **`dpl_Ggn63WgHm3fajnwGeqhrh8h7imze`**, READY/target Preview. Vercel source tree **113/113 file khớp SHA-1**, chỉ file đã commit; docs/tests/artifacts và secrets bị loại. Kế thừa cấu hình Preview đầy đủ từ `dpl_78rxTUurp4ty4w48t4kUQNY3Gfso`, không dùng env QA local. Receipt: `docs/bee-hero-3d-preview.json`.
+- **Preview UI BLOCKED**: GET thật302; Chrome156.0.8078.80 trên Windows truy cập đúng URL mới và chuyển sang `https://vercel.com/login`, Hero count0. Không đọc được computed styles/motion của app trên Preview, không suy PASS từ local hoặc từ READY/source match. Giữ nguyên Authentication, không tạo bypass. Cần phiên Vercel có quyền để kiểm UI và người dùng duyệt trước giai đoạn D.
 - Chưa kiểm thiết bị thật, Safari/Firefox, NVDA/VoiceOver hoặc browser thiếu CSS3D; fallback đã viết nhưng legacy runtime chưa kiểm. Không có ảnh/mã demo ChatGPT trong file đính kèm để đối chiếu pixel; thực hiện theo đặc tả chữ được cung cấp.
 - AI/Firebase/Neon/quota/quyền hội thoại không đổi và không gọi LIVE lại trong nhiệm vụ Hero. Kiểm thử trạng thái Node dùng dữ liệu tổng hợp của test, không đưa vào sản phẩm. Giữ bằng chứng cũ của 200 video; không nâng thành PASS mới.
 - **Dừng trước Production.** Chỉ thực hiện giai đoạn D khi Preview được kiểm và người dùng xác nhận duyệt. Không push/merge main, thay domain/env/database/API hoặc triển khai Production trong bước này.
+
+### Hậu kiểm tạo Preview
+
+Vercel API xác minh Production vẫn5b5cceb/9AnSnFSz, project/config/env/auth fingerprint không đổi. `git ls-remote` xác minh main vẫn775019c. Chưa push/merge main/deploy Production/migration/resetDB/quota. Commit receipt sau runtime chỉ thay docs; SHA nguồn triển khai vẫn b72c1ac. Các chẩn đoán local trước task giữ ngoài commit.

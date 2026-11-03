@@ -407,3 +407,6 @@ Preview depth đã READY: source f0be84cfa1bf010884885c858d4db8f4410bb536, https
 ### Hero Bee 3D — 03/11/2026
 
 Theo yêu cầu mới đã triển khai riêng Hero CSS3D (thân/mặt/kim/kính/halo), tilt theo chuột, click/chạm/Enter/Space xoay kim, float 16/20/13 PC và 9/11/8 mobile, đường vàng chạy sáng và nút pause/reduce. Giữ nguồn/player/tab/200 nghề/dịch vụ/copy/CTA. Chrome mô phỏng6width có số đo theo thời gian, hình học,2VTV1LIVE và trạng thái truyện PASS;5Python+11NodePASS,0JSexception. Có ảnh6width và2clip8s local. Chưa kiểm PreviewUI/điện thoại thật ở mốc code này; receipt cập nhật riêng. Chỉ commit task và tạo Preview, không main/Production/env/DB. Giữ chẩn đoán local cũ ngoài commit. Xem docs/bee-hero-3d-checkpoint.md và bee-hero-3d-qa.json.
+
+
+Preview Hero3D b72c1ac/Ggn63WgH đã READY ở https://khkt-6838nslfw-khkt3.vercel.app, source113/113khớp; Chrome truy cập thật chuyểnVercelLogin nên PreviewUI BLOCKED, không dùnglocalPASSthay. Production5b5cceb/9AnSnFSz và main775019c, cấu hình/env/auth giữ nguyên. Chưa Production; chờ phiên Preview có quyền và người dùng duyệt. Receipt docs/bee-hero-3d-preview.json.

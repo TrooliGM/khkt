@@ -1,0 +1,48 @@
+{
+  "id": "dpl_Ggn63WgHm3fajnwGeqhrh8h7imze",
+  "url": "https://khkt-6838nslfw-khkt3.vercel.app",
+  "state": "READY",
+  "target": null,
+  "project_id": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+  "source_sha": "b72c1ac95a79d5ebf665dad787a5720fa0557a36",
+  "git_dirty": "0",
+  "source_files_verified": 113,
+  "production_unchanged": true,
+  "project_env_and_auth_config_unchanged": true,
+  "url_http": 302,
+  "url_requires_vercel_authentication": true,
+  "runtime_ui_check": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION",
+  "browser_check": {
+    "requested_url": "https://khkt-6838nslfw-khkt3.vercel.app",
+    "deployment": "dpl_Ggn63WgHm3fajnwGeqhrh8h7imze",
+    "source_sha": "b72c1ac95a79d5ebf665dad787a5720fa0557a36",
+    "browser": {
+      "protocolVersion": "1.3",
+      "product": "Chrome/156.0.8078.80",
+      "revision": "@fb096c0011f9d50f0a264a9376420cdea9c421e3",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+      "jsVersion": "15.6.75.27"
+    },
+    "landed_origin": "https://vercel.com",
+    "landed_path": "/login",
+    "title": "",
+    "hero_3d_count": 0,
+    "runtime_ui": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION"
+  },
+  "branch": "feat/bee-vtv-story-tabs-20261102",
+  "worktree": "D:/ui-resources/bee-vtv-story-tabs-20261102",
+  "github_main_before_and_after": "775019cf70c52fc5090a2eeedf142ebbfe82f4bb",
+  "production_before_and_after": {
+    "deployment": "dpl_9AnSnFSzZjnyNuF6vWvDYVk3wfwP",
+    "sha": "5b5cceb0eea1707febcb499b44cf06e4212fe108",
+    "url": "https://labanhuongnghiep.vercel.app/"
+  },
+  "database_changes": false,
+  "environment_changes": false,
+  "auth_changes": false,
+  "main_pushed_or_merged": false,
+  "production_deployed": false,
+  "preview_config_inherited_from": "dpl_78rxTUurp4ty4w48t4kUQNY3Gfso",
+  "ui_acceptance": "Pending authorized Preview browser session and user review; no local-to-Preview PASS inference",
+  "preexisting_local_diagnosis": "Preserved unstaged; excluded from both task commits and deployed files"
+}
