@@ -1,0 +1,2182 @@
+{
+  "date": "2026-11-03",
+  "base_commit": "3451e5245d0844d3c816eda3ea3bc4f23868fb4f",
+  "status": "PASS",
+  "environment": "Chrome desktop/mobile emulation; not physical phones",
+  "fixtures": false,
+  "baseline": {
+    "390": {
+      "sample_count": 5,
+      "elapsed_ms": 902.1,
+      "y_displacement_px": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "float_animation_present": false
+    },
+    "1440": {
+      "sample_count": 5,
+      "elapsed_ms": 906.9,
+      "y_displacement_px": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "float_animation_present": false
+    }
+  },
+  "widths": {
+    "320": {
+      "status": "PASS",
+      "idle_sample_count": 45,
+      "idle_elapsed_ms": 6322.6,
+      "measured_ranges_px": [
+        3.99853,
+        4.99529,
+        2.9986
+      ],
+      "periods_seconds": [
+        4.8,
+        5.4,
+        6.0
+      ],
+      "phase_delays_seconds": [
+        0.0,
+        -1.8,
+        -3.2
+      ],
+      "base_angles": [
+        "-5deg",
+        "4deg",
+        "-3deg"
+      ],
+      "all_idle_and_entrance_bounds_clear": true,
+      "hover_or_touch_pause_and_resume": "PASS",
+      "keyboard_focus": "PASS",
+      "reduced_motion_y_ranges_px": [
+        0,
+        0,
+        0
+      ],
+      "idle_measurements": [
+        {
+          "elapsed_ms": 0.0,
+          "float_matrix_y": [
+            1.7139,
+            4.9465,
+            1.841
+          ],
+          "card_rect_y": [
+            46.3769,
+            409.0209,
+            632.3552
+          ]
+        },
+        {
+          "elapsed_ms": 582.6,
+          "float_matrix_y": [
+            3.2575,
+            4.1245,
+            0.8655
+          ],
+          "card_rect_y": [
+            47.9205,
+            408.199,
+            631.3798
+          ]
+        },
+        {
+          "elapsed_ms": 1155.3,
+          "float_matrix_y": [
+            3.9697,
+            2.4999,
+            0.2048
+          ],
+          "card_rect_y": [
+            48.6327,
+            406.5743,
+            630.7191
+          ]
+        },
+        {
+          "elapsed_ms": 1727.1,
+          "float_matrix_y": [
+            3.7354,
+            0.8379,
+            0.0007
+          ],
+          "card_rect_y": [
+            48.3984,
+            404.9124,
+            630.515
+          ]
+        },
+        {
+          "elapsed_ms": 2302.0,
+          "float_matrix_y": [
+            2.5649,
+            0.0536,
+            0.2449
+          ],
+          "card_rect_y": [
+            47.2279,
+            404.1281,
+            630.7592
+          ]
+        },
+        {
+          "elapsed_ms": 2876.8,
+          "float_matrix_y": [
+            0.966,
+            0.202,
+            0.9693
+          ],
+          "card_rect_y": [
+            45.629,
+            404.2765,
+            631.4835
+          ]
+        },
+        {
+          "elapsed_ms": 3448.5,
+          "float_matrix_y": [
+            0.0857,
+            1.2909,
+            1.9235
+          ],
+          "card_rect_y": [
+            44.7488,
+            405.3654,
+            632.4377
+          ]
+        },
+        {
+          "elapsed_ms": 4022.7,
+          "float_matrix_y": [
+            0.1544,
+            3.0785,
+            2.6957
+          ],
+          "card_rect_y": [
+            44.8174,
+            407.1528,
+            633.21
+          ]
+        },
+        {
+          "elapsed_ms": 4596.6,
+          "float_matrix_y": [
+            1.1713,
+            4.4931,
+            2.9936
+          ],
+          "card_rect_y": [
+            45.8344,
+            408.5675,
+            633.5079
+          ]
+        },
+        {
+          "elapsed_ms": 5167.2,
+          "float_matrix_y": [
+            2.743,
+            4.9986,
+            2.8538
+          ],
+          "card_rect_y": [
+            47.4061,
+            409.073,
+            633.368
+          ]
+        },
+        {
+          "elapsed_ms": 5739.4,
+          "float_matrix_y": [
+            3.8293,
+            4.576,
+            2.2335
+          ],
+          "card_rect_y": [
+            48.4924,
+            408.6504,
+            632.7478
+          ]
+        },
+        {
+          "elapsed_ms": 6322.6,
+          "float_matrix_y": [
+            3.9255,
+            3.1804,
+            1.2712
+          ],
+          "card_rect_y": [
+            48.5885,
+            407.2548,
+            631.7854
+          ]
+        }
+      ],
+      "entrance_measurements": [
+        {
+          "elapsed_ms": 0.0,
+          "opacities": [
+            0,
+            0,
+            0
+          ],
+          "outer_matrix_y": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 266.7,
+          "opacities": [
+            0,
+            0,
+            0
+          ],
+          "outer_matrix_y": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 416.5,
+          "opacities": [
+            0.614789,
+            0.0740819,
+            0
+          ],
+          "outer_matrix_y": [
+            1.54085,
+            3.70367,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 666.6,
+          "opacities": [
+            0.955527,
+            0.865345,
+            0.644521
+          ],
+          "outer_matrix_y": [
+            0.177892,
+            0.538619,
+            1.42192
+          ]
+        },
+        {
+          "elapsed_ms": 766.5,
+          "opacities": [
+            0.987707,
+            0.945362,
+            0.840916
+          ],
+          "outer_matrix_y": [
+            0.0491708,
+            0.218552,
+            0.636335
+          ]
+        },
+        {
+          "elapsed_ms": 850.1,
+          "opacities": [
+            0.998375,
+            0.978974,
+            0.922646
+          ],
+          "outer_matrix_y": [
+            0.00650025,
+            0.0841041,
+            0.309417
+          ]
+        },
+        {
+          "elapsed_ms": 933.3,
+          "opacities": [
+            1,
+            0.995077,
+            0.966842
+          ],
+          "outer_matrix_y": [
+            0,
+            0.0196925,
+            0.132633
+          ]
+        },
+        {
+          "elapsed_ms": 1016.6,
+          "opacities": [
+            1,
+            0.999976,
+            0.989636
+          ],
+          "outer_matrix_y": [
+            0,
+            9.6899e-05,
+            0.0414555
+          ]
+        },
+        {
+          "elapsed_ms": 1100.1,
+          "opacities": [
+            1,
+            1,
+            0.998944
+          ],
+          "outer_matrix_y": [
+            0,
+            0,
+            0.00422319
+          ]
+        },
+        {
+          "elapsed_ms": 1183.4,
+          "opacities": [
+            1,
+            1,
+            1
+          ],
+          "outer_matrix_y": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "elapsed_ms": 1266.6,
+          "opacities": [
+            1,
+            1,
+            1
+          ],
+          "outer_matrix_y": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "elapsed_ms": 1350.0,
+          "opacities": [
+            1,
+            1,
+            1
+          ],
+          "outer_matrix_y": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "360": {
+      "status": "PASS",
+      "idle_sample_count": 45,
+      "idle_elapsed_ms": 6313.2,
+      "measured_ranges_px": [
+        3.99853,
+        4.99529,
+        2.99859
+      ],
+      "periods_seconds": [
+        4.8,
+        5.4,
+        6.0
+      ],
+      "phase_delays_seconds": [
+        0.0,
+        -1.8,
+        -3.2
+      ],
+      "base_angles": [
+        "-5deg",
+        "4deg",
+        "-3deg"
+      ],
+      "all_idle_and_entrance_bounds_clear": true,
+      "hover_or_touch_pause_and_resume": "PASS",
+      "keyboard_focus": "PASS",
+      "reduced_motion_y_ranges_px": [
+        0,
+        0,
+        0
+      ],
+      "idle_measurements": [
+        {
+          "elapsed_ms": 0.0,
+          "float_matrix_y": [
+            1.3011,
+            4.9967,
+            2.0831
+          ],
+          "card_rect_y": [
+            45.4885,
+            408.6886,
+            632.309
+          ]
+        },
+        {
+          "elapsed_ms": 580.0,
+          "float_matrix_y": [
+            2.9129,
+            4.4333,
+            1.1037
+          ],
+          "card_rect_y": [
+            47.1003,
+            408.1251,
+            631.3296
+          ]
+        },
+        {
+          "elapsed_ms": 1153.3,
+          "float_matrix_y": [
+            3.8893,
+            2.9228,
+            0.32
+          ],
+          "card_rect_y": [
+            48.0768,
+            406.6147,
+            630.5458
+          ]
+        },
+        {
+          "elapsed_ms": 1728.6,
+          "float_matrix_y": [
+            3.8893,
+            1.2022,
+            0.0087
+          ],
+          "card_rect_y": [
+            48.0767,
+            404.894,
+            630.2345
+          ]
+        },
+        {
+          "elapsed_ms": 2303.3,
+          "float_matrix_y": [
+            2.9125,
+            0.1516,
+            0.1462
+          ],
+          "card_rect_y": [
+            47.1,
+            403.8435,
+            630.3721
+          ]
+        },
+        {
+          "elapsed_ms": 2877.2,
+          "float_matrix_y": [
+            1.3453,
+            0.0733,
+            0.7424
+          ],
+          "card_rect_y": [
+            45.5327,
+            403.7651,
+            630.9683
+          ]
+        },
+        {
+          "elapsed_ms": 3447.3,
+          "float_matrix_y": [
+            0.2245,
+            0.9136,
+            1.6719
+          ],
+          "card_rect_y": [
+            44.412,
+            404.6055,
+            631.8977
+          ]
+        },
+        {
+          "elapsed_ms": 4017.7,
+          "float_matrix_y": [
+            0.0376,
+            2.5533,
+            2.5193
+          ],
+          "card_rect_y": [
+            44.225,
+            406.2451,
+            632.7451
+          ]
+        },
+        {
+          "elapsed_ms": 4592.0,
+          "float_matrix_y": [
+            0.8141,
+            4.1987,
+            2.9592
+          ],
+          "card_rect_y": [
+            45.0015,
+            407.8906,
+            633.1849
+          ]
+        },
+        {
+          "elapsed_ms": 5165.9,
+          "float_matrix_y": [
+            2.3333,
+            4.9551,
+            2.9339
+          ],
+          "card_rect_y": [
+            46.5208,
+            408.647,
+            633.1598
+          ]
+        },
+        {
+          "elapsed_ms": 5739.8,
+          "float_matrix_y": [
+            3.6448,
+            4.7796,
+            2.4377
+          ],
+          "card_rect_y": [
+            47.8323,
+            408.4714,
+            632.6636
+          ]
+        },
+        {
+          "elapsed_ms": 6313.2,
+          "float_matrix_y": [
+            3.9941,
+            3.6641,
+            1.5577
+          ],
+          "card_rect_y": [
+            48.1816,
+            407.356,
+            631.7834
+          ]
+        }
+      ],
+      "entrance_measurements": [
+        {
+          "elapsed_ms": 0,
+          "opacities": [
+            0,
+            0,
+            0
+          ],
+          "outer_matrix_y": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 83.4,
+          "opacities": [
+            0.272775,
+            0,
+            0
+          ],
+          "outer_matrix_y": [
+            2.9089,
+            4,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 166.7,
+          "opacities": [
+            0.615226,
+            0.0748812,
+            0
+          ],
+          "outer_matrix_y": [
+            1.5391,
+            3.70048,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 250.1,
+          "opacities": [
+            0.802621,
+            0.486682,
+            0
+          ],
+          "outer_matrix_y": [
+            0.789515,
+            2.05327,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 333.4,
+          "opacities": [
+            0.901669,
+            0.734878,
+            0.322925
+          ],
+          "outer_matrix_y": [
+            0.393322,
+            1.06049,
+            2.7083
+          ]
+        },
+        {
+          "elapsed_ms": 416.8,
+          "opacities": [
+            0.955594,
+            0.865506,
+            0.644926
+          ],
+          "outer_matrix_y": [
+            0.177624,
+            0.537975,
+            1.4203
+          ]
+        },
+        {
+          "elapsed_ms": 500.1,
+          "opacities": [
+            0.984121,
+            0.935836,
+            0.818001
+          ],
+          "outer_matrix_y": [
+            0.0635173,
+            0.256657,
+            0.727994
+          ]
+        },
+        {
+          "elapsed_ms": 583.4,
+          "opacities": [
+            0.997118,
+            0.973903,
+            0.909988
+          ],
+          "outer_matrix_y": [
+            0.0115299,
+            0.104388,
+            0.360047
+          ]
+        },
+        {
+          "elapsed_ms": 666.8,
+          "opacities": [
+            1,
+            0.992912,
+            0.960101
+          ],
+          "outer_matrix_y": [
+            0,
+            0.0283534,
+            0.159595
+          ]
+        },
+        {
+          "elapsed_ms": 750,
+          "opacities": [
+            1,
+            0.9997,
+            0.986346
+          ],
+          "outer_matrix_y": [
+            0,
+            0.00120016,
+            0.0546155
+          ]
+        },
+        {
+          "elapsed_ms": 833.4,
+          "opacities": [
+            1,
+            1,
+            0.997915
+          ],
+          "outer_matrix_y": [
+            0,
+            0,
+            0.00834075
+          ]
+        },
+        {
+          "elapsed_ms": 916.7,
+          "opacities": [
+            1,
+            1,
+            1
+          ],
+          "outer_matrix_y": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "390": {
+      "status": "PASS",
+      "idle_sample_count": 45,
+      "idle_elapsed_ms": 6311.6,
+      "measured_ranges_px": [
+        3.99632,
+        4.99819,
+        2.99682
+      ],
+      "periods_seconds": [
+        4.8,
+        5.4,
+        6.0
+      ],
+      "phase_delays_seconds": [
+        0.0,
+        -1.8,
+        -3.2
+      ],
+      "base_angles": [
+        "-5deg",
+        "4deg",
+        "-3deg"
+      ],
+      "all_idle_and_entrance_bounds_clear": true,
+      "hover_or_touch_pause_and_resume": "PASS",
+      "keyboard_focus": "PASS",
+      "reduced_motion_y_ranges_px": [
+        0,
+        0,
+        0
+      ],
+      "idle_measurements": [
+        {
+          "elapsed_ms": 0.0,
+          "float_matrix_y": [
+            1.3456,
+            4.9942,
+            2.057
+          ],
+          "card_rect_y": [
+            44.8695,
+            408.1523,
+            631.8804
+          ]
+        },
+        {
+          "elapsed_ms": 580.8,
+          "float_matrix_y": [
+            2.9539,
+            4.4022,
+            1.0764
+          ],
+          "card_rect_y": [
+            46.4778,
+            407.5603,
+            630.8998
+          ]
+        },
+        {
+          "elapsed_ms": 1153.2,
+          "float_matrix_y": [
+            3.9022,
+            2.8705,
+            0.3042
+          ],
+          "card_rect_y": [
+            47.4261,
+            406.0287,
+            630.1276
+          ]
+        },
+        {
+          "elapsed_ms": 1727.6,
+          "float_matrix_y": [
+            3.8755,
+            1.1586,
+            0.0064
+          ],
+          "card_rect_y": [
+            47.3994,
+            404.3168,
+            629.8297
+          ]
+        },
+        {
+          "elapsed_ms": 2300.4,
+          "float_matrix_y": [
+            2.9126,
+            0.1516,
+            0.1462
+          ],
+          "card_rect_y": [
+            46.4365,
+            403.3098,
+            629.9696
+          ]
+        },
+        {
+          "elapsed_ms": 2874.5,
+          "float_matrix_y": [
+            1.3008,
+            0.0844,
+            0.7666
+          ],
+          "card_rect_y": [
+            44.8247,
+            403.2425,
+            630.59
+          ]
+        },
+        {
+          "elapsed_ms": 3447.3,
+          "float_matrix_y": [
+            0.2057,
+            0.9528,
+            1.7005
+          ],
+          "card_rect_y": [
+            43.7296,
+            404.111,
+            631.5238
+          ]
+        },
+        {
+          "elapsed_ms": 4019.9,
+          "float_matrix_y": [
+            0.0544,
+            2.6595,
+            2.5578
+          ],
+          "card_rect_y": [
+            43.5784,
+            405.8176,
+            632.3811
+          ]
+        },
+        {
+          "elapsed_ms": 4593.7,
+          "float_matrix_y": [
+            0.8512,
+            4.2348,
+            2.9645
+          ],
+          "card_rect_y": [
+            44.3751,
+            407.3929,
+            632.788
+          ]
+        },
+        {
+          "elapsed_ms": 5166.6,
+          "float_matrix_y": [
+            2.3801,
+            4.963,
+            2.9266
+          ],
+          "card_rect_y": [
+            45.9041,
+            408.1212,
+            632.75
+          ]
+        },
+        {
+          "elapsed_ms": 5739.8,
+          "float_matrix_y": [
+            3.6689,
+            4.7602,
+            2.4163
+          ],
+          "card_rect_y": [
+            47.1928,
+            407.9183,
+            632.2397
+          ]
+        },
+        {
+          "elapsed_ms": 6311.6,
+          "float_matrix_y": [
+            3.9907,
+            3.6179,
+            1.5287
+          ],
+          "card_rect_y": [
+            47.5146,
+            406.7761,
+            631.3521
+          ]
+        }
+      ],
+      "entrance_measurements": [
+        {
+          "elapsed_ms": 0.0,
+          "opacities": [
+            0,
+            0,
+            0
+          ],
+          "outer_matrix_y": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 83.3,
+          "opacities": [
+            0.355058,
+            0,
+            0
+          ],
+          "outer_matrix_y": [
+            2.57977,
+            4,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 166.7,
+          "opacities": [
+            0.663237,
+            0.167309,
+            0
+          ],
+          "outer_matrix_y": [
+            1.34705,
+            3.33077,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 250.1,
+          "opacities": [
+            0.82774,
+            0.549751,
+            0
+          ],
+          "outer_matrix_y": [
+            0.68904,
+            1.801,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 333.4,
+          "opacities": [
+            0.91527,
+            0.768184,
+            0.401871
+          ],
+          "outer_matrix_y": [
+            0.33892,
+            0.927264,
+            2.39252
+          ]
+        },
+        {
+          "elapsed_ms": 416.7,
+          "opacities": [
+            0.962912,
+            0.883154,
+            0.689052
+          ],
+          "outer_matrix_y": [
+            0.148352,
+            0.467383,
+            1.24379
+          ]
+        },
+        {
+          "elapsed_ms": 500.0,
+          "opacities": [
+            0.987745,
+            0.945465,
+            0.841165
+          ],
+          "outer_matrix_y": [
+            0.0490182,
+            0.218138,
+            0.635341
+          ]
+        },
+        {
+          "elapsed_ms": 583.3,
+          "opacities": [
+            0.998368,
+            0.978943,
+            0.922568
+          ],
+          "outer_matrix_y": [
+            0.00652823,
+            0.084228,
+            0.309729
+          ]
+        },
+        {
+          "elapsed_ms": 666.7,
+          "opacities": [
+            1,
+            0.995087,
+            0.966876
+          ],
+          "outer_matrix_y": [
+            0,
+            0.0196503,
+            0.132496
+          ]
+        },
+        {
+          "elapsed_ms": 750.0,
+          "opacities": [
+            1,
+            0.999976,
+            0.989652
+          ],
+          "outer_matrix_y": [
+            0,
+            9.431e-05,
+            0.0413903
+          ]
+        },
+        {
+          "elapsed_ms": 833.3,
+          "opacities": [
+            1,
+            1,
+            0.998939
+          ],
+          "outer_matrix_y": [
+            0,
+            0,
+            0.0042454
+          ]
+        },
+        {
+          "elapsed_ms": 916.7,
+          "opacities": [
+            1,
+            1,
+            1
+          ],
+          "outer_matrix_y": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "412": {
+      "status": "PASS",
+      "idle_sample_count": 45,
+      "idle_elapsed_ms": 6311.2,
+      "measured_ranges_px": [
+        3.99854,
+        4.99528,
+        2.9986
+      ],
+      "periods_seconds": [
+        4.8,
+        5.4,
+        6.0
+      ],
+      "phase_delays_seconds": [
+        0.0,
+        -1.8,
+        -3.2
+      ],
+      "base_angles": [
+        "-5deg",
+        "4deg",
+        "-3deg"
+      ],
+      "all_idle_and_entrance_bounds_clear": true,
+      "hover_or_touch_pause_and_resume": "PASS",
+      "keyboard_focus": "PASS",
+      "reduced_motion_y_ranges_px": [
+        0,
+        0,
+        0
+      ],
+      "idle_measurements": [
+        {
+          "elapsed_ms": 0.0,
+          "float_matrix_y": [
+            1.3009,
+            4.9967,
+            2.0832
+          ],
+          "card_rect_y": [
+            44.3387,
+            407.7638,
+            631.6117
+          ]
+        },
+        {
+          "elapsed_ms": 582.5,
+          "float_matrix_y": [
+            2.913,
+            4.4332,
+            1.1037
+          ],
+          "card_rect_y": [
+            45.9507,
+            407.2002,
+            630.6322
+          ]
+        },
+        {
+          "elapsed_ms": 1154.3,
+          "float_matrix_y": [
+            3.8893,
+            2.923,
+            0.3201
+          ],
+          "card_rect_y": [
+            46.9271,
+            405.6901,
+            629.8485
+          ]
+        },
+        {
+          "elapsed_ms": 1728.2,
+          "float_matrix_y": [
+            3.8893,
+            1.2023,
+            0.0087
+          ],
+          "card_rect_y": [
+            46.9271,
+            403.9694,
+            629.5372
+          ]
+        },
+        {
+          "elapsed_ms": 2301.2,
+          "float_matrix_y": [
+            2.9537,
+            0.1676,
+            0.1356
+          ],
+          "card_rect_y": [
+            45.9915,
+            402.9346,
+            629.6642
+          ]
+        },
+        {
+          "elapsed_ms": 2876.0,
+          "float_matrix_y": [
+            1.3452,
+            0.0733,
+            0.7425
+          ],
+          "card_rect_y": [
+            44.3829,
+            402.8403,
+            630.271
+          ]
+        },
+        {
+          "elapsed_ms": 3448.1,
+          "float_matrix_y": [
+            0.2246,
+            0.9135,
+            1.6718
+          ],
+          "card_rect_y": [
+            43.2624,
+            403.6805,
+            631.2003
+          ]
+        },
+        {
+          "elapsed_ms": 4021.0,
+          "float_matrix_y": [
+            0.0456,
+            2.6063,
+            2.5387
+          ],
+          "card_rect_y": [
+            43.0833,
+            405.3733,
+            632.0671
+          ]
+        },
+        {
+          "elapsed_ms": 4595.0,
+          "float_matrix_y": [
+            0.8142,
+            4.1988,
+            2.9592
+          ],
+          "card_rect_y": [
+            43.8519,
+            406.9659,
+            632.4877
+          ]
+        },
+        {
+          "elapsed_ms": 5168.9,
+          "float_matrix_y": [
+            2.3331,
+            4.9551,
+            2.9339
+          ],
+          "card_rect_y": [
+            45.3709,
+            407.7222,
+            632.4624
+          ]
+        },
+        {
+          "elapsed_ms": 5737.7,
+          "float_matrix_y": [
+            3.6446,
+            4.7798,
+            2.4379
+          ],
+          "card_rect_y": [
+            46.6824,
+            407.5468,
+            631.9664
+          ]
+        },
+        {
+          "elapsed_ms": 6311.2,
+          "float_matrix_y": [
+            3.9941,
+            3.6637,
+            1.5574
+          ],
+          "card_rect_y": [
+            47.0319,
+            406.4308,
+            631.0859
+          ]
+        }
+      ],
+      "entrance_measurements": [
+        {
+          "elapsed_ms": 0.0,
+          "opacities": [
+            0,
+            0,
+            0
+          ],
+          "outer_matrix_y": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 83.3,
+          "opacities": [
+            0.272494,
+            0,
+            0
+          ],
+          "outer_matrix_y": [
+            2.91002,
+            4,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 166.7,
+          "opacities": [
+            0.615363,
+            0.0751327,
+            0
+          ],
+          "outer_matrix_y": [
+            1.53855,
+            3.69947,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 250.1,
+          "opacities": [
+            0.802693,
+            0.486861,
+            0
+          ],
+          "outer_matrix_y": [
+            0.789228,
+            2.05255,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 333.2,
+          "opacities": [
+            0.901536,
+            0.734549,
+            0.322164
+          ],
+          "outer_matrix_y": [
+            0.393857,
+            1.0618,
+            2.71134
+          ]
+        },
+        {
+          "elapsed_ms": 416.7,
+          "opacities": [
+            0.955568,
+            0.865444,
+            0.64477
+          ],
+          "outer_matrix_y": [
+            0.177727,
+            0.538223,
+            1.42092
+          ]
+        },
+        {
+          "elapsed_ms": 500.1,
+          "opacities": [
+            0.984131,
+            0.935863,
+            0.818068
+          ],
+          "outer_matrix_y": [
+            0.0634749,
+            0.256547,
+            0.727728
+          ]
+        },
+        {
+          "elapsed_ms": 583.4,
+          "opacities": [
+            0.997121,
+            0.973918,
+            0.910024
+          ],
+          "outer_matrix_y": [
+            0.0115143,
+            0.10433,
+            0.359903
+          ]
+        },
+        {
+          "elapsed_ms": 666.7,
+          "opacities": [
+            1,
+            0.992904,
+            0.960077
+          ],
+          "outer_matrix_y": [
+            0,
+            0.0283852,
+            0.15969
+          ]
+        },
+        {
+          "elapsed_ms": 750.0,
+          "opacities": [
+            1,
+            0.999701,
+            0.986356
+          ],
+          "outer_matrix_y": [
+            0,
+            0.00119546,
+            0.054577
+          ]
+        },
+        {
+          "elapsed_ms": 833.4,
+          "opacities": [
+            1,
+            1,
+            0.997918
+          ],
+          "outer_matrix_y": [
+            0,
+            0,
+            0.00832767
+          ]
+        }
+      ]
+    },
+    "1280": {
+      "status": "PASS",
+      "idle_sample_count": 45,
+      "idle_elapsed_ms": 6325.0,
+      "measured_ranges_px": [
+        3.99853,
+        4.99529,
+        2.9977
+      ],
+      "periods_seconds": [
+        4.8,
+        5.4,
+        6.0
+      ],
+      "phase_delays_seconds": [
+        0.0,
+        -1.8,
+        -3.2
+      ],
+      "base_angles": [
+        "-5deg",
+        "4deg",
+        "-3deg"
+      ],
+      "all_idle_and_entrance_bounds_clear": true,
+      "hover_or_touch_pause_and_resume": "PASS",
+      "keyboard_focus": "PASS",
+      "reduced_motion_y_ranges_px": [
+        0,
+        0,
+        0
+      ],
+      "idle_measurements": [
+        {
+          "elapsed_ms": 0.0,
+          "float_matrix_y": [
+            1.3011,
+            4.9967,
+            2.0831
+          ],
+          "card_rect_y": [
+            11.6521,
+            427.2114,
+            484.7263
+          ]
+        },
+        {
+          "elapsed_ms": 576.5,
+          "float_matrix_y": [
+            2.913,
+            4.4332,
+            1.1037
+          ],
+          "card_rect_y": [
+            13.264,
+            426.6478,
+            483.7468
+          ]
+        },
+        {
+          "elapsed_ms": 1159.9,
+          "float_matrix_y": [
+            3.8893,
+            2.9229,
+            0.32
+          ],
+          "card_rect_y": [
+            14.2403,
+            425.1376,
+            482.9633
+          ]
+        },
+        {
+          "elapsed_ms": 1737.4,
+          "float_matrix_y": [
+            3.8892,
+            1.2021,
+            0.0087
+          ],
+          "card_rect_y": [
+            14.2402,
+            423.4167,
+            482.6519
+          ]
+        },
+        {
+          "elapsed_ms": 2309.7,
+          "float_matrix_y": [
+            2.9128,
+            0.1517,
+            0.1461
+          ],
+          "card_rect_y": [
+            13.2638,
+            422.3663,
+            482.7893
+          ]
+        },
+        {
+          "elapsed_ms": 2885.9,
+          "float_matrix_y": [
+            1.3452,
+            0.0733,
+            0.7425
+          ],
+          "card_rect_y": [
+            11.6962,
+            422.2879,
+            483.3857
+          ]
+        },
+        {
+          "elapsed_ms": 3458.3,
+          "float_matrix_y": [
+            0.2245,
+            0.9136,
+            1.6719
+          ],
+          "card_rect_y": [
+            10.5755,
+            423.1282,
+            484.3151
+          ]
+        },
+        {
+          "elapsed_ms": 4033.1,
+          "float_matrix_y": [
+            0.0457,
+            2.6068,
+            2.5389
+          ],
+          "card_rect_y": [
+            10.3967,
+            424.8214,
+            485.182
+          ]
+        },
+        {
+          "elapsed_ms": 4607.1,
+          "float_matrix_y": [
+            0.8144,
+            4.199,
+            2.9592
+          ],
+          "card_rect_y": [
+            11.1654,
+            426.4137,
+            485.6024
+          ]
+        },
+        {
+          "elapsed_ms": 5180.4,
+          "float_matrix_y": [
+            2.3805,
+            4.9631,
+            2.9266
+          ],
+          "card_rect_y": [
+            12.7315,
+            427.1777,
+            485.5698
+          ]
+        },
+        {
+          "elapsed_ms": 5755.2,
+          "float_matrix_y": [
+            3.6447,
+            4.7797,
+            2.4378
+          ],
+          "card_rect_y": [
+            13.9957,
+            426.9943,
+            485.0811
+          ]
+        },
+        {
+          "elapsed_ms": 6325.0,
+          "float_matrix_y": [
+            3.9941,
+            3.6635,
+            1.5573
+          ],
+          "card_rect_y": [
+            14.3451,
+            425.8782,
+            484.2004
+          ]
+        }
+      ],
+      "entrance_measurements": [
+        {
+          "elapsed_ms": 0.0,
+          "opacities": [
+            0,
+            0,
+            0
+          ],
+          "outer_matrix_y": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 83.3,
+          "opacities": [
+            0.354839,
+            0,
+            0
+          ],
+          "outer_matrix_y": [
+            2.58065,
+            4,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 166.8,
+          "opacities": [
+            0.663382,
+            0.167602,
+            0
+          ],
+          "outer_matrix_y": [
+            1.34647,
+            3.32959,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 250.1,
+          "opacities": [
+            0.827675,
+            0.549588,
+            0
+          ],
+          "outer_matrix_y": [
+            0.689299,
+            1.80165,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 333.4,
+          "opacities": [
+            0.915235,
+            0.768098,
+            0.401664
+          ],
+          "outer_matrix_y": [
+            0.33906,
+            0.927606,
+            2.39335
+          ]
+        },
+        {
+          "elapsed_ms": 416.7,
+          "opacities": [
+            0.962893,
+            0.883108,
+            0.688938
+          ],
+          "outer_matrix_y": [
+            0.148428,
+            0.467567,
+            1.24425
+          ]
+        },
+        {
+          "elapsed_ms": 500.0,
+          "opacities": [
+            0.987736,
+            0.94544,
+            0.841105
+          ],
+          "outer_matrix_y": [
+            0.0490551,
+            0.218238,
+            0.635581
+          ]
+        },
+        {
+          "elapsed_ms": 583.4,
+          "opacities": [
+            0.998371,
+            0.978958,
+            0.922606
+          ],
+          "outer_matrix_y": [
+            0.00651448,
+            0.0841672,
+            0.309576
+          ]
+        },
+        {
+          "elapsed_ms": 666.7,
+          "opacities": [
+            1,
+            0.995082,
+            0.966859
+          ],
+          "outer_matrix_y": [
+            0,
+            0.0196718,
+            0.132566
+          ]
+        },
+        {
+          "elapsed_ms": 750.0,
+          "opacities": [
+            1,
+            0.999976,
+            0.989644
+          ],
+          "outer_matrix_y": [
+            0,
+            9.56288e-05,
+            0.0414236
+          ]
+        },
+        {
+          "elapsed_ms": 833.4,
+          "opacities": [
+            1,
+            1,
+            0.998941
+          ],
+          "outer_matrix_y": [
+            0,
+            0,
+            0.00423449
+          ]
+        },
+        {
+          "elapsed_ms": 916.8,
+          "opacities": [
+            1,
+            1,
+            1
+          ],
+          "outer_matrix_y": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "1440": {
+      "status": "PASS",
+      "idle_sample_count": 45,
+      "idle_elapsed_ms": 6298.5,
+      "measured_ranges_px": [
+        3.99853,
+        4.99529,
+        2.9986
+      ],
+      "periods_seconds": [
+        4.8,
+        5.4,
+        6.0
+      ],
+      "phase_delays_seconds": [
+        0.0,
+        -1.8,
+        -3.2
+      ],
+      "base_angles": [
+        "-5deg",
+        "4deg",
+        "-3deg"
+      ],
+      "all_idle_and_entrance_bounds_clear": true,
+      "hover_or_touch_pause_and_resume": "PASS",
+      "keyboard_focus": "PASS",
+      "reduced_motion_y_ranges_px": [
+        0,
+        0,
+        0
+      ],
+      "idle_measurements": [
+        {
+          "elapsed_ms": 0.0,
+          "float_matrix_y": [
+            1.3453,
+            4.9942,
+            2.0571
+          ],
+          "card_rect_y": [
+            11.2879,
+            426.8802,
+            479.0463
+          ]
+        },
+        {
+          "elapsed_ms": 580.9,
+          "float_matrix_y": [
+            2.9537,
+            4.4024,
+            1.0765
+          ],
+          "card_rect_y": [
+            12.8962,
+            426.2885,
+            478.0657
+          ]
+        },
+        {
+          "elapsed_ms": 1151.2,
+          "float_matrix_y": [
+            3.8893,
+            2.9232,
+            0.3201
+          ],
+          "card_rect_y": [
+            13.8318,
+            424.8092,
+            477.3093
+          ]
+        },
+        {
+          "elapsed_ms": 1721.2,
+          "float_matrix_y": [
+            3.8893,
+            1.2022,
+            0.0087
+          ],
+          "card_rect_y": [
+            13.8318,
+            423.0883,
+            476.9979
+          ]
+        },
+        {
+          "elapsed_ms": 2296.5,
+          "float_matrix_y": [
+            2.9127,
+            0.1516,
+            0.1462
+          ],
+          "card_rect_y": [
+            12.8552,
+            422.0377,
+            477.1354
+          ]
+        },
+        {
+          "elapsed_ms": 2869.3,
+          "float_matrix_y": [
+            1.345,
+            0.0733,
+            0.7426
+          ],
+          "card_rect_y": [
+            11.2876,
+            421.9594,
+            477.7318
+          ]
+        },
+        {
+          "elapsed_ms": 3439.8,
+          "float_matrix_y": [
+            0.2057,
+            0.9528,
+            1.7004
+          ],
+          "card_rect_y": [
+            10.1482,
+            422.8389,
+            478.6896
+          ]
+        },
+        {
+          "elapsed_ms": 4014.3,
+          "float_matrix_y": [
+            0.0456,
+            2.6063,
+            2.5387
+          ],
+          "card_rect_y": [
+            9.9881,
+            424.4923,
+            479.5279
+          ]
+        },
+        {
+          "elapsed_ms": 4585.0,
+          "float_matrix_y": [
+            0.8143,
+            4.1989,
+            2.9592
+          ],
+          "card_rect_y": [
+            10.7568,
+            426.085,
+            479.9484
+          ]
+        },
+        {
+          "elapsed_ms": 5156.4,
+          "float_matrix_y": [
+            2.3801,
+            4.963,
+            2.9266
+          ],
+          "card_rect_y": [
+            12.3226,
+            426.8491,
+            479.9158
+          ]
+        },
+        {
+          "elapsed_ms": 5723.1,
+          "float_matrix_y": [
+            3.6448,
+            4.7796,
+            2.4378
+          ],
+          "card_rect_y": [
+            13.5873,
+            426.6657,
+            479.427
+          ]
+        },
+        {
+          "elapsed_ms": 6298.5,
+          "float_matrix_y": [
+            3.9941,
+            3.6637,
+            1.5574
+          ],
+          "card_rect_y": [
+            13.9366,
+            425.5498,
+            478.5466
+          ]
+        }
+      ],
+      "entrance_measurements": [
+        {
+          "elapsed_ms": 0.0,
+          "opacities": [
+            0,
+            0,
+            0
+          ],
+          "outer_matrix_y": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 83.3,
+          "opacities": [
+            0.355096,
+            0,
+            0
+          ],
+          "outer_matrix_y": [
+            2.57962,
+            4,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 166.7,
+          "opacities": [
+            0.663259,
+            0.167352,
+            0
+          ],
+          "outer_matrix_y": [
+            1.34696,
+            3.33059,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 250.0,
+          "opacities": [
+            0.82761,
+            0.549425,
+            0
+          ],
+          "outer_matrix_y": [
+            0.689558,
+            1.8023,
+            4
+          ]
+        },
+        {
+          "elapsed_ms": 333.3,
+          "opacities": [
+            0.9152,
+            0.768013,
+            0.401456
+          ],
+          "outer_matrix_y": [
+            0.339201,
+            0.927949,
+            2.39418
+          ]
+        },
+        {
+          "elapsed_ms": 416.5,
+          "opacities": [
+            0.962833,
+            0.882963,
+            0.688575
+          ],
+          "outer_matrix_y": [
+            0.148669,
+            0.46815,
+            1.2457
+          ]
+        },
+        {
+          "elapsed_ms": 500.0,
+          "opacities": [
+            0.987747,
+            0.94547,
+            0.841175
+          ],
+          "outer_matrix_y": [
+            0.0490118,
+            0.218121,
+            0.635299
+          ]
+        },
+        {
+          "elapsed_ms": 583.3,
+          "opacities": [
+            0.998368,
+            0.978945,
+            0.922573
+          ],
+          "outer_matrix_y": [
+            0.00652619,
+            0.084219,
+            0.309707
+          ]
+        },
+        {
+          "elapsed_ms": 666.6,
+          "opacities": [
+            1,
+            0.995077,
+            0.966841
+          ],
+          "outer_matrix_y": [
+            0,
+            0.0196934,
+            0.132636
+          ]
+        },
+        {
+          "elapsed_ms": 749.9,
+          "opacities": [
+            1,
+            0.999976,
+            0.989636
+          ],
+          "outer_matrix_y": [
+            0,
+            9.69569e-05,
+            0.041457
+          ]
+        },
+        {
+          "elapsed_ms": 833.3,
+          "opacities": [
+            1,
+            1,
+            0.998939
+          ],
+          "outer_matrix_y": [
+            0,
+            0,
+            0.00424379
+          ]
+        },
+        {
+          "elapsed_ms": 916.6,
+          "opacities": [
+            1,
+            1,
+            1
+          ],
+          "outer_matrix_y": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "playback": {
+    "STMVMqsehH8": {
+      "status": "SOURCE_LINK_PASS",
+      "embed": "BLOCKED_BY_PUBLISHER_NOT_RETRIED"
+    },
+    "S2jMYvxqau4": {
+      "status": "PASS",
+      "actual_id": "S2jMYvxqau4",
+      "live_state": 1,
+      "clock_from": 1.1424641449584962,
+      "clock_to": 2.3106391831054687,
+      "active_card_stopped": true,
+      "other_cards_continued": true,
+      "close_destroyed_frame_and_resumed": true,
+      "paused_sample_count": 8,
+      "paused_card_rect_y_range_px": 0.0,
+      "paused_float_y_range_px": 0.0,
+      "resumed_float_y_range_px": 1.42228
+    },
+    "N43JWY1-4BU": {
+      "status": "PASS",
+      "actual_id": "N43JWY1-4BU",
+      "live_state": 1,
+      "clock_from": 1.1226180343322754,
+      "clock_to": 2.281575906539917,
+      "active_card_stopped": true,
+      "other_cards_continued": true,
+      "close_destroyed_frame_and_resumed": true,
+      "paused_sample_count": 8,
+      "paused_card_rect_y_range_px": 0.0,
+      "paused_float_y_range_px": 0.0,
+      "resumed_float_y_range_px": 0.81764
+    }
+  },
+  "js_errors": 0,
+  "python_tests_passed": 5,
+  "node_tests_passed": 11,
+  "layout_and_story_regression": "PASS all six widths",
+  "scope": {
+    "homepage_outside_hero_unchanged": true,
+    "original_video_controls_titles_urls_images_unchanged": true,
+    "svg_unchanged": true,
+    "root_public_equal": true,
+    "existing_section_and_modal_css_unchanged": true,
+    "base_card_positions_and_dimensions_unchanged": true,
+    "protected_paths_unchanged": [
+      "stories.html",
+      "public/stories.html",
+      "public/assets/stories.js",
+      "public/assets/story-tabs.css",
+      "public/assets/chat.js",
+      "public/assets/home-vtv-videos.js",
+      "public/assets/youtube-player.js",
+      "public/assets/home-premium.css",
+      "public/assets/interaction-motion.js",
+      "data",
+      "advisor",
+      "app.py",
+      "firebase_auth.py",
+      "vercel.json"
+    ]
+  },
+  "full_live_measurements_artifact": "artifacts/hero-motion-qa.json",
+  "full_measurements_sha256": "55116c7dfdab7e87f30f8be60513e3fb188bd34dbdbc1b96f20612c17bd3fcac",
+  "limits": [
+    "Chrome emulation, not physical devices",
+    "VTV24 source link only; embedding remains blocked by publisher",
+    "No new AI/auth/database LIVE checks",
+    "Preview runtime UI requires separate authentication"
+  ]
+}

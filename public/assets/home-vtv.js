@@ -15,8 +15,15 @@ function element(tag, className, text) {
   if (text) node.textContent = text;
   return node;
 }
+function setActiveHeroVideo(videoId) {
+  for (const slot of document.querySelectorAll('.hero-vtv-slot')) {
+    slot.toggleAttribute('data-video-active', slot.querySelector('.hero-vtv-card')?.dataset.homeVtvId === videoId);
+  }
+}
 function openVideo(video) {
   if (!video.embeddable) return;
+  // Keep this card still throughout loading/playback; close resumes its existing timeline.
+  setActiveHeroVideo(video.youtube_video_id);
   player.clear();
   failure.hidden = true;
   dialog.querySelector('#home-vtv-title').textContent = video.title;
@@ -53,4 +60,4 @@ for (const control of document.querySelectorAll('.hero-vtv-card[data-home-vtv-id
   if (video?.embeddable) control.addEventListener('click', () => openVideo(video));
 }
 // Escape, the existing close control and backdrop all dispatch close. Stop audio and discard the frame.
-dialog.addEventListener('close', () => { player.clear(); failure.hidden = true; });
+dialog.addEventListener('close', () => { player.clear(); failure.hidden = true; setActiveHeroVideo(null); });

@@ -1,16 +1,22 @@
 /* Hero-only presentation. Source data, player and the approved tilt rules stay intact. */
 .home-premium .hero-art { min-height: 720px; }
 .home-premium .hero-art .journey-map { position: absolute; top: 100px; height: 430px; }
+.home-premium .hero-art .hero-vtv-slot {
+  position: absolute; width: clamp(224px, 18vw, 240px); max-width: calc(100% - 36px);
+  --bee-float-distance: 4px; --bee-float-period: 4.8s; --bee-float-phase: 0s; --bee-entry-delay: 0s;
+}
+.home-premium .hero-art .hero-vtv-slot-design { --bee-float-distance: 5px; --bee-float-period: 5.4s; --bee-float-phase: -1.8s; --bee-entry-delay: .12s; }
+.home-premium .hero-art .hero-vtv-slot-health { --bee-float-distance: 3px; --bee-float-period: 6s; --bee-float-phase: -3.2s; --bee-entry-delay: .24s; }
 .home-premium .hero-art .hero-vtv-card {
-  width: clamp(224px, 18vw, 240px); height: auto; max-width: calc(100% - 36px);
+  position: relative; inset: auto; width: 100%; height: auto; max-width: none;
   display: flex; flex-direction: column; align-items: stretch; gap: 8px; padding: 8px;
   border: 1px solid var(--line); border-radius: 15px; background: #fffdf7;
   text-align: left; text-decoration: none; color: var(--ink);
   box-shadow: 0 8px 22px #193e3514;
 }
-.home-premium .hero-art .card-code { top: 20px; left: 20px; }
-.home-premium .hero-art .card-design { top: 430px; right: 20px; }
-.home-premium .hero-art .card-health { top: auto; bottom: 26px; left: 28px; }
+.home-premium .hero-art .hero-vtv-slot-code { top: 20px; left: 20px; }
+.home-premium .hero-art .hero-vtv-slot-design { top: 430px; right: 20px; }
+.home-premium .hero-art .hero-vtv-slot-health { bottom: 26px; left: 28px; }
 .home-premium .hero-art .hero-vtv-thumb { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; flex: none; overflow: hidden; border-radius: 8px; background: var(--ink); }
 .home-premium .hero-art .hero-vtv-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .home-premium .hero-art .hero-vtv-thumb > svg { position: absolute; inset: 0; margin: auto; width: 44px; height: 44px; border-radius: 50%; background: #fffdf7f2; padding: 12px; color: var(--ink); box-shadow: 0 2px 12px #193e3533; }
@@ -26,10 +32,28 @@
   .home-premium .hero-art { min-height: 900px; }
   .home-premium .hero-art .journey-map { top: 100px; height: 430px; }
   .home-premium .hero-art .orbit-label { top: 0; right: 18px; }
-  .home-premium .hero-art .hero-vtv-card { width: clamp(176px, 52vw, 216px); }
-  .home-premium .hero-art .card-code { top: 52px; left: 18px; }
-  .home-premium .hero-art .card-design { top: 410px; right: 18px; }
-  .home-premium .hero-art .card-health { top: 635px; bottom: auto; left: 18px; }
+  .home-premium .hero-art .hero-vtv-slot { width: clamp(176px, 52vw, 216px); }
+  .home-premium .hero-art .hero-vtv-slot-code { top: 52px; left: 18px; }
+  .home-premium .hero-art .hero-vtv-slot-design { top: 410px; right: 18px; }
+  .home-premium .hero-art .hero-vtv-slot-health { top: 635px; bottom: auto; left: 18px; }
+}
+/* Separate layers: entrance on slot, idle float on inner wrapper, tilt/press on card. */
+@keyframes bee-hero-enter {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes bee-hero-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(var(--bee-float-distance)); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .home-premium .hero-art .hero-vtv-slot { animation: bee-hero-enter .62s cubic-bezier(.2,.7,.3,1) var(--bee-entry-delay) both; }
+  .home-premium .hero-art .hero-vtv-float { animation: bee-hero-float var(--bee-float-period) ease-in-out var(--bee-float-phase) infinite; }
+  .home-premium .hero-art .hero-vtv-slot:is([data-video-active], :has(.hero-vtv-card:focus-visible), :has([data-laban-pressed])) > .hero-vtv-float { animation-play-state: paused; }
+  .home-premium .hero-art .hero-vtv-slot[data-video-active] { animation-play-state: paused; }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+  .home-premium .hero-art .hero-vtv-slot:hover > .hero-vtv-float { animation-play-state: paused; }
 }
 @media (prefers-reduced-motion: reduce) {
   .home-premium .hero-art .hero-vtv-card:is(:hover, :focus-visible, :active, [data-laban-pressed]) { rotate: var(--bee-hero-card-tilt); translate: none; transition: none; }
