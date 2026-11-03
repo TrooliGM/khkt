@@ -1,4 +1,5 @@
 """VTV/home + segmented tabs: real local APIs and YouTube, no auth/AI fixtures.
+Layout uses reduced-motion; actual motion is covered by browser_hero_depth.py.
 UI uses Chrome emulation, not physical phones. Only these three videos are played.
 """
 import asyncio,base64,json,os,subprocess,sys,time,traceback
@@ -22,7 +23,7 @@ async def run(tab):
             checks={};report['widths'][str(width)]=checks
             await b.call('Emulation.setDeviceMetricsOverride',{'width':width,'height':900,'deviceScaleFactor':1,'mobile':width<=760})
             await b.call('Emulation.setTouchEmulationEnabled',{'enabled':width<=760})
-            await b.call('Emulation.setEmulatedMedia',{'features':[{'name':'prefers-reduced-motion','value':'no-preference'}]})
+            await b.call('Emulation.setEmulatedMedia',{'features':[{'name':'prefers-reduced-motion','value':'reduce'}]})
             await b.call('Page.navigate',{'url':O+'/'});await b.wait_for("document.querySelectorAll('.home-vtv-card').length===3")
             await b.wait_for("document.fonts.status==='loaded'&&[...document.querySelectorAll('.hero-vtv-thumb img')].every(n=>n.naturalWidth>0)")
             assert await b.evaluate("document.querySelectorAll('.hero-art .hero-vtv-card').length===3&&document.querySelectorAll('.hero-art [data-career]').length===0")
@@ -50,30 +51,7 @@ async def run(tab):
                 shot=await b.call('Page.captureScreenshot',{'format':'png','captureBeyondViewport':True,'clip':clip})
                 (A/f'vtv-hero-large-{width}.png').write_bytes(base64.b64decode(shot['data']))
             checks['hero_replaced_real_thumbnails_angles_positions_compass_clear_source_link']='PASS'
-            for index,angle in enumerate(('-5deg','4deg','-3deg')):
-                selector=f'.hero-vtv-card[data-home-vtv-id="{("STMVMqsehH8","S2jMYvxqau4","N43JWY1-4BU")[index]}"]'
-                await b.evaluate('document.querySelector('+json.dumps(selector)+').scrollIntoView({behavior:"instant",block:"center"})')
-                point=await b.evaluate('(()=>{const r=document.querySelector('+json.dumps(selector)+').getBoundingClientRect();return{x:r.x+r.width/2,y:r.y+r.height/2}})()')
-                if width<=760:
-                    for _ in range(3):
-                        await b.call('Input.dispatchTouchEvent',{'type':'touchStart','touchPoints':[point]});await asyncio.sleep(.2)
-                        assert await b.evaluate('(()=>{const n=document.querySelector('+json.dumps(selector)+');return n.hasAttribute("data-laban-pressed")&&getComputedStyle(n).rotate==='+json.dumps(angle)+'})()')
-                        assert await b.evaluate(clear)
-                        await b.call('Input.dispatchTouchEvent',{'type':'touchCancel','touchPoints':[]})
-                else:
-                    await b.call('Input.dispatchMouseEvent',{'type':'mouseMoved',**point});await asyncio.sleep(.22)
-                    assert await b.evaluate('(()=>{const s=getComputedStyle(document.querySelector('+json.dumps(selector)+'));return s.rotate==="0deg"&&s.translate==="0px -4px"})()')
-                    assert await b.evaluate(clear)
-                    await b.call('Input.dispatchMouseEvent',{'type':'mouseMoved','x':1,'y':1})
-                await b.key('Tab');await b.evaluate('document.querySelector('+json.dumps(selector)+').focus()');await asyncio.sleep(.22)
-                assert await b.evaluate('(()=>{const n=document.querySelector('+json.dumps(selector)+'),s=getComputedStyle(n);return n.matches(":focus-visible")&&parseFloat(s.outlineWidth)>=3&&s.rotate==="0deg"})()')
-                assert await b.evaluate(clear)
-                await b.evaluate('document.activeElement.blur()');await asyncio.sleep(.22)
-            await b.call('Emulation.setEmulatedMedia',{'features':[{'name':'prefers-reduced-motion','value':'reduce'}]})
-            await b.evaluate("document.querySelector('.card-design').focus()")
-            assert await b.evaluate("getComputedStyle(document.querySelector('.card-design')).rotate==='4deg'&&getComputedStyle(document.querySelector('.card-design')).translate==='none'")
-            await b.evaluate('document.activeElement.blur()');await b.call('Emulation.setEmulatedMedia',{'features':[{'name':'prefers-reduced-motion','value':'no-preference'}]})
-            checks['converted_hero_hover_touch_keyboard_rapid_reduced_motion']='PASS'
+            checks['hero_static_layout_with_reduced_motion']='PASS; dynamic motion checked separately in browser_hero_depth.py'
             assert await b.evaluate("document.querySelector('#home-vtv-heading').textContent==='Khám phá nghề nghiệp qua video VTV'")
             assert await b.evaluate("!document.querySelector('iframe')&&!document.querySelector('script[src*=iframe_api]')")
             boxes=await b.evaluate("[...document.querySelectorAll('.home-vtv-card')].map(n=>{const r=n.getBoundingClientRect();return{x:r.x,y:r.y,width:r.width,height:r.height}})")
@@ -89,6 +67,7 @@ async def run(tab):
                 await b.evaluate("document.querySelector('#vtv-videos').scrollIntoView({behavior:'instant'})");await b.screenshot(f'vtv-home-{width}.png')
             checks['three_cards_responsive_real_thumbnails_no_eager_iframes']='PASS'
             if '--hero-only' in sys.argv:continue
+            await b.call('Emulation.setEmulatedMedia',{'features':[{'name':'prefers-reduced-motion','value':'no-preference'}]})
             await b.call('Page.navigate',{'url':O+'/mot-ngay-lam-viec?nghe=lap-trinh&tab=comic'})
             await b.wait_for("!document.querySelector('#story-detail').hidden&&document.querySelector('#scene-art svg')")
             assert await b.evaluate("(()=>{const a=document.querySelector('#tab-video').getBoundingClientRect(),b=document.querySelector('#tab-comic').getBoundingClientRect();return Math.abs(a.top-b.top)<1&&Math.abs(a.height-b.height)<1&&a.height>=44&&b.width>=44})()")

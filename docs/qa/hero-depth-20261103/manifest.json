@@ -1,0 +1,50 @@
+{
+  "before-pc-1440": {
+    "file": "docs/qa/hero-depth-20261103/before-pc-1440.mp4",
+    "duration_seconds": 7.96,
+    "sha256": "c5f719c2c9dd81ee6ce997191dc36c25c57b1d509bc0cede36537ca2ae208ea1",
+    "bytes": 1454520,
+    "target_duration_seconds": 8,
+    "decoded_frames": 239
+  },
+  "before-mobile-390": {
+    "file": "docs/qa/hero-depth-20261103/before-mobile-390.mp4",
+    "duration_seconds": 8.0,
+    "sha256": "17a697b477874157f6a66f75346451d261e0aae4ce2a5e719adf3d0dbf9a45b5",
+    "bytes": 1225445,
+    "target_duration_seconds": 8,
+    "decoded_frames": 240
+  },
+  "after-pc-1440": {
+    "file": "docs/qa/hero-depth-20261103/after-pc-1440.mp4",
+    "duration_seconds": 7.93,
+    "sha256": "6f45be8820d1469087447f42ff68f49498bef325169eeb4db6de43f9591359df",
+    "bytes": 1088514,
+    "target_duration_seconds": 8,
+    "decoded_frames": 238
+  },
+  "after-mobile-390": {
+    "file": "docs/qa/hero-depth-20261103/after-mobile-390.mp4",
+    "duration_seconds": 8.0,
+    "sha256": "dab4e7179186b9b03fc2c9f37db61cd926dbf1f633023cc7b0178f54d31f3470",
+    "bytes": 917307,
+    "target_duration_seconds": 8,
+    "decoded_frames": 240
+  },
+  "entrance-pc-1440": {
+    "file": "docs/qa/hero-depth-20261103/entrance-pc-1440.mp4",
+    "duration_seconds": 7.96,
+    "sha256": "34de783c3a4f9198e5a577eb49e95d2afc58155625c67907476c059b123fa77c",
+    "bytes": 1107796,
+    "target_duration_seconds": 8,
+    "decoded_frames": 239
+  },
+  "entrance-mobile-390": {
+    "file": "docs/qa/hero-depth-20261103/entrance-mobile-390.mp4",
+    "duration_seconds": 7.96,
+    "sha256": "8c10a7e35d8b9ce8eeb48b715783482bf83f2dbb1572f2df01c4d10d456b9557",
+    "bytes": 961687,
+    "target_duration_seconds": 8,
+    "decoded_frames": 239
+  }
+}
