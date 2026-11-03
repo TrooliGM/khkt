@@ -35,3 +35,12 @@ Clip là **khung hình compositor Chrome thực tế**, không dựng ảnh từ
 - `browser_vtv_tabs.py --layout-only`: sáu viewport PASS; kiểm Hero tĩnh bằng reduce riêng, phần motion chuyển sang suite chuyên biệt; section VTV/tabs/keyboard/cảnh/lựa chọn/reload/BackForward giữ nguyên. Python5/5, Node11/11, diff-check PASS. Không sửa Truyện/Chat/backend/Firebase/Neon/API/quota/dữ liệu.
 - Bằng chứng số và metadata clip: `docs/bee-hero-depth-qa.json`; raw `artifacts/hero-depth-qa.json`. Native reduced-motion là true nhưng clip và kiểm bình thường dùng media emulation no-preference, không phải ép CSS của sản phẩm.
 - Chưa kiểm điện thoại thật, AI/auth/database LIVE mới. Preview mới sẽ được ghi nhận sau commit nguồn; không gọi local PASS là Preview UI PASS. Không push/merge main, deploy Production hoặc đổi môi trường/domain/database.
+
+## Preview đã xác minh — 03/11/2026
+
+- Commit nguồn **`f0be84cfa1bf010884885c858d4db8f4410bb536`**, hậu duệ d5557d2, worktree sạch khi đóng gói/gitDirty0. Clip và tài liệu đã commit cùng nhiệm vụ, không thuộc gói website.
+- **https://khkt-b4fwukzad-khkt3.vercel.app**, deployment **`dpl_3aUTThz9PR5gYZCwnzk32nREDwZe`**, **READY**, targetnull/Preview, project hiện có **khkt3/khkt**, ID `prj_ZYNrx6mJp1SUWEX7vGO8c98G7489`. Dry xác nhận đúng worktree, chỉ111filecommitted; source Vercel **111/111file SHA-1 khớp** upload. Không chứa docs/clip/artifacts/tools/test hoặc thông tin bí mật.
+- Kế thừa cấu hình Preview đầy đủ từ `dpl_78rxTUurp4ty4w48t4kUQNY3Gfso`. Env/project/auth fingerprint trước/sau bằng nhau; Production vẫn **`dpl_7vghFyBNZTqNyDLsGMaZ8N71S693` / ea8d53c**, domain chính giữ nguyên. Không push/merge main, phát hành Production hoặc đổi database/API/env.
+- URL Preview trả302 sang Vercel Authentication. **Kiểm trực tiếp UI/animation trên Preview BLOCKED** cho phiên chưa có quyền; không tạo bypass hoặc thay bảo vệ. Người dùng cần đăng nhập tài khoản Vercel được cấp quyền để xem. READY/sourcehash không đồng nghĩa UI Preview đã PASS.
+- Video/ảnh/đo chuyển động là Chrome **local mô phỏng**, không thiết bị thật hay Preview thật. Sáu clip thật trước/sau/entrance khoảng8s có checksum/giải mã kiểm tra, xem frame bởi agent; nghiệm thu playback bằng mắt của người dùng chưa thực hiện. Reduced-motion thực tế bật sẽ chủ động giữ thẻ đứng yên, không phải lỗi cache.
+- Receipt: `docs/bee-hero-depth-preview.json`. Tài liệu hậu kiểm commit riêng, không redeploy docs-only; SHA runtime vẫn làf0be84c ở trên.

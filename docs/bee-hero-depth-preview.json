@@ -1,0 +1,31 @@
+{
+  "id": "dpl_3aUTThz9PR5gYZCwnzk32nREDwZe",
+  "url": "https://khkt-b4fwukzad-khkt3.vercel.app",
+  "state": "READY",
+  "target": null,
+  "project_id": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+  "source_sha": "f0be84cfa1bf010884885c858d4db8f4410bb536",
+  "git_dirty": "0",
+  "source_files_verified": 111,
+  "production_unchanged": true,
+  "project_env_and_auth_config_unchanged": true,
+  "url_http": 302,
+  "url_requires_vercel_authentication": true,
+  "runtime_ui_check": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION",
+  "date": "2026-11-03",
+  "project_name": "khkt",
+  "inherited_preview_config_from": "dpl_78rxTUurp4ty4w48t4kUQNY3Gfso",
+  "source_manifest_sha256": "58bd199d2b05fe569f297cc3612c058f8e9aa95b205fd9545173a03967390022",
+  "production_preserved": {
+    "id": "dpl_7vghFyBNZTqNyDLsGMaZ8N71S693",
+    "source_sha": "ea8d53cda15c986ab6da08a46feb357af9182f71"
+  },
+  "local_motion_qa": "docs/bee-hero-depth-qa.json",
+  "screen_recordings": "docs/qa/hero-depth-20261103/manifest.json",
+  "physical_device_testing": "NOT_PERFORMED",
+  "visual_acceptance": "User acceptance pending; agent reviewed sequential real frames",
+  "github_main_pushed": false,
+  "production_deployed": false,
+  "database_modified": false,
+  "environment_modified": false
+}

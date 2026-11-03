@@ -323,3 +323,5 @@ Yêu cầu mới bổ sung fade/nâng lệch nhau và float tự động trên P
 ### Motion có chiều sâu — yêu cầu xác nhận 03/11/2026
 
 Người dùng yêu cầu motion rõ hơn d5557d2, entrance đa hướng/scale và floatPC10/12/9, mobile6–9px, rock/bóng/hover8px; giữ layout/nguồn/dịch vụ và tôn trọng reduce. Chốt mobile8/9/7 sau xem khung hình. Chỉ CSS Hero/cachekey; pauseJS cũ kế thừa. Phải có footage thật5–10s trênPC/mobile và đánh giá bằng mắt, không chỉ tọa độ; đã lưu clip8s trước/sau/entrance, phân biệt agent xem frame với nghiệm thu người dùng/thiết bị thật. Không dùng việc Production còn cũ hoặc QAdefaultreduce để tự phát hành/ép bật motion; chỉ tạo Preview, không main/Production/env/DB. Xem docs/bee-hero-depth-checkpoint.md.
+
+Preview f0be84c/3aUTThz9 đã READY và khớp111file; VercelAuth302 giữ nguyên. Video bằng chứng được commit trongdocs và loại khỏi website, không phát hành ngoài Preview hoặc dùng footage để thay thumbnail/dữ liệu. Phân biệt code đã triển khai với UI Preview còn cần đăng nhập/nghiệm thu trực quan; không tự mở quyền/bật motion khi người dùng chọn reduce.
