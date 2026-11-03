@@ -313,3 +313,5 @@ Người dùng yêu cầu tiếp tục từ51c43eb, thực sự thay3thẻ Hero 
 # Khung Hero VTV lớn hơn — yêu cầu đã xác nhận 03/11/2026
 
 Người dùng cho phép tăng kích thước/tinh chỉnh vị trí và chiều cao Hero, giữ hai vùng PC/nội dung trái/chi tiết trang trí, không thêm section. Tên ngắn theo yêu cầu dùng riêng trên ba thẻ; tên video gốc và nguồn phát sóng/kênh đăng vẫn đầy đủ ở nội dung đã có. Giữ góc nghiêng đã duyệt; CSS bổ trợ chỉ nâng hover/focus lên4px, không sửa commit51c43eb. Được commit nhánh hiện tại và tạo Preview project hiện có, không Production/main/env/database/auth. Kiểm local không được gọi PASS Preview nếu bị Authentication chặn; nguồn VTV24 vẫn link-only. Xem `docs/bee-hero-video-layout-checkpoint.md`.
+
+Đã tạo Preview5b5cceb/AB2hXUwn, READY/source111fileđúng; giữ bảo vệ Vercel hiện có, không xin/cấp bypass. Không đồng nhất sourcehash/READY với kiểm UI trực tiếp đang bị302. Production được đọc mới là7vghFyBN/ea8d53c và giữ nguyên xuyên suốt nhiệm vụ; không dùng mốc Production cũ trong tài liệu trước để suy luận rằng lần này đã phát hành.

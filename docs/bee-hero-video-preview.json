@@ -1,0 +1,30 @@
+{
+  "id": "dpl_AB2hXUwnmhsT4mQQKEzFZURQkfrW",
+  "url": "https://khkt-b9hgs7c9l-khkt3.vercel.app",
+  "state": "READY",
+  "target": null,
+  "project_id": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+  "source_sha": "5b5cceb0eea1707febcb499b44cf06e4212fe108",
+  "git_dirty": "0",
+  "source_files_verified": 111,
+  "production_unchanged": true,
+  "project_env_and_auth_config_unchanged": true,
+  "url_http": 302,
+  "url_requires_vercel_authentication": true,
+  "runtime_ui_check": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION",
+  "date": "2026-11-03",
+  "project_name": "khkt",
+  "inherited_preview_config_from": "dpl_6hz6daDLjZ4xc861jycrVCtdvjyG",
+  "source_file_count": 111,
+  "source_manifest_sha256": "ec41b2f331dc143e12dd85ed8dcb5c0d8a0002989d04b84949b04b81c651100c",
+  "production_preserved": {
+    "id": "dpl_7vghFyBNZTqNyDLsGMaZ8N71S693",
+    "source_sha": "ea8d53cda15c986ab6da08a46feb357af9182f71"
+  },
+  "physical_device_testing": "NOT_PERFORMED",
+  "local_qa": "docs/bee-hero-video-layout-qa.json",
+  "github_main_pushed": false,
+  "production_deployed": false,
+  "database_modified": false,
+  "environment_modified": false
+}

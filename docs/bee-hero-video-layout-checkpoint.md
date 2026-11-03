@@ -41,3 +41,12 @@ Không khẳng định hai kênh đăng lại là kênh chính thức VTV. Giữ
 ## Mốc bảo toàn triển khai
 
 API đọc mới xác nhận project hiện có là `khkt3/khkt`, ID `prj_ZYNrx6mJp1SUWEX7vGO8c98G7489`. Production được quan sát lúc chuẩn bị Preview là `dpl_7vghFyBNZTqNyDLsGMaZ8N71S693`, source `ea8d53cda15c986ab6da08a46feb357af9182f71`; khác mốc Production trong báo cáo trước, không do nhiệm vụ này phát hành. Chỉ kế thừa cấu hình Preview đầy đủ từ deployment Preview `dpl_6hz6daDLjZ4xc861jycrVCtdvjyG`, không lấy database/binding Production. Vercel CLI làm mới phiên xác thực đã có; không đổi bảo vệ hoặc biến môi trường.
+
+## Preview đã xác minh — 03/11/2026
+
+- Commit nguồn **`5b5cceb0eea1707febcb499b44cf06e4212fe108`**, gitDirty0, gồm ba file runtime `index.html`, `public/index.html`, `public/assets/home-vtv.css` và kiểm thử/tài liệu liên quan. Không sửa lại commit51c43eb hoặc nguồn/trình phát/tab/200nghề.
+- Preview **https://khkt-b9hgs7c9l-khkt3.vercel.app**, deployment **`dpl_AB2hXUwnmhsT4mQQKEzFZURQkfrW`**, **READY**, targetnull/Preview, đúng project/SHA. CLI dry đúng worktree,111file committed; cây source Vercel **111/111SHA-1 khớp** dữ liệu tải lên. Không tải env/artifacts/test/docs hoặc thông tin bí mật.
+- Project/env/auth fingerprint trước/sau bằng nhau; Production vẫn `dpl_7vghFyBNZTqNyDLsGMaZ8N71S693`/ea8d53c, không do lượt này phát hành. Không push/merge main, đổi domain/config/database hoặc deploy Production.
+- **BLOCKED kiểm UI trực tiếp Preview**: URL trả302 sang Vercel Authentication hiện có. Không tạo bypass hoặc tắt bảo vệ. Người xem cần đăng nhập Vercel bằng tài khoản có quyền project. READY/sourcehash không được ghi thành PASS giao diện Preview.
+- Ảnh390px/1440px là Chrome local mô phỏng. Hai nhúng VTV1 LIVE mới PASS ở local, VTV24 chỉ link nguồn; nhúng bị chủ video chặn vẫn BLOCKED, không thử vượt. Chưa điện thoại thật hoặc Google/Member/Neon/DeepSeek LIVE mới.
+- Receipt `docs/bee-hero-video-preview.json`. Tài liệu hậu kiểm commit riêng; không deploy lại chỉ vì tài liệu, SHA runtime luôn là5b5cceb ở trên.
