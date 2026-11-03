@@ -40,6 +40,10 @@ Chrome headless Windows, local FastAPI cô lập, dotenv tắt, không gọi AI/
 
 - `docs/qa/hero-reference-20261103/`: cặp ảnh scene đủ6width, cặp ảnh toàn Hero390/1440, bốn MP4 tham chiếu/Bee ở PC1440 và mobile390 dài khoảng8s, cùng frame giây4,5 và manifest SHA-256/framecount. Quay Chrome compositor thật với timestamp gốc, không dựng motion hoặc tăng tốc. Agent đã xem ảnh/chuỗi frame và kim đổi hướng; việc nghiệm thu trực quan của người dùng còn chờ.
 - Công cụ tái hiện `tests/browser_hero_reference.py`, `tests/record_hero_reference.py`; `BEE_REFERENCE_FILE` trỏ file gốc, `BEE_QA_TOOLS_PATH` trỏ công cụ FFmpeg QA đã có. Không thêm thư viện website.
-- Preview sẽ ghi đúng runtime SHA/URL/deployment trong `docs/bee-hero-reference-preview.json`; chỉ project hiện có `khkt3/khkt` (ID không đổi), kế thừa cấu hình Preview đầy đủ, không đưa env QA vào Vercel.
-- Chưa kiểm thiết bị thật/Safari/Firefox/screen reader. Không suy PASS Preview từ local hoặc source hash; nếu Vercel Authentication chặn, giữ bảo vệ và ghi BLOCKED.
+- **Runtime SHA `9d6f03724892090517a94ced669a064776e385fc`**. Preview **https://khkt-cy6zgpigq-khkt3.vercel.app/**, deployment **`dpl_5Y86nASuRPo3fAoRssHaPFLhhLCB`**, READY/target Preview. Source tree **113/113 file SHA-1 khớp** commit; file demo/docs/tests/tools/secrets không được tải lên. Project hiện có `khkt3/khkt`, ID không đổi; kế thừa cấu hình Preview đầy đủ từ `dpl_Ggn63WgHm3fajnwGeqhrh8h7imze`, không dùng env QA. Receipt `docs/bee-hero-reference-preview.json`.
+- **Preview UI BLOCKED**: GET thật302 và Chrome156 truy cập đúng URL mới chuyển sang `https://vercel.com/login`, không có Hero app trong DOM. Không thể đối chiếu computed styles/animation trực tiếp trên Preview trong phiên công cụ này; không suy PASS từ local/READY/sourcehash. Giữ bảo vệ, không tạo bypass. Chưa kiểm thiết bị thật/Safari/Firefox/screen reader.
 - **Không push/merge main hoặc deploy Production.** Production đọc trước tạo Preview vẫn5b5cceb/9AnSnFSz; main775019c; không thay DB/API/env/auth/quota/các trang khác. Chờ người dùng duyệt Preview.
+
+### Hậu kiểm Preview
+
+Production5b5cceb/9AnSnFSz, main775019c, project/config/env/auth fingerprint giữ nguyên sau tạo Preview. Không migration/reset quota hoặc dữ liệu. Worktree cũ vẫn00932e0 và bốn thay đổi local ban đầu. Commit receipt chỉ sửa docs; Preview vẫn phục vụ source9d6f037.

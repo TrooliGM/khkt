@@ -6263,7 +6263,7 @@
   "python_tests": "5 passed, 7 subtests passed",
   "node_tests": "11 passed",
   "js_errors": 0,
-  "preview_runtime": "PENDING_DEPLOYMENT_CHECK",
+  "preview_runtime": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION",
   "physical_phones": "NOT_TESTED",
   "safari_firefox_screen_reader": "NOT_TESTED",
   "intentional_differences": [
@@ -6277,5 +6277,7 @@
     "reference-read-before-edits.json": "27d850d0dc1f79f89a42f86cdd6c5cea6cd2cc83c5a9378af3619cd2bc1eac29",
     "hero-reference-layout-qa.json": "a839911ca411dfbc2d157c6be594dc0f1b4b9ccf3cfe34c59b91787d2469b727",
     "hero-reference-playback-qa.json": "ef25b2536853e043dedc3106f5be0f02fbaa5d05beec19ad59c140a3b24abb94"
-  }
+  },
+  "runtime_sha": "9d6f03724892090517a94ced669a064776e385fc",
+  "preview_url": "https://khkt-cy6zgpigq-khkt3.vercel.app"
 }

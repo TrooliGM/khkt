@@ -1,0 +1,50 @@
+{
+  "id": "dpl_5Y86nASuRPo3fAoRssHaPFLhhLCB",
+  "url": "https://khkt-cy6zgpigq-khkt3.vercel.app",
+  "state": "READY",
+  "target": null,
+  "project_id": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+  "source_sha": "9d6f03724892090517a94ced669a064776e385fc",
+  "git_dirty": "0",
+  "source_files_verified": 113,
+  "production_unchanged": true,
+  "project_env_and_auth_config_unchanged": true,
+  "url_http": 302,
+  "url_requires_vercel_authentication": true,
+  "runtime_ui_check": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION",
+  "browser_check": {
+    "requested_url": "https://khkt-cy6zgpigq-khkt3.vercel.app",
+    "deployment": "dpl_5Y86nASuRPo3fAoRssHaPFLhhLCB",
+    "source_sha": "9d6f03724892090517a94ced669a064776e385fc",
+    "browser": {
+      "protocolVersion": "1.3",
+      "product": "Chrome/156.0.8078.80",
+      "revision": "@fb096c0011f9d50f0a264a9376420cdea9c421e3",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+      "jsVersion": "15.6.75.27"
+    },
+    "landed_origin": "https://vercel.com",
+    "landed_path": "/login",
+    "title": "",
+    "hero_reference_count": 0,
+    "runtime_ui": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION"
+  },
+  "branch": "feat/bee-hero-reference-20261103",
+  "worktree": "D:/ui-resources/bee-hero-reference-20261103",
+  "reference_sha256": "547d3f69ddf83cfc72125fea0be9ae2eac9c493cd9cbe128bfe7e42f251fb630",
+  "reference_file_deployed": false,
+  "inherited_preview_config_from": "dpl_Ggn63WgHm3fajnwGeqhrh8h7imze",
+  "github_main_before_and_after": "775019cf70c52fc5090a2eeedf142ebbfe82f4bb",
+  "production_before_and_after": {
+    "deployment": "dpl_9AnSnFSzZjnyNuF6vWvDYVk3wfwP",
+    "sha": "5b5cceb0eea1707febcb499b44cf06e4212fe108",
+    "url": "https://labanhuongnghiep.vercel.app/"
+  },
+  "database_or_api_changed": false,
+  "environment_changed": false,
+  "auth_changed": false,
+  "main_pushed_or_merged": false,
+  "production_deployed": false,
+  "local_reference_visual_comparison": "PASS at six widths; screenshots/real screencasts committed separately from deployed runtime",
+  "preview_visual_acceptance": "BLOCKED pending authorized Vercel browser session; local evidence is not Preview PASS"
+}
