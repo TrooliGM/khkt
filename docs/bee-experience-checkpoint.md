@@ -16,3 +16,10 @@
 ## Việc còn lại ở mốc này
 
 Hoàn thiện giao diện Khám phá/chat/responsive; kiểm tra luồng tương tác, retry/giữ trạng thái; ảnh/clip trước-sau; kiểm thử và Preview. Phân tách các mốc PASS/FAIL/BLOCKED, không lấy local thay bằng chứng Preview. Chưa phát hành thay đổi này.
+
+## Đối chiếu PDF và giữ phiên khi chuyển nhanh
+
+- Đã đọc văn bản và xem toàn bộ11trang PDF `Bee_Bang_Chung_Loi_PC_Mobile.pdf`, SHA256 `9b61fece5051d253a45bbcb05af32953d0db55b4fba1dc3d726908f947f882e9`. Có10ảnh mobile, không có ảnh PC. PDF là bằng chứng UI, không dùng ảnh để suy thời gian chờ. Widget Zalo/nút nổi chưa xác minh nguồn nên giữ nguyên, không thêm/xóa.
+- Ảnh06 là banner cam `.ai-banner` sau phần Về dự án, không phải `.about-visual`. Đã tái hiện đúng tại600px: khối copy rộng20.9px,640px rộng60.9px. Nguyên nhân flex row/min-width:0 tại khoảng576–991px, trong khi đổi thành cột chỉ bắt đầu575px. Đang sửa bằng trackgrid rõ ràng, không đổi màu/nội dung/CTA.
+- Kiểm thử chuyển thật từ chat→home→HeroCTA ngay khi home mới có DOM (chưa chạy journey module) tái hiện việc bỏ mã hội thoại và tạo phiên mới. Sửa chat nhận lại hint hiện có của đúng owner sau xác thực; vẫn GET kiểm quyền tại server, không dùng hint làm quyền truy cập. Khởi tạo mới chủ động vẫn xóa hint như trước. Sau sửa cùng kịch bản giữ phiên/5câu khảo sát/bản nháp PASS.
+- Chrome local đã PASS luồng nhóm/tìm kiếm/all200/resize0requestthêm, popup/Video-Truyện/scene reload, chat dài/toàn văn/kết luận/disclosure6width, retrycùngrequestid và mic tổng hợp;0exception. Phân tích LIVE không thử trong SQLite; chỉ kiểm trường hợp503/giữ câu trả lời/nút retry. Lượt thử đọc lại Guest QA Production không khôi phục được cookie nên dừng, không tạo danh tính thay thế/reset quota để đo AI. Chưa có số đo model/search/phân tích LIVE trước-sau.

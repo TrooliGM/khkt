@@ -715,7 +715,12 @@ async function initialize() {
     $('#auth-loading').hidden = true; $('#chat-app').hidden = false;document.body.dataset.chatState='ready';
     setSidebar(false);
     const entryURL = new URL(location.href);
-    const requested=entryURL.searchParams.get('conversation');
+    // Native links can be followed before the previous page's JS hydrates them.
+    // Reuse a tab-local hint only for this verified owner; loadSession still GETs
+    // the server's owned conversation. A hint never grants data access.
+    const journey=currentJourney();
+    const requested=entryURL.searchParams.get('conversation') ||
+      (entryURL.searchParams.has('mode')&&journey?.uid===owner?journey.id:null);
     if(requested && /^[a-f0-9-]{36}$/i.test(requested)) await loadSession(requested);
     else if (entryURL.searchParams.has('mode')) {
       const mode = entryURL.searchParams.get('mode');
