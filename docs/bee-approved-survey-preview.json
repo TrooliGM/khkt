@@ -1,0 +1,48 @@
+{
+  "id": "dpl_5ijJmov6GjAnpib9b6wX37zQP5EG",
+  "url": "https://khkt-kc1ao4a1c-khkt3.vercel.app",
+  "state": "READY",
+  "target": null,
+  "project_id": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+  "source_sha": "963e49f69a2c5918729a79ad9a43ec02c440e07b",
+  "git_dirty": "0",
+  "source_files_verified": 121,
+  "production_unchanged": true,
+  "project_env_and_auth_config_unchanged": true,
+  "url_http": 302,
+  "url_requires_vercel_authentication": true,
+  "runtime_ui_check": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION",
+  "branch": "feat/bee-optional-survey-20261104",
+  "worktree": "D:\\ui-resources\\bee-hero-reference-20261103",
+  "inherited_full_preview": "dpl_GUHDwJUF2fEZPQhVqyqfBCeo2R5U",
+  "production_id_before_and_after": "dpl_Hgpbu87Jjq7Te8fbtfbGNoWM8waw",
+  "production_sha_before_and_after": "395e9fcdd54407fcce1be43fcc1fca8c75289c1a",
+  "github_main_before_and_after": "775019cf70c52fc5090a2eeedf142ebbfe82f4bb",
+  "github_push_merge": false,
+  "migration_or_data_reset": false,
+  "environment_or_auth_change": false,
+  "deployed_browser": {
+    "requested_url": "https://khkt-kc1ao4a1c-khkt3.vercel.app",
+    "deployment": "dpl_5ijJmov6GjAnpib9b6wX37zQP5EG",
+    "source_sha": "963e49f69a2c5918729a79ad9a43ec02c440e07b",
+    "browser": {
+      "protocolVersion": "1.3",
+      "product": "Chrome/157.0.8103.38",
+      "revision": "@a733b5afbb3ba618844ff8876b89ad1a774b2f18",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+      "jsVersion": "15.7.112.23"
+    },
+    "landed_origin": "https://vercel.com",
+    "landed_path": "/login",
+    "title": "",
+    "hero_reference_count": 0,
+    "runtime_ui": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION"
+  },
+  "local_qa": "39 Python tests +213 subtests; 13 Node; Chrome157 four viewports + Guest/Member matrix with synthetic identity/model and disposable real local PG",
+  "blocked": [
+    "Preview UI: Vercel Authentication 302, Chrome lands on vercel.com/login",
+    "Fresh Firebase/Google/Neon/DeepSeek/DDGS LIVE validation",
+    "Synthetic native touch compatibility click; physical devices untested",
+    "Research table/consent/retention/manager approval before migration; admin UI/export not enabled"
+  ]
+}

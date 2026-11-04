@@ -36,3 +36,14 @@ Khảo sát v2 dùng đúng ngân hàng 5 câu/6 phương án cũ; lưu lựa ch
 Đã tích hợp lựa chọn khảo sát/compass theo reference; 5câu thật +ý kiến, rating/feedback; skip/later/pause/reload; bỏ header phụ; giữ nháp/prompt nghề đúng UID/session, không tự gửi. Chrome157 matrix Guest/Member mới/cũ và360/390/1280/1440 PASS,0exception; kiểm Enter, ô0/5/back/order, bank thật, đồng ý/metadata/analysis fixture và reduced-motion. Đã sửa clip la bàn mobile do flex-shrink, xem lại ảnh. Native touch activation headless BLOCKED (nút thử độc lập cũng không tạo click), không gọi kiểm mouse/DOM là touch/điện thoại thật.
 
 39Python+213subtests,13Node PASS;20hash/fragment Hero/Stories/catalog giữ nguyên. Không phát lại200video. Bằng chứng/ảnh được lưu docs/qa/bee-optional-survey; báo cáo và file list docs/bee-approved-survey-report.md. Phân tích/provider/Auth trong browser fixture là mô phỏng, PG loopback thật; chưa DeepSeek/DDGS/Firebase/Neon LIVE. Prompt fixture939.7/899.4/648.7/791.4ms gồm config delay500ms, một lượt/case; không nhận LIVE nhanh hơn. Chưa migration hay manager/export thật. Tiếp theo tạo Preview từ commit giao diện xác định rõ, kiểm source/READY và thử URL thật.
+
+
+## Mốc D — Preview đã READY, nghiệm thu UI còn bị chặn
+
+Runtime commit `963e49f69a2c5918729a79ad9a43ec02c440e07b`; Preview https://khkt-kc1ao4a1c-khkt3.vercel.app, deployment `dpl_5ijJmov6GjAnpib9b6wX37zQP5EG`, target Preview/null. Project thực tế khkt3/khkt, ID prj_ZYNrx6mJp1SUWEX7vGO8c98G7489 (cùng project trước đổi tên từ quocan4). Build READY; source121file khớp từng SHA1 từ commit, chỉ file tracked, không tests/docs/artifacts/credentials. Kế thừa cấu hình Preview đầy đủ dpl_GUHDwJUF2fEZPQhVqyqfBCeo2R5U, không nhập QA/demo env vào deploy.
+
+Hậu kiểm URL thật trả302; Chrome157 thực sự tới vercel.com/login. Vì vậy **Preview UI và kiểm Firebase/Neon/DeepSeek/DDGS LIVE mới vẫn BLOCKED/chưa kiểm**, không dùng local PASS để thay. Không đổi Vercel Authentication hoặc tạo môi trường/database mới để vượt chặn. Biên bản docs/bee-approved-survey-preview.json.
+
+Production trước/sau giữ deployment dpl_Hgpbu87Jjq7Te8fbtfbGNoWM8waw, SHA395e9fcdd54407fcce1be43fcc1fca8c75289c1a; đây là mốc đọc mới, khác mốc cũ trong tài liệu lịch sử. Main remote giữ775019cf70c52fc5090a2eeedf142ebbfe82f4bb. Project/env/auth fingerprint không đổi. Không push/merge main, promote/Production, migration/reset hoặc đổi quota. Commit biên bản sau runtime chỉ có tài liệu, không phải source Preview mới.
+
+Kho nghiên cứu/manager/export cần người dùng duyệt proposal/schema/consent/thời hạn và UID quản lý trước triển khai tiếp. Các chức năng UI và lưu survey trong metadata hiện có đã hoàn tất phần được phép; không báo chức năng quản lý nghiên cứu hoàn chỉnh.

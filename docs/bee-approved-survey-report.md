@@ -60,3 +60,14 @@ Kế thừa tối ưu mở shell của mốc trước: trung vị571.0→31.6ms 
 - [Ma trận browser](qa/bee-optional-survey/optional-matrix.json), [Python](qa/bee-optional-survey/optional-unit-tests.txt), [Node](qa/bee-optional-survey/optional-node-tests.txt), [chẩn đoán touch](qa/bee-optional-survey/native-tap-diagnostic.json).
 
 Biên bản Preview sẽ ghi riêng deployment/source SHA và kiểm URL thật sau build. READY/hash không được dùng để báo PASS tương tác nếu Vercel Authentication chặn.
+
+
+## Mốc D — Preview đã READY, nghiệm thu UI còn bị chặn
+
+Runtime commit `963e49f69a2c5918729a79ad9a43ec02c440e07b`; Preview https://khkt-kc1ao4a1c-khkt3.vercel.app, deployment `dpl_5ijJmov6GjAnpib9b6wX37zQP5EG`, target Preview/null. Project thực tế khkt3/khkt, ID prj_ZYNrx6mJp1SUWEX7vGO8c98G7489 (cùng project trước đổi tên từ quocan4). Build READY; source121file khớp từng SHA1 từ commit, chỉ file tracked, không tests/docs/artifacts/credentials. Kế thừa cấu hình Preview đầy đủ dpl_GUHDwJUF2fEZPQhVqyqfBCeo2R5U, không nhập QA/demo env vào deploy.
+
+Hậu kiểm URL thật trả302; Chrome157 thực sự tới vercel.com/login. Vì vậy **Preview UI và kiểm Firebase/Neon/DeepSeek/DDGS LIVE mới vẫn BLOCKED/chưa kiểm**, không dùng local PASS để thay. Không đổi Vercel Authentication hoặc tạo môi trường/database mới để vượt chặn. Biên bản docs/bee-approved-survey-preview.json.
+
+Production trước/sau giữ deployment dpl_Hgpbu87Jjq7Te8fbtfbGNoWM8waw, SHA395e9fcdd54407fcce1be43fcc1fca8c75289c1a; đây là mốc đọc mới, khác mốc cũ trong tài liệu lịch sử. Main remote giữ775019cf70c52fc5090a2eeedf142ebbfe82f4bb. Project/env/auth fingerprint không đổi. Không push/merge main, promote/Production, migration/reset hoặc đổi quota. Commit biên bản sau runtime chỉ có tài liệu, không phải source Preview mới.
+
+Kho nghiên cứu/manager/export cần người dùng duyệt proposal/schema/consent/thời hạn và UID quản lý trước triển khai tiếp. Các chức năng UI và lưu survey trong metadata hiện có đã hoàn tất phần được phép; không báo chức năng quản lý nghiên cứu hoàn chỉnh.
