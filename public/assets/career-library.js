@@ -2,6 +2,7 @@ import {installJourneyNavigation,recordExploration} from './chat-journey.js';
 import {mobileCareers,wideCareers,renderMobileCareers} from './mobile-career-grid.js';
 import {reveal} from './interaction-motion.js';
 import {careerResults} from './career-results.js';
+import {insertCompactBack} from './explore-compact-back.js';
 installJourneyNavigation();
 const $ = s => document.querySelector(s);
 const escape = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -15,7 +16,7 @@ async function json(url) {
 }
 function categoryState(){
   document.querySelectorAll('[data-field]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.field===category)));
-  $('#library-reset').hidden=!selected;
+  $('#library-reset').hidden=!selected||Boolean(category);
   const group=categories.find(c=>c.category_id===category);
   $('#category-heading').textContent=group?.name||(selected?'Kết quả khám phá':'Em muốn khám phá lĩnh vực nào?');
 }
@@ -30,7 +31,8 @@ function filterURL(push=false){
 function careerGrid(items=null,loading=false){
   const hadFocus=$('#library-categories').contains(document.activeElement);
   renderMobileCareers($('#library-categories'),{categories,category,items,loading,compactBack:true,loadingLabel:false,onSelect:id=>{clearTimeout(debounce);category=id;selected=true;$('#career-search').value='';filterURL(true);categoryState();load();},onBack:()=>reset(),onCareer:openCareer});
-  if(hadFocus&&selected)$('#library-reset').focus({preventScroll:true});
+  const back=items!==null&&category?insertCompactBack($('#library-categories'),{categories,category,columns:wideCareers.matches?4:mobileCareers.matches?2:3,onBack:()=>reset()}):null;
+  if(hadFocus&&selected)(back||$('#library-reset')).focus({preventScroll:true});
 }
 async function load(append=false){
   const query=$('#career-search').value.trim(),key=JSON.stringify([query,category]);
