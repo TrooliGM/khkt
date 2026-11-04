@@ -71,6 +71,7 @@ class SessionInput(BaseModel):
     remember: bool = False
     mode: Literal['career_discovery','career_exploration'] = 'career_discovery'
     career_id: str | None = Field(default=None,max_length=80)
+    survey_source_id: UUID | None = None
 
     @model_validator(mode='after')
     def valid_context(self):
@@ -165,7 +166,14 @@ def create_session(payload: SessionInput, user=Depends(require_user)):
     guest_usage(user)  # Chặn UID khách đã được chuyển sang tài khoản khác.
     if payload.remember and user.get('provider') not in ('password','google.com'):
         raise HTTPException(403,'Đăng nhập trước khi lưu lâu dài.')
-    return {"session": get_store().create(user["uid"], payload.remember, {"mode":payload.mode,"career_id":payload.career_id,"career_name": find_career(payload.career_id).name if payload.career_id else None})}
+    store=get_store();metadata=None
+    if payload.survey_source_id:
+        from .survey import inherited_metadata
+        try:metadata=inherited_metadata(store.get(user['uid'],str(payload.survey_source_id)))
+        except HTTPException as error:
+            if error.status_code!=404:raise
+            raise HTTPException(409,{'code':'SURVEY_CONTEXT_UNAVAILABLE','message':'Khảo sát cũ không còn trong phiên lưu hiện tại. Bạn vẫn có thể trò chuyện ngay.'}) from None
+    return {"session": store.create(user["uid"], payload.remember, {"mode":payload.mode,"career_id":payload.career_id,"career_name": find_career(payload.career_id).name if payload.career_id else None},survey_metadata=metadata)}
 
 
 @router.get("/api/ai/sessions")
@@ -179,7 +187,9 @@ def session(session_id: UUID, user=Depends(require_user)):
 
 
 @router.put("/api/ai/sessions/{session_id}/survey")
-async def submit_survey(session_id: UUID, payload: SurveyInput, user=Depends(require_user)):
+async def submit_survey(session_id: UUID, payload: SurveyInput, request:Request, user=Depends(require_user)):
+    from .protection import same_origin
+    same_origin(request)
     async with lock_for(str(session_id)):
         row=await asyncio.to_thread(save_survey, get_store(), user['uid'], str(session_id), payload)
         if isinstance(get_store(),PostgresConversationStore):
@@ -187,6 +197,22 @@ async def submit_survey(session_id: UUID, payload: SurveyInput, user=Depends(req
             await asyncio.to_thread(pending,user['uid'],str(session_id))
             row=await asyncio.to_thread(get_store().get,user['uid'],str(session_id))
         return {"session":row}
+
+
+@router.get('/api/ai/survey/questions')
+def survey_questions():
+    from .survey_questions import QUESTIONS,OPTIONS
+    return {'version':2,'items':[{'question_id':i+1,'question':q,'options':list(OPTIONS[i])} for i,q in enumerate(QUESTIONS)],'opinion_max_length':400,'feedback_max_length':2000}
+
+
+@router.post('/api/ai/sessions/{session_id}/survey/skip')
+async def skip_survey(session_id:UUID,request:Request,user=Depends(require_user)):
+    from .protection import same_origin
+    from .confirmed_profile import update_session_metadata
+    same_origin(request)
+    async with lock_for(str(session_id)):
+        row=await asyncio.to_thread(update_session_metadata,get_store(),user['uid'],str(session_id),lambda messages:messages[0].update(survey_required=False))
+    return {'session':row,'chat_quota_charge':0}
 
 
 @router.patch("/api/ai/sessions/{session_id}")

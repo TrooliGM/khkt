@@ -21,3 +21,11 @@ Tệp user đính kèm thực tế: `D:/Bee_Demo_KhaoSat_Chat_QuayVeGon_Codex.ht
 Đã kiểm bằng Chrome157 tại360/390/1280/1440: nhóm đầu và thứ6, index0/5, height89/100px, khôi phục đủ12nhóm đúng thứ tự, không tràn ngang. `explore-compact-back.js` chỉ được gọi từ career-library.js; không sửa shared renderer/Truyện nghề. Group/card CSS nền và dữ liệu giữ nguyên. Nút mới ngắn trong cell theo demo, không stretch cao bằng card nghề; focus trở về đúng nhóm. CSS có hover/press và reduced-motion fallback.
 
 Các thay đổi khảo sát/prompt/backend đang được kiểm tiếp; chưa coi là xong tại mốc A. Những sửa hiệu năng đã hoàn thành ở lượt trước được kế thừa, không làm lại. Kho nghiên cứu độc lập ở `docs/bee-survey-research-proposal.md` / `.sql` chỉ là đề xuất chưa duyệt, không chạy.
+
+## Mốc B — lưu trữ và quyền khảo sát
+
+Khảo sát v2 dùng đúng ngân hàng 5 câu/6 phương án cũ; lưu lựa chọn, 5 ý kiến riêng, sao/góp ý tùy chọn, response_id và thời điểm do server cấp, đồng ý scope conversation_only trong JSON hội thoại hiện có. Phiên mới không bắt khảo sát; phiên cũ được bỏ qua bằng thao tác cùng Origin/đúng owner. Kế thừa khảo sát giữa hội thoại chỉ sau kiểm owner, giữ response_id gốc và kết quả phân tích phù hợp, không tính phản hồi mới. Không sửa schema/cloud database, model/prompt/DDGS, Firebase hoặc quota.
+
+Đã PASS 39 Python tests +213 subtests trên PostgreSQL loopback tạm (fixture dùng schema thử riêng), và 13 Node tests. Kiểm owner, Origin, retry/idempotency, kế thừa, survey-later, đủ200nghề, Guest quota8 và metadata đều đạt. Đây không phải bằng chứng Neon/Firebase/DeepSeek LIVE.
+
+`advisor/survey_reporting.py` mới là helper kiểm quyền/định dạng thống kê và CSV chống công thức; không truy vấn toàn database, không có endpoint hay giao diện quản lý công khai. Bảng nghiên cứu độc lập, đồng ý riêng, thời hạn và danh sách quản lý cần phê duyệt trong proposal trước mọi migration. SQL chỉ review, chưa thực thi.

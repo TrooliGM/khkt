@@ -45,13 +45,13 @@ class PostgresConversationStore:
                 FROM advisor_temporary_sessions WHERE owner=%s AND expires_at>NOW()
                 ORDER BY updated_at DESC''',(uid,uid)).fetchall()]
 
-    def create(self, uid, remember, context=None):
+    def create(self, uid, remember, context=None, survey_metadata=None):
         with postgres_store.postgres_connection() as db:
             db.execute("SELECT pg_advisory_xact_lock(hashtextextended(%s,0))",('conversation-create:'+uid,))
             count=db.execute('''SELECT (SELECT COUNT(*) FROM advisor_sessions WHERE owner=%s)
                 +(SELECT COUNT(*) FROM advisor_temporary_sessions WHERE owner=%s AND expires_at>NOW()) AS total''',(uid,uid)).fetchone()['total']
             if count>=100:raise HTTPException(409,'Bạn đã có 100 cuộc trò chuyện. Hãy xóa bớt nhé.')
-            return (create_postgres_session if remember else create_temporary_session)(uid,context,connection=db)
+            return (create_postgres_session if remember else create_temporary_session)(uid,context,connection=db,survey_metadata=survey_metadata)
 
     def write(self, uid, row):
         current = self.get(uid, row["id"])

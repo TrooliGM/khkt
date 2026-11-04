@@ -87,11 +87,11 @@ def get_postgres_session(uid, session_id):
 
     return row
 
-def create_postgres_session(uid, context=None, connection=None):
+def create_postgres_session(uid, context=None, connection=None, survey_metadata=None):
     """Tạo cuộc trò chuyện mới trên Neon PostgreSQL."""
     import json
     from uuid import uuid4
-    from advisor.store import GREETING, empty_profile, now
+    from advisor.store import GREETING, empty_profile, now, initial_message
 
     session_id = str(uuid4())
     timestamp = now()
@@ -101,15 +101,7 @@ def create_postgres_session(uid, context=None, connection=None):
         "title": "Một hướng đi mới",
         "created_at": timestamp,
         "updated_at": timestamp,
-        "messages": [
-            {
-                "id": str(uuid4()),
-                "role": "assistant",
-                "content": GREETING,
-                "survey_required": True,
-                "career_context": context or {"mode":"career_discovery","career_id":None},
-            }
-        ],
+        "messages": [initial_message(context,survey_metadata)],
         "profile": empty_profile(),
         "summary": "",
         "remember": True,
@@ -469,12 +461,12 @@ def cleanup_expired_sessions():
 
         return result.rowcount
 
-def create_temporary_session(uid, context=None, connection=None):
+def create_temporary_session(uid, context=None, connection=None, survey_metadata=None):
     """Tạo cuộc trò chuyện tạm, hết hạn sau 2 giờ."""
     import json
     from datetime import datetime, timedelta, timezone
     from uuid import uuid4
-    from advisor.store import GREETING, empty_profile
+    from advisor.store import GREETING, empty_profile, initial_message
 
     session_id = str(uuid4())
     created_at = datetime.now(timezone.utc)
@@ -487,15 +479,7 @@ def create_temporary_session(uid, context=None, connection=None):
         "created_at": created_at.isoformat(),
         "updated_at": created_at.isoformat(),
         "remember": False,
-        "messages": [
-            {
-                "id": str(uuid4()),
-                "role": "assistant",
-                "content": GREETING,
-                "survey_required": True,
-                "career_context": context or {"mode":"career_discovery","career_id":None},
-            }
-        ],
+        "messages": [initial_message(context,survey_metadata)],
         "profile": empty_profile(),
         "summary": "",
     }

@@ -32,6 +32,15 @@ def now():
     return datetime.now(timezone.utc).isoformat()
 
 
+def initial_message(context=None,survey_metadata=None):
+    context=context or {'mode':'career_discovery','career_id':None}
+    row={'id':str(uuid4()),'role':'assistant','content':GREETING,'survey_required':False,'career_context':context}
+    if context.get('mode')=='career_exploration' and context.get('career_id'):
+        row['exploration_journey']={'current':context['career_id'],'current_name':context.get('career_name'),'visited':[context['career_id']]}
+    if survey_metadata:row.update(copy.deepcopy(survey_metadata))
+    return row
+
+
 class ConversationStore:
     def __init__(self, database_url):
         if not database_url.startswith("sqlite:///"):
@@ -102,13 +111,12 @@ class ConversationStore:
             return [{key: row[key] for key in ("id", "title", "created_at", "updated_at", "remember")}
                     for row in sorted(rows, key=lambda row: row["updated_at"], reverse=True)]
 
-    def create(self, uid, remember, context=None):
+    def create(self, uid, remember, context=None, survey_metadata=None):
         with self.lock:
             if len(self.list(uid)) >= 100:
                 raise HTTPException(409, "Bạn đã có 100 cuộc trò chuyện. Hãy xóa bớt lịch sử trước nhé.")
             row = {"id": str(uuid4()), "owner": uid, "title": "Một hướng đi mới", "remember": remember,
-                   "created_at": now(), "updated_at": now(), "messages": [
-                       {"id": str(uuid4()), "role": "assistant", "content": GREETING, "survey_required": True, "career_context": context or {"mode":"career_discovery","career_id":None}}],
+                   "created_at": now(), "updated_at": now(), "messages": [initial_message(context,survey_metadata)],
                    "profile": empty_profile(), "summary": ""}
             if remember:
                 with self.connect() as db:
