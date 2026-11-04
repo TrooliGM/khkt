@@ -34,7 +34,8 @@ class BrandTests(unittest.TestCase):
                 self.assertEqual(head.meta['description'],head.meta['og:description'])
                 self.assertNotIn('Bee – Bee',text)
                 self.assertIn('href="/assets/compass.svg"',text)
-                remaining=text.replace(TITLE,'').replace(FULL,'').replace('Một chiếc la bàn nhỏ','')
+                # Approved decorative compass label is a common noun, not the old brand.
+                remaining=text.replace(TITLE,'').replace(FULL,'').replace('Một chiếc la bàn nhỏ','').replace('aria-label="La bàn xanh"','')
                 self.assertIsNone(re.search(r'la\s*bàn',remaining,re.IGNORECASE),path)
         for name in ['index.html','chat.html','stories.html']:
             self.assertEqual((ROOT/name).read_bytes(),(ROOT/'public'/name).read_bytes())

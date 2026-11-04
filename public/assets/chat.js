@@ -1,3 +1,4 @@
+import {optionalSurvey} from './optional-survey.js';
 import {surveyResult} from './survey-result.js?v=1';
 import {getFirebase, restoredUser} from './firebase-client.js';
 import {GoogleMic, BrowserMic} from './mic-recorder.js';
@@ -36,69 +37,25 @@ const analysisRequests=new Map();
 const analysisFailures=new Map();
 const analysisKey=id=>`${identityEpoch}:${id}`;
 const analysisMessage = 'Hãy phân tích khảo sát của em, gợi ý khoảng 3 nhóm nghề cùng lý do, môn học, kỹ năng và trải nghiệm để thử.';
-const surveyQuestions = [
-  ['Em yêu thích lĩnh vực nào?', ['Em tò mò về máy tính và cách các ứng dụng hoạt động.', 'Em thích sáng tạo, thiết kế và thể hiện ý tưởng qua hình ảnh.', 'Em quan tâm đến việc giúp đỡ và chăm sóc người khác.', 'Em muốn hiểu cách kinh doanh và tổ chức công việc.', 'Em thích tìm hiểu thiên nhiên, môi trường và khoa học.', 'Em chưa rõ sở thích và muốn khám phá nhiều lĩnh vực.']],
-  ['Em thích làm những hoạt động gì?', ['Em thích vẽ, làm đồ thủ công hoặc thử thiết kế một sản phẩm.', 'Em thích tìm hiểu một ứng dụng hoặc giải một câu đố.', 'Em thích lắng nghe, giải thích bài và giúp đỡ bạn bè.', 'Em thích chăm cây, quan sát động vật hoặc hoạt động ngoài trời.', 'Em thích tổ chức việc nhóm và trình bày ý tưởng.', 'Em chưa có hoạt động yêu thích rõ ràng, nhưng sẵn sàng thử.']],
-  ['Em nhận thấy điểm mạnh của mình là gì?', ['Em thường kiên nhẫn thử lại khi chưa làm được một việc.', 'Em thích đặt câu hỏi và tìm cách giải thích vấn đề.', 'Em biết lắng nghe và cố gắng hiểu cảm xúc của người khác.', 'Em hay nghĩ ra cách làm hoặc ý tưởng khác nhau.', 'Em cố gắng giữ lời hẹn và hoàn thành phần việc của mình.', 'Em chưa nhận ra điểm mạnh và muốn tìm hiểu qua trải nghiệm.']],
-  ['Em mong muốn công việc tương lai như thế nào?', ['Em mong công việc tạo ra điều có ích cho mọi người.', 'Em muốn có không gian sáng tạo và thử những ý tưởng mới.', 'Em mong một nhịp làm việc ổn định, cân bằng với cuộc sống.', 'Em muốn được học hỏi và khám phá những vấn đề mới.', 'Em thích làm việc cùng người khác và thấy kết quả cụ thể.', 'Em chưa có hình dung rõ và muốn hiểu nhiều môi trường làm việc.']],
-  ['Em muốn AI tư vấn điều gì?', ['Em muốn biết những nhóm nghề nào đáng để mình khám phá.', 'Em muốn hiểu công việc thực tế, không chỉ tên của một nghề.', 'Em muốn biết môn học và kỹ năng có thể bắt đầu rèn luyện.', 'Em muốn tìm một hoạt động nhỏ, an toàn để thử sức.', 'Em muốn hiểu cả khó khăn và trách nhiệm của nghề.', 'Em chưa biết nên hỏi gì, hãy giúp em bắt đầu từng bước.']]
-];
-const surveyDrafts = new Map();
-const preparedQuestions = new Set();
-const needsSurvey = () => Boolean(active?.messages?.[0]?.survey_required && !active.messages[0].survey);
-function renderSurvey() {
-  const form = $('#career-survey'); form.hidden = !needsSurvey();
-  $('#message-form').hidden = needsSurvey();
-  if (!needsSurvey()) return;
-  let draft = surveyDrafts.get(active.id);
-  if (!draft) { draft = loadDraft(user.uid,active.id)?.survey || {step:0, answers:['','','','',''], address:'chị'}; surveyDrafts.set(active.id, draft); }
-  const [question, suggestions] = surveyQuestions[draft.step];
-  $('#analysis-budget-note').textContent=config?.automatic_analysis
-    ? `Chỉ chia sẻ sở thích và mong muốn, không cần thông tin liên hệ. Phân tích tối đa ${config.analysis_policy?.daily_limit??6} lần/ngày, gồm lần thử lại; không trừ lượt chat miễn phí.`
-    : 'Khảo sát được lưu cùng cuộc trò chuyện. Phân tích tự động và Hồ sơ có xác nhận hiện chỉ mở cho tài khoản kiểm thử được cấp quyền; bạn vẫn có thể khảo sát và trò chuyện.';
-  $('#survey-step').textContent = `Câu ${draft.step + 1} / 5`;
-  $('#survey-progress').value = draft.step + 1;
-  $('#survey-question').textContent = question;
-  $('#survey-answer').value = draft.answers[draft.step];
-  $('#survey-address').value = draft.address;
-  $('#survey-back').disabled = draft.step === 0 || busy;
-  $('#survey-next').textContent = draft.step === 4 ? (config?.automatic_analysis?'Xem phân tích ↗':'Hoàn tất khảo sát') : 'Tiếp tục →';
-  $('#survey-next').disabled = busy;
-  const chips = $('#survey-suggestions'); chips.replaceChildren();
-  for (const text of suggestions) {
-    const chip = document.createElement('button'); chip.type = 'button'; chip.textContent = text;
-    chip.addEventListener('click', () => {
-      const input = $('#survey-answer');
-      input.value = [input.value.trim(), text].filter(Boolean).join(', ').slice(0,400);
-      draft.answers[draft.step] = input.value; persistJourney(); input.focus();
-    }); chips.append(chip);
-  }
+const preparedQuestions = new Set(),preparedCareers=new Map(),previousDrafts=new Map();
+const entryParameters=new URL(location.href).searchParams;
+const entryCareer=entryParameters.get('mode')==='career_exploration'&&/^[a-z0-9-]{1,80}$/.test(entryParameters.get('career_id')||'')?entryParameters.get('career_id'):null;
+const careerTasks=new Map();
+function publicCareer(id){
+  if(!careerTasks.has(id))careerTasks.set(id,fetch('/api/career-library/'+encodeURIComponent(id),{signal:AbortSignal.timeout(15000)}).then(async r=>{if(!r.ok)throw new Error('Không tìm thấy nghề đã chọn.');return r.json();}).catch(e=>{careerTasks.delete(id);throw e;}));
+  return careerTasks.get(id);
 }
-$('#survey-answer').addEventListener('input', () => { if (active) { surveyDrafts.get(active.id).answers[surveyDrafts.get(active.id).step] = $('#survey-answer').value; persistJourney(); } });
-$('#survey-address').addEventListener('change', () => { if (active) { surveyDrafts.get(active.id).address = $('#survey-address').value; persistJourney(); } });
-$('#survey-back').addEventListener('click', () => { const draft = surveyDrafts.get(active.id); if (!busy && draft.step > 0) { draft.step--; persistJourney(); renderSurvey(); $('#survey-question').focus(); } });
-$('#career-survey').addEventListener('submit', async event => {
-  event.preventDefault(); if (busy || !active) return;
-  const draft = surveyDrafts.get(active.id);
-  draft.answers[draft.step] = $('#survey-answer').value.trim();
-  if (!draft.answers[draft.step]) return $('#survey-answer').focus();
-  if (draft.step < 4) { draft.step++; persistJourney(); renderSurvey(); $('#survey-question').focus(); return; }
-  const id = active.id, epoch = identityEpoch;
-  busy = true; updateControls(); renderSurvey(); notice();
-  try {
-    const data = await jsonAPI(`/api/ai/sessions/${id}/survey`, {method:'PUT', body:JSON.stringify({answers:draft.answers,address:draft.address})});
-    if (epoch !== identityEpoch || active?.id !== id) return;
-    active = data.session; surveyDrafts.delete(id); upsertSession(active);persistJourney();renderMessages();
-    const context = active.messages[0].career_context;
-    if (context?.mode === 'career_exploration') {
-      await prepareExplorationDraft();
-      notice('Em có thể sửa câu hỏi trước khi gửi.');
-    }
-  } catch (error) { notice(failure(error)); }
-  finally { if (epoch === identityEpoch) { busy = false; updateControls(); renderSurvey(); } }
-  if (epoch === identityEpoch && active?.id === id && !needsSurvey() && config?.automatic_analysis) await runAnalysis(id,false,true);
-  else if(epoch===identityEpoch&&active?.id===id&&!needsSurvey())notice('Khảo sát đã được lưu. Bạn có thể tiếp tục trò chuyện bên dưới.');
+if(entryCareer)publicCareer(entryCareer).catch(()=>{});
+const surveyFlow=optionalSurvey({
+  getUser:()=>user,getSession:()=>active,getConfig:()=>config,ensureSession:createSession,api:jsonAPI,
+  acceptSession:row=>{active=row;upsertSession(row);},isBusy:()=>busy,
+  setBusy:(value,next)=>{busy=value;phase=next;updateControls();surveyFlow.render();},
+  changed:()=>{renderMessages();updateControls();resizeInput();},persist:persistJourney,
+  onComplete:async id=>{if(config?.automatic_analysis)await runAnalysis(id,false,true);},reportError:error=>notice(failure(error))
 });
+const surveyDrafts=surveyFlow.drafts;
+const needsSurvey=()=>surveyFlow.blocking;
+function renderSurvey(){surveyFlow.render();}
 
 function notice(text = '', retry = false) {
   $('#chat-notice-text').textContent = text;
@@ -136,7 +93,7 @@ function updateControls() {
   $('#keep-conversation').disabled=busy||!active;
 
   $('#survey-next').disabled = busy;
-  $('#survey-back').disabled = busy || !active || !surveyDrafts.get(active.id)?.step;
+  $('#survey-back').disabled = busy || !active;
   $('#survey-answer').disabled = busy;
   $('#survey-address').disabled = busy;
   document.querySelectorAll('#survey-suggestions button').forEach(button => { button.disabled = busy; });
@@ -157,7 +114,7 @@ function updateControls() {
   $('#guest-banner').classList.toggle('limit-reached',Boolean(exhausted));
   $('#guest-login').setAttribute('aria-disabled',String(busy || listening));
   renderGuestQuota();
-  $('#connection-status').textContent = connecting ? 'Đang kết nối' : phase === 'creating' ? 'Đang mở hội thoại' : phase === 'loading' ? 'Đang tải hội thoại' : phase === 'thinking' ? 'Đang suy nghĩ' : phase === 'starting-mic' ? 'Đang mở mic' : phase === 'listening' ? 'Đang nghe' : phase === 'transcribing' ? 'Đang nhận diện' : config?.mode === 'demo' ? 'Bản demo' : config?.configured ? 'Sẵn sàng' : 'Tạm thời chưa sẵn sàng';
+  $('#connection-status').textContent = connecting ? 'Đang kết nối' : phase === 'creating' ? 'Đang mở hội thoại' : phase === 'loading' ? 'Đang tải hội thoại' : phase === 'thinking' ? 'Đang suy nghĩ' : phase === 'starting-mic' ? 'Đang mở mic' : phase === 'listening' ? 'Đang nghe' : phase === 'transcribing' ? 'Đang nhận diện' : config?.mode === 'demo' ? 'Bản demo' : config?.configured ? '' : 'Tạm thời chưa sẵn sàng';
   document.body.dataset.chatPhase=connecting?'connecting':phase;
 }
 async function api(path, options = {}, retried = false) {
@@ -204,17 +161,22 @@ function failure(error) {
 function storageKey() { return `laban.advisor.${user.uid}`; }
 function persistJourney() {
   if(active&&user)rememberJourney(user.uid,active);
-  if (active && user) saveDraft(user.uid, active.id, {survey:needsSurvey() ? surveyDrafts.get(active.id) : null, message:$('#message-input').value, pending,explorationPrepared:preparedQuestions.has(active.id)});
+  if (active && user) saveDraft(user.uid, active.id, {survey:surveyFlow.storedDraft(), message:$('#message-input').value, pending,explorationPrepared:preparedQuestions.has(active.id),preparedCareer:preparedCareers.get(active.id),previous_message:previousDrafts.get(active.id)});
 }
-async function prepareExplorationDraft() {
-  const id=active?.id, epoch=identityEpoch, context=active?.messages?.[0]?.career_context;
-  if (context?.mode!=='career_exploration' || needsSurvey() || active.messages.length!==1 || $('#message-input').value || preparedQuestions.has(id)) return;
-  const career=await jsonAPI('/api/career-library/'+encodeURIComponent(context.career_id));
-  if (epoch!==identityEpoch || active?.id!==id || $('#message-input').value) return;
-  const fromStory=storyQuestion(context.career_id,id);
-  $('#message-input').value=fromStory?.text || explorationQuestion(career,active.messages[0].survey);
-  preparedQuestions.add(id);
-  persistJourney(); resizeInput();
+async function prepareExplorationDraft(explicitCareer=null) {
+  const id=active?.id,epoch=identityEpoch,owner=user?.uid,context=active?.messages?.[0]?.career_context;
+  const target=explicitCareer||(context?.mode==='career_exploration'?context.career_id:null);
+  if(!id||!target||needsSurvey()||pending)return;
+  if(preparedCareers.get(id)===target&&$('#message-input').value)return;
+  const career=await publicCareer(target);
+  if(epoch!==identityEpoch||owner!==user?.uid||active?.id!==id)return;
+  if(preparedCareers.get(id)===target&&$('#message-input').value)return;
+  const offered=storyQuestion(target,id),text=offered?.text||explorationQuestion(career,active.messages[0].survey);
+  const old=$('#message-input').value;
+  if(old&&old!==text)previousDrafts.set(id,old);
+  $('#message-input').value=text;preparedQuestions.add(id);preparedCareers.set(id,target);
+  $('#draft-recovery').hidden=!previousDrafts.has(id);
+  persistJourney();resizeInput();updateControls();
 }
 function rememberActive() {
   try { if (active) { sessionStorage.setItem(storageKey(), active.id); persistJourney(); } else sessionStorage.removeItem(storageKey()); } catch { /* Tab riêng tư có thể chặn storage. */ }
@@ -329,7 +291,9 @@ function messageRow(message,index=0) {
 }
 function renderMessages() {
   const list = $('#messages'); list.replaceChildren();
-  $('#welcome').hidden = Boolean(active); list.hidden = !active;
+  const greetingOnly=active&&active.messages.length===1&&!active.messages[0].survey;
+  $('#welcome').hidden=needsSurvey()||Boolean(active&&!greetingOnly);list.hidden=!active;
+  $('#draft-recovery').hidden=needsSurvey()||!previousDrafts.has(active?.id);
   if (active) {
     active.messages.forEach((message,index)=>{
       list.append(messageRow(message,index));
@@ -356,7 +320,7 @@ function renderMessages() {
     prepareExplorationDraft().catch(error=>notice(failure(error)));
   }
   renderSurvey();
-  list.hidden = !active || needsSurvey();
+  list.hidden = !active || needsSurvey() || greetingOnly;
   renderHistory();
   if (active && !needsSurvey()) scrollBottom(); else $('#chat-scroll').scrollTop = 0;
 }
@@ -365,10 +329,13 @@ async function createSession() {
   if (creation) return creation;
   const epoch = identityEpoch;
   const task=(async()=>{
-    const data = await jsonAPI('/api/ai/sessions', {method:'POST', body:JSON.stringify({remember:$('#remember-chat').checked, ...(entryContext || {})})});
+    const source=surveyFlow.sourceID(),body={remember:$('#remember-chat').checked,...(entryContext||{}),...(source?{survey_source_id:source}:{})};
+    let data;
+    try{data=await jsonAPI('/api/ai/sessions',{method:'POST',body:JSON.stringify(body)});}
+    catch(error){if(error.code!=='SURVEY_CONTEXT_UNAVAILABLE'||!source)throw error;surveyFlow.clearSource();delete body.survey_source_id;data=await jsonAPI('/api/ai/sessions',{method:'POST',body:JSON.stringify(body)});}
     if (epoch !== identityEpoch) throw new Error('Phiên đăng nhập đã thay đổi.');
     active = data.session; selectedSession=active.id; entryContext = null; pending = null;
-    upsertSession(active);rememberActive(); renderMessages();return active;
+    surveyFlow.restore(active,{careerEntry:Boolean(entryCareer)});upsertSession(active);rememberActive(); renderMessages();return active;
   })();
   creation=task;
   try{return await task;}finally{if(creation===task)creation=null;}
@@ -381,8 +348,7 @@ async function startChat(prompt = '') {
     await createSession();
     notice();
     if (prompt) {
-      if (needsSurvey()) surveyDrafts.get(active.id).answers[4] = prompt;
-      else { $('#message-input').value = prompt; resizeInput(); }
+      $('#message-input').value = prompt; resizeInput();
     }
   } catch (error) { notice(failure(error)); }
   finally { busy = false;phase='idle'; updateControls(); if (active) $('#message-input').focus(); }
@@ -409,7 +375,9 @@ async function loadSession(id) {
     const saved=loadDraft(user.uid,active.id);
     pending=saved?.pending&&!active.messages.some(m=>m.role==='assistant'&&m.request_id===saved.pending.request_id)?saved.pending:null;
     if (saved?.explorationPrepared) preparedQuestions.add(active.id);
-    if (needsSurvey() && saved?.survey) surveyDrafts.set(active.id,saved.survey);
+    if(saved?.preparedCareer)preparedCareers.set(active.id,saved.preparedCareer);
+    if(saved?.previous_message)previousDrafts.set(active.id,saved.previous_message);
+    surveyFlow.restore(active,{careerEntry:Boolean(entryCareer)});
     $('#message-input').value = saved?.message || '';
     rememberActive(); renderMessages(); resizeInput();
     notice(pending?'Tin nhắn đang chờ xác nhận. Bạn có thể thử gửi lại với cùng mã yêu cầu.':'',Boolean(pending));
@@ -423,12 +391,12 @@ function freshChat() {
   if (busy && phase!=='loading') return notice('Đợi Bee AI trả lời xong rồi bắt đầu cuộc trò chuyện mới nhé.');
   persistJourney();navigation++;navigationAbort?.abort();navigationAbort=null;loadingSession=null;selectedSession=null;busy=false;phase='idle';
   cancelMic();
-  active = null; entryContext = null; pending = null; forgetJourney(user?.uid); rememberActive();
+  active = null; entryContext = null; pending = null; forgetJourney(user?.uid); rememberActive();surveyFlow.restore(null);
   $('#message-input').value = ''; $('#remember-chat').checked = false; notice(); renderMessages(); resizeInput(); updateControls();
   if (window.innerWidth <= 760) setSidebar(false);
 }
 async function send(retry = false) {
-  if (!user || !config || busy || ['listening','transcribing','starting-mic'].includes(phase)) return;
+  if (!user || !config || needsSurvey() || busy || ['listening','transcribing','starting-mic'].includes(phase)) return;
   const text = retry && pending ? pending.message : $('#message-input').value.trim();
   if (!text || !config.configured) return;
   if(config.is_guest && guestQuota?.remaining===0 && !retry){notice(`Bạn đã dùng hết ${guestQuota.limit} câu hỏi. Đăng nhập Google hoặc email để tiếp tục nhé.`);updateControls();return;}
@@ -437,7 +405,7 @@ async function send(retry = false) {
   const epoch = identityEpoch;
   try {
     await createSession();
-    if (needsSurvey()) { surveyDrafts.get(active.id).answers[4] = text; return; }
+    if (needsSurvey()) return;
     if (!retry || !pending) pending = {session_id:active.id, request_id:text === analysisMessage && active.messages[0]?.survey ? active.messages[0].survey.analysis_request_id : crypto.randomUUID(), message:text};
     const request = {...pending}; renderMessages();
     $('#message-input').value = ''; resizeInput();
@@ -606,7 +574,7 @@ async function runAnalysis(id,retry=false,show=false) {
 function clearPrivateUI() {
   analysisRequests.clear();analysisFailures.clear();
   navigation++;navigationAbort?.abort();navigationAbort=null;loadingSession=null;selectedSession=null;sessionCache.clear();creation=null;
-  identityEpoch++; entryContext = null; cancelMic(); surveyDrafts.clear(); preparedQuestions.clear(); $('#career-survey').hidden = true;
+  identityEpoch++; entryContext = null; cancelMic(); surveyFlow.clear(); preparedQuestions.clear();preparedCareers.clear();previousDrafts.clear(); $('#career-survey').hidden = true;
   $('#survey-answer').value = '';
   $('#survey-suggestions').replaceChildren();
   $('#survey-question').textContent = '';
@@ -632,8 +600,8 @@ $('#chat-sidebar').addEventListener('keydown', (event) => {
   if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
 });
 matchMedia('(max-width:760px)').addEventListener('change', () => setSidebar(false));
-$('#start-chat').addEventListener('click', () => startChat());
-document.querySelectorAll('[data-prompt]').forEach((button) => button.addEventListener('click', () => startChat(button.dataset.prompt)));
+$('#start-chat').addEventListener('click', () => surveyFlow.enterChat());
+document.querySelectorAll('[data-prompt]').forEach((button) => button.addEventListener('click', () => surveyFlow.enterChat(button.dataset.prompt)));
 $('#message-input').addEventListener('input', () => { if (active?.messages?.[0]?.career_context?.mode==='career_exploration') preparedQuestions.add(active.id); resizeInput(); persistJourney(); });
 $('#guest-login').addEventListener('click', event => {
   if (busy || ['starting-mic','listening','transcribing'].includes(phase)) { event.preventDefault(); return; }
@@ -699,7 +667,7 @@ async function initialize() {
     const bootstrap=window.__labanBootstrapConfig;delete window.__labanBootstrapConfig;
     config = bootstrap?.uid===user.uid ? bootstrap.data : await jsonAPI('/api/ai/config');
     if(config.task4_enabled===false&&!config.premium_ui_public){location.replace('/ai-career-advisor'+location.search+location.hash);return;}
-    guestQuota = config.guest_quota;
+    guestQuota = config.guest_quota;surveyFlow.restore(null,{careerEntry:Boolean(entryCareer)});
     micMode = config.microphone?.google && window.isSecureContext && navigator.mediaDevices?.getUserMedia && window.AudioContext ? 'google'
       : window.isSecureContext && (window.SpeechRecognition || window.webkitSpeechRecognition) ? 'browser' : null;
     $('#microphone').title = micMode === 'google' ? 'Nói tiếng Việt bằng Google Speech-to-Text; tự dừng sau 3 giây im lặng'
@@ -738,15 +706,9 @@ async function initialize() {
       const result=await jsonAPI(`/api/ai/sessions/${active.id}/exploration`,{method:'PUT',body:JSON.stringify({career_id:explored})});
       active=result.session;recordExploration(explored);cacheSession(active);renderMessages();
     }
-    // Explicit career/story handoff reuses the verified original session and survey.
-    // Prepare a draft only; never overwrite typed text or send/charge on navigation.
-    const offeredCareer=entryURL.searchParams.get('career_id');
-    if(requested&&active?.id===requested&&entryURL.searchParams.get('mode')==='career_exploration'&&/^[a-z0-9-]{1,80}$/.test(offeredCareer||'')&&!needsSurvey()&&!$('#message-input').value&&!pending){
-      const offered=storyQuestion(offeredCareer,active.id);
-      if(offered)$('#message-input').value=offered.text;
-      else {const career=await jsonAPI('/api/career-library/'+encodeURIComponent(offeredCareer));$('#message-input').value=explorationQuestion(career,active.messages[0].survey);}
-      persistJourney();resizeInput();updateControls();
-    }
+    // Entry from an actual career profile bypasses the optional survey.
+    // The public career fetch overlaps auth/config; its draft is bound only after owner/session verification.
+    if(entryCareer&&active){await surveyFlow.legacySkip();await prepareExplorationDraft(entryCareer);}
     const url = new URL(location.href);
     if (url.searchParams.get('start') === '1' || config.is_guest) {
       // Đăng nhập mở ngay phiên tạm; chỉ lưu lâu dài khi có lựa chọn đồng ý.
@@ -765,6 +727,7 @@ async function initialize() {
     if (!$('#chat-app').hidden) notice(failure(error));
   } finally { clearTimeout(slow); }
 }
+$('#restore-previous-draft').addEventListener('click',()=>{const text=previousDrafts.get(active?.id);if(text===undefined||busy)return;$('#message-input').value=text;previousDrafts.delete(active.id);preparedCareers.delete(active.id);const url=new URL(location.href);url.searchParams.delete('mode');url.searchParams.delete('career_id');history.replaceState(null,'',url);persistJourney();renderMessages();updateControls();resizeInput();});
 $('#retry-connect').addEventListener('click',()=>{persistJourney();location.reload();});
 updateControls();
 initialize();

@@ -1,0 +1,11 @@
+{
+  "environment": "Local Chrome emulation + synthetic Member/Firebase/AI fixture, fresh SQLite; not LIVE services or physical phones",
+  "controlled_delay_ms": {
+    "auth_config": 500,
+    "ai_config": 500
+  },
+  "label": "native-tap-diagnostic",
+  "plain_button": 0,
+  "after_mouse": 1,
+  "status": "PASS"
+}

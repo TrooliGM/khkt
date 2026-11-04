@@ -78,10 +78,11 @@ export function loadDraft(uid, id) {
   const draft=read(`laban.draft.${uid}.${id}`);
   if (!draft) return null;
   const survey=draft.survey;
-  if (survey && (!Number.isInteger(survey.step) || survey.step<0 || survey.step>4 || !Array.isArray(survey.answers) || survey.answers.length!==5 || survey.answers.some(a=>typeof a!=='string'||a.length>400) || !['anh','chị'].includes(survey.address))) return null;
+    if (survey && (!Number.isInteger(survey.step) || survey.step<0 || survey.step>(survey.version===2?5:4) || !Array.isArray(survey.answers) || survey.answers.length!==5 || survey.answers.some(a=>typeof a!=='string'||a.length>400) || !['anh','chị'].includes(survey.address))) return null;
+    if(survey?.version===2&&(!Array.isArray(survey.choices)||survey.choices.length!==5||survey.choices.some(v=>v!==null&&(!Number.isInteger(v)||v<0||v>5))||!Array.isArray(survey.opinions)||survey.opinions.length!==5||survey.opinions.some(v=>typeof v!=='string'||v.length>400)||typeof survey.feedback!=='string'||survey.feedback.length>2000||(survey.rating!==null&&(!Number.isInteger(survey.rating)||survey.rating<1||survey.rating>5))||typeof survey.consent!=='boolean'))return null;
   const p=draft.pending;
   const pending=p&&p.session_id===id&&uuid(p.request_id)&&typeof p.message==='string'&&p.message.length<=2000 ? p : null;
-  return {survey,pending, message:typeof draft.message==='string' ? draft.message.slice(0,2000) : '',...(draft.explorationPrepared ? {explorationPrepared:true} : {})};
+  return {survey,pending, message:typeof draft.message==='string' ? draft.message.slice(0,2000) : '',...(draft.explorationPrepared ? {explorationPrepared:true} : {}),...(/^[a-z0-9-]{1,80}$/.test(draft.preparedCareer||'')?{preparedCareer:draft.preparedCareer}:{}),...(typeof draft.previous_message==='string'&&draft.previous_message.length<=2000?{previous_message:draft.previous_message}:{})};
 }
 export function transferDrafts(source, target) {
   if (!source || source===target) return;

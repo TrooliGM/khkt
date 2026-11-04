@@ -1,0 +1,25 @@
+{
+  "baseline": "4585dad8d4b36200ccc04427725f77760847abe9",
+  "files_unchanged_sha256": {
+    "public/assets/stories.js": "cee3974909c66dc7c9b61efd1781491e656c38d78c4f8e730af8fbb721e917d9",
+    "public/assets/stories.css": "0a118e767d3dd17d0494d5e30108c1d5c89346908ae95be2a09019ba22446657",
+    "public/assets/stories-2.css": "4350b56ecff614f1bd2ebf940fd971d87a7eb06304c8060c58708779722979cc",
+    "public/assets/stories-31.css": "a40d1d1b5f5f9accaa2a8651b9dbf91ee0ba2e6b6be89e7da637d5eaf228eb78",
+    "public/assets/mobile-career-grid.js": "257e033b371ec09369e812866a0fd5411aa8e0abd57d38e4eb128f9f7ba20db2",
+    "public/assets/mobile-career-grid.css": "49af6d4b18ce3ead1838147638134366473730dd274703a2cf3927bbfb4c6279",
+    "public/assets/hero-3d.js": "26c38c8a7718f00d942ee10a27a7e73bb1af8864500d4c2b205db2b51e9ce053",
+    "public/assets/hero-3d.css": "52cf8bd091c4212d7da78ca189f1215140d108b31737d42cc3149b82b8b84d27",
+    "public/assets/hero-vtv-videos.js": "4db17dec408e6133b056c94d9765823dc15185b1c6c97e2ea4833d13dcb37f17",
+    "data/career-videos.json": "36861eba048f6e2272ac673682ae31c62e6bb0557304f5fb32c375714bbb6050",
+    "data/careers-1.json": "3de84af8355d17345a3bb2279368c069b60c8ceb98563f2fdb1e7f2cd16873c0",
+    "data/careers-2.json": "8d82afc4d5fd983714110defd81ba0e4ac8c79447c330b567dc4996d2fa25de1",
+    "data/careers-3.json": "a4dff5f7f3da40a524d493db98eb8bce193d1ab0a3860767aaecd97620c1a030",
+    "data/careers-4.json": "7dd74af1fe4efa7440e0016f1b1dbcfd82a607309d4cfd72001a150385ba4d50",
+    "data/stories/batch-1.json": "aa02ec6e9ea84e961d266bb39042ec19469e598920f1d03a268c5c86088792cf",
+    "data/stories/batch-2.json": "94e102de00ef2c6b6e66136c711c257fd76fe52768daf0fd14b15f36e6643c41",
+    "data/stories/batch-3.json": "2e96cf83cb19c893d92e9825cd7b77025928629b616b48a0b8d87b689445f7f5",
+    "data/stories/batch-4.json": "244b414c9cb9c6236d6832ff6d7d4f170e9198107554e8922ee26acb969517bc",
+    "index.html#hero": "ee5a36f7f34b27529420f548d356b9f771abdb21178299746cdb86e42fea5050",
+    "public/index.html#hero": "ee5a36f7f34b27529420f548d356b9f771abdb21178299746cdb86e42fea5050"
+  }
+}

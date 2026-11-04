@@ -427,3 +427,8 @@ Preview Hero3nghề910d4a2/8Kc2rgx6 đã READY tại https://khkt-56ppfg120-khkt
 
 
 Preview `395e9fc` / `dpl_GUHDwJUF2fEZPQhVqyqfBCeo2R5U` READY tại https://khkt-3onk6pieq-khkt3.vercel.app,116/116 file khớp. Chrome URL thật VercelLogin nên UI Preview BLOCKED. ProductionAW6BEFNs/910d4a2,main775019c và fingerprints project/env/auth không đổi. Chưa kiểm LIVE AI sau sửa hoặc thiết bị thật; không khẳng định latency model giảm. Receipt `docs/bee-experience-preview.json`.
+
+
+### Demo khảo sát tự nguyện / Quay về gọn — bản Preview chờ duyệt
+
+Nguồn mới nhất người dùng duyệt: D:/Bee_Demo_KhaoSat_Chat_QuayVeGon_Codex.html.html (đã đọc/chạy nguyên bản trước sửa). Nhánh feat/bee-optional-survey-20261104 tại D:/ui-resources/bee-hero-reference-20261103, nền4585dad. Quay về đúng slot nhóm,89/100px (4754012); survey metadata owner/Origin và optional session (0f032fc). Đã tích hợp 5câu chính thức, ý kiến riêng, sao/góp ý tùy chọn, bỏ qua/làm sau/giữ nháp, bỏ header phụ; career→AI giữ prompt sau owner verification, không auto-send/tạo lại phiên. Không sửa Truyện nghề/Hero/catalog200, không đổi provider/prompt/quota8. QA39Python+213subtests,13Node và Chrome viewport360/390/1280/1440 PASS; dữ liệu tổng hợp/PGloopback, không phải LIVE. Touch activation headless BLOCKED; chưa thiết bị thật. Đo prompt fixture649–940ms gồm config delay500ms, không nhận AI/Neon LIVE nhanh hơn. Kho nghiên cứu/manager/export chưa bật, SQL chỉ review và cần duyệt trước migration. Báo cáo/giới hạn: docs/bee-approved-survey-report.md; proposal: docs/bee-survey-research-proposal.md. Chỉ tạo Preview project hiện có, chưa main/Production.

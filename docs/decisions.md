@@ -350,3 +350,8 @@ Preview910d4a2 READY/source114khớp, vẫnAuth302 nên chưa nghiệmthuUIđãd
 
 
 Preview Bee experience chỉ là bản chờ duyệt: source395e9fc/116file đúng và READY nhưng VercelAuth302 chặn UI. Giữ bảo vệ và cấu hình, không promote/Production/main. Không dùng số đo DOM shell fixture571→32ms để khẳng định AI/Neon nhanh hơn; cần phiên Preview có quyền và QA LIVE riêng trước nghiệm thu hiệu năng toàn hành trình.
+
+
+### Demo khảo sát và Quay về gọn — yêu cầu trực tiếp đã xác nhận
+
+Yêu cầu demo mới thay quyết định cũ “Quay về nhỏ phía trên”: lần này đúng ô nhóm đã nhấn trong riêng Khám phá, không áp dụng cho Truyện nghề. HTML đính kèm là reference giao diện, không phải nguồn câu hỏi/nghề/video/phản hồi. Khảo sát hoàn toàn tự nguyện,5câu/phương án chính thức giữ nguyên; ý kiến mở và sao/góp ý không ép nhập. Career handoff bỏ qua survey, giữ nháp và prompt đúng owner, không auto-send. Survey metadata mới dùng JSON/TTL/quyền lưu hiện có, consent conversation_only. Chỉ kế thừa sau kiểm server owner, không tính response mới. Không tự dùng dữ liệu này làm nghiên cứu hay tự cấp manager. Bảng nghiên cứu, đồng ý riêng, thời hạn90ngày chỉ là đề xuất và cần người dùng duyệt trước bất kỳ DDL; chưa endpoint xem/export toàn hệ thống. Tối ưu request chặn đã tái hiện; không đổi model/prompt/provider hoặc bịa số đo LIVE. Được commit nhánh riêng và Preview hiện có, không main/Production/env/auth bypass. Bằng chứng fixture/thiết bị thật/Preview phải phân biệt. Chi tiết docs/bee-approved-survey-report.md.

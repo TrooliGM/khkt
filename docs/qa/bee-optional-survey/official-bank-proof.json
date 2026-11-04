@@ -1,0 +1,6 @@
+{
+  "source": "4585dad:public/assets/chat.js + advisor/survey.py",
+  "questions": 5,
+  "choices_per_question": 6,
+  "sha256": "f96870297b3c9898176a61359cae9d2748945851913b0bcdb214ecc875e85cf9"
+}

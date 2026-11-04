@@ -72,10 +72,16 @@ async def run(tab,out):
 def main():
  env={k:v for k,v in os.environ.items() if k.upper() in {'SYSTEMROOT','WINDIR','PATH','PATHEXT','TEMP','TMP','PROGRAMFILES','PROGRAMFILES(X86)','LOCALAPPDATA','APPDATA','USERPROFILE','COMSPEC'}}
  env.update(PYTHON_DOTENV_DISABLED='1',PYTHONUTF8='1',AI_DEMO_MODE='true',DATABASE_URL='sqlite:///'+str(A/f'{LABEL}-{time.time_ns()}.sqlite3'))
+ fixture='bee_experience_fixture:app'
+ if os.environ.get('BEE_TEST_POSTGRES_URL'):
+  from urllib.parse import urlparse
+  database=os.environ['BEE_TEST_POSTGRES_URL'];assert urlparse(database).hostname=='127.0.0.1','QA accepts loopback only'
+  env['DATABASE_URL']=database;fixture='bee_optional_survey_fixture:app'
  log=(A/f'{LABEL}-server.log').open('ab')
- server=subprocess.Popen([sys.executable,'-m','uvicorn','bee_experience_fixture:app','--app-dir','tests','--host','127.0.0.1','--port','8084'],cwd=R,env=env,stdout=log,stderr=log,creationflags=subprocess.CREATE_NO_WINDOW)
+ server=subprocess.Popen([sys.executable,'-m','uvicorn',fixture,'--app-dir','tests','--host','127.0.0.1','--port','8084'],cwd=R,env=env,stdout=log,stderr=log,creationflags=subprocess.CREATE_NO_WINDOW)
  browser=subprocess.Popen(['C:/Program Files/Google/Chrome/Application/chrome.exe','--headless=new','--no-first-run','--no-proxy-server',f'--remote-debugging-port={PORT}',f'--remote-allow-origins=http://localhost:{PORT}','--user-data-dir='+str(A/f'chrome-{time.time_ns()}'),'about:blank'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,creationflags=subprocess.CREATE_NO_WINDOW)
  out={'environment':'Local Chrome emulation + synthetic Member/Firebase/AI fixture, fresh SQLite; not LIVE services or physical phones','controlled_delay_ms':{'auth_config':500,'ai_config':500},'label':LABEL}
+ if os.environ.get('BEE_TEST_POSTGRES_URL'):out['environment']='Local PostgreSQL real transactions + synthetic Firebase/model, Chrome emulation; NOT Neon or LIVE services'
  try:
   for _ in range(150):
    try:

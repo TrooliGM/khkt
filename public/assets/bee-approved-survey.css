@@ -29,6 +29,8 @@ body.advisor-page:not([data-survey-stage="chat"]) :is(.chat-sidebar,.conversatio
 body.advisor-page:not([data-survey-stage="chat"]) #open-sidebar{visibility:hidden}
 body.advisor-page:not([data-survey-stage="chat"]) .chat-scroll{padding:0}
 body.advisor-page:not([data-survey-stage="chat"]) .composer-area{padding:0;box-shadow:none}
+/* These are full scrollable stages, never flex-shrink their intrinsic content. */
+body.advisor-page :is(.bee-survey-choice,.career-survey,.bee-survey-rating){flex:none}
 body.advisor-page .bee-survey-choice{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);min-height:618px;width:100%;max-width:1180px;margin:0 auto;background:#fffefa}
 .bee-survey-visual{position:relative;display:flex;flex-direction:column;overflow:hidden;padding:48px 40px 28px;background:radial-gradient(circle at 27% 15%,#e4f5d9,transparent 38%),linear-gradient(145deg,#e9f2e2,#b9dbc5 90%)}
 .bee-survey-visual>h2{font-size:clamp(33px,3.5vw,49px);line-height:1.15;letter-spacing:-1.8px;color:#153e31;margin:16px 0}

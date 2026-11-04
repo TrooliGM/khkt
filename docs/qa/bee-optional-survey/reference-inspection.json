@@ -1,0 +1,40 @@
+{
+  "reference_file": "D:\\Bee_Demo_KhaoSat_Chat_QuayVeGon_Codex.html.html",
+  "sha256": "ba74d74395db28e78862dc1586cc4d47a503e13ecaf247307822f272736d1f12",
+  "reference_read_before_runtime_edits": true,
+  "widths": {
+    "360": {
+      "back_index": 5,
+      "height": 89,
+      "grid_columns": "150.5px 150.5px",
+      "overflow": false
+    },
+    "390": {
+      "back_index": 5,
+      "height": 89,
+      "grid_columns": "165.5px 165.5px",
+      "overflow": false
+    },
+    "1280": {
+      "back_index": 5,
+      "height": 100,
+      "grid_columns": "267px 267px 267px 267px",
+      "overflow": false
+    },
+    "1440": {
+      "back_index": 5,
+      "height": 100,
+      "grid_columns": "267px 267px 267px 267px",
+      "overflow": false
+    }
+  },
+  "status": "PASS",
+  "js_errors": 0,
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/157.0.8103.38",
+    "revision": "@a733b5afbb3ba618844ff8876b89ad1a774b2f18",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+    "jsVersion": "15.7.112.23"
+  }
+}

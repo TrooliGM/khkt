@@ -29,3 +29,10 @@ Khảo sát v2 dùng đúng ngân hàng 5 câu/6 phương án cũ; lưu lựa ch
 Đã PASS 39 Python tests +213 subtests trên PostgreSQL loopback tạm (fixture dùng schema thử riêng), và 13 Node tests. Kiểm owner, Origin, retry/idempotency, kế thừa, survey-later, đủ200nghề, Guest quota8 và metadata đều đạt. Đây không phải bằng chứng Neon/Firebase/DeepSeek LIVE.
 
 `advisor/survey_reporting.py` mới là helper kiểm quyền/định dạng thống kê và CSV chống công thức; không truy vấn toàn database, không có endpoint hay giao diện quản lý công khai. Bảng nghiên cứu độc lập, đồng ý riêng, thời hạn và danh sách quản lý cần phê duyệt trong proposal trước mọi migration. SQL chỉ review, chưa thực thi.
+
+
+## Mốc C — giao diện, prompt và QA trước Preview
+
+Đã tích hợp lựa chọn khảo sát/compass theo reference; 5câu thật +ý kiến, rating/feedback; skip/later/pause/reload; bỏ header phụ; giữ nháp/prompt nghề đúng UID/session, không tự gửi. Chrome157 matrix Guest/Member mới/cũ và360/390/1280/1440 PASS,0exception; kiểm Enter, ô0/5/back/order, bank thật, đồng ý/metadata/analysis fixture và reduced-motion. Đã sửa clip la bàn mobile do flex-shrink, xem lại ảnh. Native touch activation headless BLOCKED (nút thử độc lập cũng không tạo click), không gọi kiểm mouse/DOM là touch/điện thoại thật.
+
+39Python+213subtests,13Node PASS;20hash/fragment Hero/Stories/catalog giữ nguyên. Không phát lại200video. Bằng chứng/ảnh được lưu docs/qa/bee-optional-survey; báo cáo và file list docs/bee-approved-survey-report.md. Phân tích/provider/Auth trong browser fixture là mô phỏng, PG loopback thật; chưa DeepSeek/DDGS/Firebase/Neon LIVE. Prompt fixture939.7/899.4/648.7/791.4ms gồm config delay500ms, một lượt/case; không nhận LIVE nhanh hơn. Chưa migration hay manager/export thật. Tiếp theo tạo Preview từ commit giao diện xác định rõ, kiểm source/READY và thử URL thật.
