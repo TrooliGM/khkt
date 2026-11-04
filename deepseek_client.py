@@ -37,8 +37,10 @@ async def post_completion(payload, timeout=40, connect=8):
         raise ProviderConfigurationError('missing_provider_key')
     try:
         async with httpx.AsyncClient(timeout=httpx.Timeout(timeout, connect=connect)) as client:
-            response = await client.post(base + '/chat/completions', json=payload,
-                                         headers={'Authorization': 'Bearer ' + key})
+            from advisor.performance import measure
+            with measure('llm_completion'):
+                response = await client.post(base + '/chat/completions', json=payload,
+                                             headers={'Authorization': 'Bearer ' + key})
             response.raise_for_status()
             from advisor.performance import current
             performance=current.get()

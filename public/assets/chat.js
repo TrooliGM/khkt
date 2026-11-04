@@ -126,6 +126,13 @@ function renderGuestQuota() {
   label.replaceChildren(document.createTextNode('Bạn đang dùng thử · còn '), count, document.createTextNode(' câu hỏi miễn phí.'));
 }
 function updateControls() {
+  const connecting=!user||!config;
+  $('#new-chat').disabled=connecting;
+  $('#end-session').disabled=connecting;
+  $('#mobile-account').disabled=connecting;
+  $('#logout').disabled=connecting;
+  $('#delete-all-data').disabled=connecting;
+  $('#history-search').disabled=connecting;
   $('#keep-conversation').disabled=busy||!active;
 
   $('#survey-next').disabled = busy;
@@ -136,9 +143,9 @@ function updateControls() {
   const listening = ['starting-mic', 'listening', 'transcribing'].includes(phase);
   const surveying = needsSurvey();
   const exhausted = config?.is_guest && guestQuota?.remaining === 0;
-  $('#send-message').disabled = surveying || exhausted || busy || listening || !config?.configured || !$('#message-input').value.trim();
-  $('#message-input').disabled = surveying || busy || listening;
-  $('#start-chat').disabled = busy;
+  $('#send-message').disabled = connecting || surveying || exhausted || busy || listening || !config?.configured || !$('#message-input').value.trim();
+  $('#message-input').disabled = connecting || surveying || busy || listening;
+  $('#start-chat').disabled = connecting || busy;
   $('#microphone').disabled = surveying || busy || !micMode || phase === 'starting-mic' || phase === 'transcribing';
   $('#microphone').classList.toggle('recording', phase === 'listening');
   $('#microphone').setAttribute('aria-label', phase === 'listening' ? 'Dừng mic và nhận diện' : 'Nói bằng micro');
@@ -150,7 +157,8 @@ function updateControls() {
   $('#guest-banner').classList.toggle('limit-reached',Boolean(exhausted));
   $('#guest-login').setAttribute('aria-disabled',String(busy || listening));
   renderGuestQuota();
-  $('#connection-status').textContent = phase === 'thinking' ? 'Đang suy nghĩ' : phase === 'starting-mic' ? 'Đang mở mic' : phase === 'listening' ? 'Đang nghe' : phase === 'transcribing' ? 'Đang nhận diện' : config?.mode === 'demo' ? 'Bản demo' : config?.configured ? 'Sẵn sàng' : 'Tạm thời chưa sẵn sàng';
+  $('#connection-status').textContent = connecting ? 'Đang kết nối' : phase === 'creating' ? 'Đang mở hội thoại' : phase === 'loading' ? 'Đang tải hội thoại' : phase === 'thinking' ? 'Đang suy nghĩ' : phase === 'starting-mic' ? 'Đang mở mic' : phase === 'listening' ? 'Đang nghe' : phase === 'transcribing' ? 'Đang nhận diện' : config?.mode === 'demo' ? 'Bản demo' : config?.configured ? 'Sẵn sàng' : 'Tạm thời chưa sẵn sàng';
+  document.body.dataset.chatPhase=connecting?'connecting':phase;
 }
 async function api(path, options = {}, retried = false) {
   if (!user || (!user.server_guest && auth?.currentUser?.uid !== user.uid)) throw new Error('Phiên đăng nhập đã thay đổi. Vui lòng đăng nhập lại.');
@@ -159,7 +167,8 @@ async function api(path, options = {}, retried = false) {
   if (!user.server_guest && auth?.currentUser?.uid !== owner) throw new Error('Phiên đăng nhập đã thay đổi.');
   const headers = {...options.headers, ...(token ? {Authorization: `Bearer ${token}`} : {})};
   if (typeof options.body === 'string') headers['Content-Type'] = 'application/json';
-  const response = await fetch(path, {...options, headers, cache: 'no-store', signal: options.signal || AbortSignal.timeout(100000)});
+  const timeout=path==='/api/ai/chat'||path.endsWith('/analysis')?100000:15000;
+  const response = await fetch(path, {...options, headers, cache: 'no-store', signal: options.signal || AbortSignal.timeout(timeout)});
   if (!user.server_guest && auth?.currentUser?.uid !== owner) throw new Error('Phiên đăng nhập đã thay đổi.');
   if (response.status === 401 && !retried && !user.server_guest) return api(path, options, true);
   if (!response.ok) {
@@ -365,7 +374,7 @@ async function createSession() {
   try{return await task;}finally{if(creation===task)creation=null;}
 }
 async function startChat(prompt = '') {
-  if (busy) return;
+  if (busy || !user || !config) return;
   cancelMic();
   busy = true; phase='creating'; updateControls(); notice('Đang tạo cuộc trò chuyện…');
   try {
@@ -410,6 +419,7 @@ async function loadSession(id) {
   finally { if(ticket===navigation && epoch===identityEpoch){busy = false;phase='idle';loadingSession=null;navigationAbort=null;updateControls();} }
 }
 function freshChat() {
+  if (!user || !config) return;
   if (busy && phase!=='loading') return notice('Đợi Bee AI trả lời xong rồi bắt đầu cuộc trò chuyện mới nhé.');
   persistJourney();navigation++;navigationAbort?.abort();navigationAbort=null;loadingSession=null;selectedSession=null;busy=false;phase='idle';
   cancelMic();
@@ -418,7 +428,7 @@ function freshChat() {
   if (window.innerWidth <= 760) setSidebar(false);
 }
 async function send(retry = false) {
-  if (busy || ['listening','transcribing','starting-mic'].includes(phase)) return;
+  if (!user || !config || busy || ['listening','transcribing','starting-mic'].includes(phase)) return;
   const text = retry && pending ? pending.message : $('#message-input').value.trim();
   if (!text || !config.configured) return;
   if(config.is_guest && guestQuota?.remaining===0 && !retry){notice(`Bạn đã dùng hết ${guestQuota.limit} câu hỏi. Đăng nhập Google hoặc email để tiếp tục nhé.`);updateControls();return;}
@@ -657,13 +667,17 @@ $('#logout').addEventListener('click', async () => {
 });
 
 async function initialize() {
+  const slow=setTimeout(()=>{
+    $('#auth-loading p').textContent='Kết nối đang lâu hơn thường lệ. Bạn có thể chờ thêm hoặc thử lại.';
+    $('#retry-connect').hidden=false;
+  },12000);
   try {
     // Chỉ hỏi trạng thái Preview khi mở URL xem trước rõ ràng; Production không thêm request.
     if(new URLSearchParams(location.search).get('preview')==='1'){
       const preview=await fetch('/api/ai/preview-info',{cache:'no-store'}).then(r=>r.json());
       if(preview.read_only){
         config={configured:false,profile_enabled:false,is_guest:false,mode:'read_only'};
-        $('#auth-loading').hidden=true;$('#chat-app').hidden=false;
+        $('#auth-loading').hidden=true;$('#chat-app').hidden=false;document.body.dataset.chatState='ready';
         $('#mode-banner').hidden=false;$('#mode-banner').textContent='PREVIEW CÁCH LY · Chỉ xem giao diện. AI, phân tích khảo sát và đăng nhập chưa bật vì thiếu môi trường thử riêng. Đây không phải AI demo hoặc kết quả DeepSeek thật.';
         $('#user-name').textContent='Preview cách ly';$('#user-initial').textContent='P';$('#account-caption').textContent='Không tạo tài khoản/phiên khách';
         renderMessages();updateControls();
@@ -698,7 +712,7 @@ async function initialize() {
     else if (!config.configured) banner.push('Tư vấn tạm thời chưa sẵn sàng. Bạn có thể thử lại sau một chút.');
     if(micMode==='browser'&&!mobileChat.matches)banner.push('Mic dùng nhận diện giọng nói của trình duyệt. Cho phép sử dụng micro, kiểm tra chữ rồi gửi.');
     $('#mode-banner').hidden = !banner.length; $('#mode-banner').textContent = banner.join(' ');
-    $('#auth-loading').hidden = true; $('#chat-app').hidden = false;
+    $('#auth-loading').hidden = true; $('#chat-app').hidden = false;document.body.dataset.chatState='ready';
     setSidebar(false);
     const entryURL = new URL(location.href);
     const requested=entryURL.searchParams.get('conversation');
@@ -742,9 +756,12 @@ async function initialize() {
     await historyTask;
   } catch (error) {
     $('#auth-loading p').textContent = failure(error);
+    $('#retry-connect').hidden=false;
     if (!$('#chat-app').hidden) notice(failure(error));
-  }
+  } finally { clearTimeout(slow); }
 }
+$('#retry-connect').addEventListener('click',()=>{persistJourney();location.reload();});
+updateControls();
 initialize();
 
 $('#keep-conversation').addEventListener('click',async()=>{

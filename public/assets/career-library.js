@@ -1,10 +1,12 @@
 import {installJourneyNavigation,recordExploration} from './chat-journey.js';
 import {mobileCareers,wideCareers,renderMobileCareers} from './mobile-career-grid.js';
 import {reveal} from './interaction-motion.js';
+import {careerResults} from './career-results.js';
 installJourneyNavigation();
 const $ = s => document.querySelector(s);
 const escape = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let categories=[], category='', offset=0, generation=0, modalGeneration=0, selected=false;
+let searchController=null,loadingKey=null,visibleItems=null;
 const symbols=['⌘','✚','▤','⚙','◇','▥','✳','◉','⚖','♧','☀','⚗'];
 async function json(url) {
   const response=await fetch(url); const body=await response.json();
@@ -27,21 +29,21 @@ function careerGrid(items=null,loading=false){
   renderMobileCareers($('#library-categories'),{categories,category,items,loading,onSelect:id=>{category=id;selected=true;$('#career-search').value='';filterURL(true);load();},onBack:()=>reset(),onCareer:openCareer});
 }
 async function load(append=false){
+  const query=$('#career-search').value.trim(),key=JSON.stringify([query,category]);
+  if(loadingKey===key)return;
+  searchController?.abort();const controller=new AbortController();searchController=controller;loadingKey=key;
   const ticket=++generation;
+  visibleItems=null;
   if(!append){offset=0;$('#career-grid').replaceChildren();}
   $('#library-more').hidden=true;$('#career-status').textContent='Đang tìm nghề…';
   $('#career-status').dataset.loading='true';
   try{
       careerGrid([],true);
-      const items=[];let total=Infinity;
-      while(items.length<total){
-        const params=new URLSearchParams({q:$('#career-search').value.trim(),category_id:category,offset:String(items.length),limit:'24'});
-        const data=await json('/api/career-library?'+params);if(ticket!==generation)return;
-        total=data.total;items.push(...data.items);if(!data.items.length)break;
-      }
+      const items=await careerResults(query,category,controller.signal);if(ticket!==generation)return;
+      visibleItems=items;
       careerGrid(items);categoryState();$('#career-status').textContent=items.length?`${items.length} nghề`:'Chưa tìm thấy nghề. Em thử từ khóa khác hoặc bỏ bộ lọc nhé.';
-  }catch(error){if(ticket===generation){$('#career-status').textContent=error.message+' Em có thể bấm Tìm kiếm để thử lại.';$('#library-categories').setAttribute('aria-busy','false');$('#library-categories .mobile-grid-loading')?.remove();}}
-  finally{if(ticket===generation)$('#career-status').dataset.loading='false';}
+  }catch(error){if(ticket===generation&&error.name!=='AbortError'){visibleItems=null;$('#career-status').textContent=error.message+' Em có thể bấm Tìm kiếm để thử lại.';$('#library-categories').setAttribute('aria-busy','false');$('#library-categories .mobile-grid-loading')?.remove();}}
+  finally{if(ticket===generation){loadingKey=null;searchController=null;$('#career-status').dataset.loading='false';}}
 }
 async function openCareer(id,update=true){
   if(update){const url=new URL(location.href);url.searchParams.set('career',id);url.hash='careers';if(url.href!==location.href)history.pushState(null,'',url);}
@@ -64,11 +66,11 @@ async function openCareer(id,update=true){
   }catch(e){if(ticket!==modalGeneration||!dialog.open)return;content.replaceChildren();const title=document.createElement('h2');title.id='dialog-title';title.textContent=e.message;content.append(title);}
 }
 window.openLibraryCareer=openCareer;
-$('#search-form').addEventListener('submit',event=>{event.preventDefault();selected=true;filterURL();categoryState();load();});
+$('#search-form').addEventListener('submit',event=>{event.preventDefault();clearTimeout(debounce);selected=true;filterURL();categoryState();load();});
 let debounce;$('#career-search').addEventListener('input',()=>{clearTimeout(debounce);debounce=setTimeout(()=>{if($('#career-search').value.trim()){selected=true;filterURL();categoryState();load();}else if(category){filterURL();load();}else reset();},250);});
 $('#show-all').addEventListener('click',()=>{selected=true;category='';$('#career-search').value='';filterURL(true);categoryState();load();});
 $('#library-more').addEventListener('click',()=>load(true));
-function reset({push=true}={}){generation++;selected=false;category='';offset=0;$('#career-search').value='';$('#career-grid').replaceChildren();$('#library-more').hidden=true;$('#career-status').dataset.loading='false';$('#career-status').textContent=`${categories.length} nhóm nghề · ${categories.reduce((sum,c)=>sum+c.count,0)} nghề`;categoryState();if(push)filterURL(true);careerGrid();}
+function reset({push=true}={}){clearTimeout(debounce);searchController?.abort();searchController=null;loadingKey=null;visibleItems=null;generation++;selected=false;category='';offset=0;$('#career-search').value='';$('#career-grid').replaceChildren();$('#library-more').hidden=true;$('#career-status').dataset.loading='false';$('#career-status').textContent=`${categories.length} nhóm nghề · ${categories.reduce((sum,c)=>sum+c.count,0)} nghề`;categoryState();if(push)filterURL(true);careerGrid();}
 function restoreFilters(){const p=new URL(location.href).searchParams;category=categories.some(c=>c.category_id===p.get('category_id'))?p.get('category_id'):'';$('#career-search').value=(p.get('career_q')||'').slice(0,120);selected=Boolean(category||$('#career-search').value||p.get('all_careers')==='1');if(selected)load();else reset({push:false});}
 $('#library-reset').addEventListener('click',reset);
 try{
@@ -80,7 +82,7 @@ try{
 }catch(e){$('#career-status').textContent=e.message;}
 
 window.addEventListener('popstate',()=>{restoreFilters();const id=new URLSearchParams(location.search).get('career');if(id&&/^[a-z0-9-]{1,80}$/.test(id))openCareer(id,false);else{modalGeneration++;$('#content-dialog').close();}});
-for(const media of [mobileCareers,wideCareers])media.addEventListener('change',()=>{if(selected)load();else careerGrid();});
+for(const media of [mobileCareers,wideCareers])media.addEventListener('change',()=>careerGrid(selected?(visibleItems||[]):null,Boolean(loadingKey)));
 window.addEventListener('pageshow',event=>{if(event.persisted)installJourneyNavigation();});
 
 $('#content-dialog').addEventListener('toggle',event=>{if(event.target.matches('.career-profile-section'))reveal(event.target.open?event.target.querySelector('.career-profile-content'):event.target.querySelector('summary'));},true);
