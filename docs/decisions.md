@@ -1,5 +1,9 @@
 # Quyết định và việc còn mở
 
+## Bee — phạm vi tối ưu theo PDF, xác nhận 04/11/2026
+
+Yêu cầu mới cho phép sửa layout Khám phá/chat/responsive và đo hiệu năng, thay Quay về trong ô bằng back nhỏ phía trên riêng Khám phá. Giữ Truyện nghề/accordion/data200/Hero3D và logic backend. Được chia commit và tạo Preview, chưa main/Production. Đã xem 11 trang PDF như bằng chứng UI, không suy latency từ ảnh; tái hiện banner 600px trước sửa. Reuse DB chỉ trong request, giữ transaction riêng và đóng kết nối; không pool/cache identity. Chỉ cache catalog công khai, giữ no-store hội thoại/quyền sở hữu. Hint giữ phiên chỉ dùng sau xác minh owner, GET server kiểm quyền bắt buộc. Delay/model/mic tổng hợp chỉ trong tests/ và loại khỏi deploy. Không nâng local PASS thành LIVE/Preview PASS; không reset/thay Guest để lấy số đo AI khi cookie QA không khôi phục. Chi tiết `docs/bee-experience-checkpoint.md`.
+
 ## UI cuối thay phương án cũ — đã xác nhận 2026-10-31
 
 - Cơ chế nhóm/Quay về thay tại cùng lưới áp dụng cả PC/mobile, giữ4/2cột và đủ kết quả. Khám phá là thông tin nghề với CTA chính “Cùng khám phá”, popup đầy đủ và video phụ; Truyện là video/truyện đúng nghề. Giữ dữ liệu và các mục/action popup cũ, không rút thành tổng quan. Chat theo header gọn, nội dung đầy đủ và trạng thái thật. Được commit nhánh tối ưu/tạo Preview, không push/merge main hoặc phát hành Production. Chi tiết `docs/ui-ux-final-checkpoint.md`.

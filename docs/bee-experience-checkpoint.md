@@ -23,3 +23,22 @@ Hoàn thiện giao diện Khám phá/chat/responsive; kiểm tra luồng tương
 - Ảnh06 là banner cam `.ai-banner` sau phần Về dự án, không phải `.about-visual`. Đã tái hiện đúng tại600px: khối copy rộng20.9px,640px rộng60.9px. Nguyên nhân flex row/min-width:0 tại khoảng576–991px, trong khi đổi thành cột chỉ bắt đầu575px. Đang sửa bằng trackgrid rõ ràng, không đổi màu/nội dung/CTA.
 - Kiểm thử chuyển thật từ chat→home→HeroCTA ngay khi home mới có DOM (chưa chạy journey module) tái hiện việc bỏ mã hội thoại và tạo phiên mới. Sửa chat nhận lại hint hiện có của đúng owner sau xác thực; vẫn GET kiểm quyền tại server, không dùng hint làm quyền truy cập. Khởi tạo mới chủ động vẫn xóa hint như trước. Sau sửa cùng kịch bản giữ phiên/5câu khảo sát/bản nháp PASS.
 - Chrome local đã PASS luồng nhóm/tìm kiếm/all200/resize0requestthêm, popup/Video-Truyện/scene reload, chat dài/toàn văn/kết luận/disclosure6width, retrycùngrequestid và mic tổng hợp;0exception. Phân tích LIVE không thử trong SQLite; chỉ kiểm trường hợp503/giữ câu trả lời/nút retry. Lượt thử đọc lại Guest QA Production không khôi phục được cookie nên dừng, không tạo danh tính thay thế/reset quota để đo AI. Chưa có số đo model/search/phân tích LIVE trước-sau.
+
+## Giao diện và kiểm thử cuối
+
+- Commit hiệu năng: `7fc2726`; sửa giữ phiên khi chuyển nhanh: `40c07fc`. UI dùng lưới nhóm gọn, icon/tên/count phân cấp, hover/focus/press nhẹ. Quay về nhỏ phía trên, giữ tên nhóm và số nghề. Skeleton chỉ nằm trong vùng nghề đang tải, một nhãn trạng thái; hủy/timeout 15s và kết thúc loading khi có dữ liệu. Truyện nghề giữ thiết kế hiện có.
+- Chat: welcome/card gọn, toàn văn và heading phẳng, chỉ tạo độ sâu trên panel/nút/thẻ gợi ý. Giữ nguyên logic accordion. CSS chat nạp từ HTML để tránh đổi bố cục muộn; module không chèn link CSS trùng. Giữ cơ chế visualViewport cho ô nhập. Đã thử viewport cao 500px như mô phỏng hình học bàn phím, chưa phải bàn phím thật.
+- Banner cam chuyển Grid: vùng chữ tại 600px từ 20.9px lên 488px; tại 640px từ 60.9px lên 528px. PASS 320/360/390/412/576/600/640/760/768/1280/1440px, không tràn ngang. Hero markup/CSS/JS/nguồn VTV và catalog video giữ hash như nền; không phát lại 200 video.
+- Chrome 157.0.8103.38 trên Windows: nhóm/Quay về/thứ tự, Enter/focus, touch, thao tác nhanh/tìm kiếm, đủ 200 nghề, resize không thêm request, popup/Video-Truyện/scene reload, chat dài/toàn văn/kết luận, disclosure không nhảy vị trí, khảo sát 5 câu/nháp/reload/chuyển home, retry cùng request ID, mic tổng hợp, boot failure/retry đều PASS; 0 exception. 12 Python + 7 subtests và 13 Node PASS.
+
+| Đo local cùng 3 lượt, config giả lập chờ 500ms | Trước, trung vị | Sau, trung vị | Kết luận |
+|---|---:|---:|---|
+| Khung chat hiện trong DOM | 571.0ms | 31.6ms | Hiện sớm hơn trong kịch bản này |
+| Điều khiển sẵn sàng | 571.1ms | 575.4ms | Chưa chứng minh nhanh hơn |
+| Tạo phiên tới UI sẵn sàng | 164.7ms | 171.2ms | Có polling 150ms, không kết luận tăng/giảm tốc |
+
+Firebase là stub nên không gọi auth/config; delay cấu hình chỉ thực thi trên AI config. Đây không phải số đo Neon/DeepSeek LIVE. Request Production trước sửa, riêng từng bước: Guest 3.581s; config 5.671s; history 3.584s (song song config); tạo phiên 5.554s. Config Server-Timing có 2 kết nối, connect 2.712s, SQL 1.798s. Không cộng các đoạn lồng/chồng nhau. Cold start, first token, DDGS, model và phân tích LIVE trước/sau còn chưa xác minh. Backend gốc trả JSON hoàn chỉnh, không có first-token streaming để báo số giả.
+
+54 ảnh/clip tại `docs/qa/bee-experience-20261104/`, có manifest hash. Bốn clip thực tế dài 8.00/8.23/8.30/8.26 giây từ Chrome compositor, giữ timestamp giữa các frame. Đã xem frame đối chiếu banner, nhóm, disclosure và ô nhập. Đây là QA mô phỏng, chưa phải nghiệm thu của người dùng hay thiết bị thật. Chi tiết: `docs/bee-experience-qa.json`.
+
+Tiếp theo: commit giao diện và tạo Preview; đối chiếu source, Production và fingerprints project/env/auth. Nếu Vercel Authentication chặn, ghi BLOCKED riêng; không dùng local PASS thay cho Preview.

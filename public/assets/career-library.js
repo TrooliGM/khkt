@@ -9,13 +9,15 @@ let categories=[], category='', offset=0, generation=0, modalGeneration=0, selec
 let searchController=null,loadingKey=null,visibleItems=null;
 const symbols=['⌘','✚','▤','⚙','◇','▥','✳','◉','⚖','♧','☀','⚗'];
 async function json(url) {
-  const response=await fetch(url); const body=await response.json();
+  const response=await fetch(url,{signal:AbortSignal.timeout(15000)}); const body=await response.json();
   if(!response.ok) throw new Error(typeof body.detail==='string'?body.detail:'Chưa tải được dữ liệu.');
   return body;
 }
 function categoryState(){
   document.querySelectorAll('[data-field]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.field===category)));
-  $('#library-reset').hidden=!selected||Boolean(category);
+  $('#library-reset').hidden=!selected;
+  const group=categories.find(c=>c.category_id===category);
+  $('#category-heading').textContent=group?.name||(selected?'Kết quả khám phá':'Em muốn khám phá lĩnh vực nào?');
 }
 function filterURL(push=false){
   const u=new URL(location.href);u.searchParams.delete('career');
@@ -26,7 +28,9 @@ function filterURL(push=false){
   u.hash='careers';if(u.href!==location.href)history[push?'pushState':'replaceState'](null,'',u);
 }
 function careerGrid(items=null,loading=false){
-  renderMobileCareers($('#library-categories'),{categories,category,items,loading,onSelect:id=>{category=id;selected=true;$('#career-search').value='';filterURL(true);load();},onBack:()=>reset(),onCareer:openCareer});
+  const hadFocus=$('#library-categories').contains(document.activeElement);
+  renderMobileCareers($('#library-categories'),{categories,category,items,loading,compactBack:true,loadingLabel:false,onSelect:id=>{clearTimeout(debounce);category=id;selected=true;$('#career-search').value='';filterURL(true);categoryState();load();},onBack:()=>reset(),onCareer:openCareer});
+  if(hadFocus&&selected)$('#library-reset').focus({preventScroll:true});
 }
 async function load(append=false){
   const query=$('#career-search').value.trim(),key=JSON.stringify([query,category]);
@@ -39,10 +43,10 @@ async function load(append=false){
   $('#career-status').dataset.loading='true';
   try{
       careerGrid([],true);
-      const items=await careerResults(query,category,controller.signal);if(ticket!==generation)return;
+      const items=await careerResults(query,category,AbortSignal.any([controller.signal,AbortSignal.timeout(15000)]));if(ticket!==generation)return;
       visibleItems=items;
       careerGrid(items);categoryState();$('#career-status').textContent=items.length?`${items.length} nghề`:'Chưa tìm thấy nghề. Em thử từ khóa khác hoặc bỏ bộ lọc nhé.';
-  }catch(error){if(ticket===generation&&error.name!=='AbortError'){visibleItems=null;$('#career-status').textContent=error.message+' Em có thể bấm Tìm kiếm để thử lại.';$('#library-categories').setAttribute('aria-busy','false');$('#library-categories .mobile-grid-loading')?.remove();}}
+  }catch(error){if(ticket===generation&&error.name!=='AbortError'){visibleItems=null;$('#career-status').textContent=(error.name==='TimeoutError'||error instanceof TypeError?'Kết nối đang gián đoạn.':error.message)+' Em có thể bấm Tìm kiếm để thử lại.';$('#library-categories').setAttribute('aria-busy','false');$('#library-categories .mobile-grid-loading')?.remove();}}
   finally{if(ticket===generation){loadingKey=null;searchController=null;$('#career-status').dataset.loading='false';}}
 }
 async function openCareer(id,update=true){
@@ -72,7 +76,7 @@ $('#show-all').addEventListener('click',()=>{selected=true;category='';$('#caree
 $('#library-more').addEventListener('click',()=>load(true));
 function reset({push=true}={}){clearTimeout(debounce);searchController?.abort();searchController=null;loadingKey=null;visibleItems=null;generation++;selected=false;category='';offset=0;$('#career-search').value='';$('#career-grid').replaceChildren();$('#library-more').hidden=true;$('#career-status').dataset.loading='false';$('#career-status').textContent=`${categories.length} nhóm nghề · ${categories.reduce((sum,c)=>sum+c.count,0)} nghề`;categoryState();if(push)filterURL(true);careerGrid();}
 function restoreFilters(){const p=new URL(location.href).searchParams;category=categories.some(c=>c.category_id===p.get('category_id'))?p.get('category_id'):'';$('#career-search').value=(p.get('career_q')||'').slice(0,120);selected=Boolean(category||$('#career-search').value||p.get('all_careers')==='1');if(selected)load();else reset({push:false});}
-$('#library-reset').addEventListener('click',reset);
+$('#library-reset').addEventListener('click',()=>{const previous=category;reset();requestAnimationFrame(()=>$('#library-categories').querySelector(`[data-mobile-group="${CSS.escape(previous)}"]`)?.focus({preventScroll:true}));});
 try{
   $('#library-categories').before($('.library-results-head'));
   categories=(await json('/api/career-library/categories')).items;

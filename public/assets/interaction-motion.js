@@ -1,5 +1,5 @@
 // Motion never owns application state; interrupted animations are disposable.
-const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/interaction-motion.css?v=1';document.head.append(css);
+if(!document.querySelector('link[href^="/assets/interaction-motion.css"]')){const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/interaction-motion.css?v=1';document.head.append(css);}
 const reduced=matchMedia('(prefers-reduced-motion: reduce)'),running=new Set();
 let pressed;
 const clearPress=()=>{pressed?.removeAttribute('data-laban-pressed');pressed=null;};

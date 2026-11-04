@@ -1,0 +1,2345 @@
+{
+  "date": "2026-11-04",
+  "environment": "Local Chrome emulation + synthetic Member/Firebase/AI fixture, fresh SQLite; not LIVE services or physical phones",
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/157.0.8103.38",
+    "revision": "@a733b5afbb3ba618844ff8876b89ad1a774b2f18",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+    "jsVersion": "15.7.112.23"
+  },
+  "before": {
+    "environment": "Local Chrome emulation + synthetic Member/Firebase/AI fixture, fresh SQLite; not LIVE services or physical phones",
+    "controlled_delay_ms": {
+      "auth_config": 500,
+      "ai_config": 500
+    },
+    "label": "before",
+    "browser": {
+      "protocolVersion": "1.3",
+      "product": "Chrome/157.0.8103.38",
+      "revision": "@a733b5afbb3ba618844ff8876b89ad1a774b2f18",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+      "jsVersion": "15.7.112.23"
+    },
+    "timings": [
+      {
+        "shell": 922.8000000000466,
+        "ready": 922.8000000000466,
+        "requests": [
+          {
+            "path": "/api/ai/sessions",
+            "method": "GET",
+            "ms": 37.200000000186265,
+            "status": 200,
+            "timing": "app;dur=32.1, db_connections;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+          },
+          {
+            "path": "/api/ai/config",
+            "method": "GET",
+            "ms": 517.5,
+            "status": 200,
+            "timing": "app;dur=7.8, db_connections;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+          }
+        ],
+        "resources": [
+          {
+            "path": "/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
+            "start": 21.0999999998603,
+            "ms": 210.80000000004657,
+            "bytes": 33348
+          },
+          {
+            "path": "/assets/style.css",
+            "start": 21.300000000046566,
+            "ms": 72,
+            "bytes": 16010
+          },
+          {
+            "path": "/assets/chat.css",
+            "start": 21.5,
+            "ms": 74.30000000004657,
+            "bytes": 33096
+          },
+          {
+            "path": "/npm/marked@15.0.12/marked.min.js",
+            "start": 21.699999999953434,
+            "ms": 169.19999999995343,
+            "bytes": 13252
+          },
+          {
+            "path": "/npm/dompurify@3.3.0/dist/purify.min.js",
+            "start": 21.899999999906868,
+            "ms": 216.30000000004657,
+            "bytes": 8084
+          },
+          {
+            "path": "/assets/chat.js",
+            "start": 22,
+            "ms": 73.5999999998603,
+            "bytes": 54914
+          },
+          {
+            "path": "/assets/survey-result.js",
+            "start": 102.19999999995343,
+            "ms": 29.699999999953434,
+            "bytes": 4140
+          },
+          {
+            "path": "/assets/firebase-client.js",
+            "start": 102.30000000004657,
+            "ms": 11.199999999953434,
+            "bytes": 3237
+          },
+          {
+            "path": "/assets/mic-recorder.js",
+            "start": 102.30000000004657,
+            "ms": 30.5999999998603,
+            "bytes": 6595
+          },
+          {
+            "path": "/assets/ai-access.js",
+            "start": 102.39999999990687,
+            "ms": 29.300000000046566,
+            "bytes": 1363
+          },
+          {
+            "path": "/assets/career-question.js",
+            "start": 102.5999999998603,
+            "ms": 31.300000000046566,
+            "bytes": 1578
+          },
+          {
+            "path": "/assets/chat-journey.js",
+            "start": 102.5999999998603,
+            "ms": 31.200000000186265,
+            "bytes": 7749
+          },
+          {
+            "path": "/assets/story-journey.js",
+            "start": 102.5999999998603,
+            "ms": 34.4000000001397,
+            "bytes": 2830
+          },
+          {
+            "path": "/assets/navigation-actions.js",
+            "start": 102.80000000004657,
+            "ms": 43.39999999990687,
+            "bytes": 2650
+          },
+          {
+            "path": "/assets/mobile-chat.js",
+            "start": 102.89999999990687,
+            "ms": 43.5,
+            "bytes": 6181
+          },
+          {
+            "path": "/assets/interaction-motion.js",
+            "start": 148.0999999998603,
+            "ms": 5.100000000093132,
+            "bytes": 1992
+          },
+          {
+            "path": "/assets/interaction-motion.css",
+            "start": 288.19999999995343,
+            "ms": 13.5,
+            "bytes": 6038
+          },
+          {
+            "path": "/assets/mobile-chat.css",
+            "start": 289,
+            "ms": 12.899999999906868,
+            "bytes": 6910
+          }
+        ],
+        "navigation": [
+          {
+            "ttfb": 10.199999999953434,
+            "dom": 295,
+            "load": 384.30000000004657
+          }
+        ],
+        "create_ready_ms": 164.69999999995343,
+        "create_requests": [
+          {
+            "path": "/api/ai/sessions",
+            "method": "POST",
+            "ms": 10.200000000186265,
+            "status": 201,
+            "timing": "app;dur=5.5, db_connections;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+          }
+        ]
+      },
+      {
+        "shell": 561.8000000000466,
+        "ready": 561.8000000000466,
+        "requests": [
+          {
+            "path": "/api/ai/sessions",
+            "method": "GET",
+            "ms": 6.5,
+            "status": 200,
+            "timing": "app;dur=3.6, db_connections;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+          },
+          {
+            "path": "/api/ai/config",
+            "method": "GET",
+            "ms": 510.5,
+            "status": 200,
+            "timing": "app;dur=3.7, db_connections;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+          }
+        ],
+        "resources": [
+          {
+            "path": "/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
+            "start": 12.899999999906868,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/style.css",
+            "start": 12.899999999906868,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/chat.css",
+            "start": 13,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/npm/marked@15.0.12/marked.min.js",
+            "start": 13.100000000093132,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/npm/dompurify@3.3.0/dist/purify.min.js",
+            "start": 13.300000000046566,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/chat.js",
+            "start": 13.300000000046566,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/survey-result.js",
+            "start": 24.100000000093132,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/firebase-client.js",
+            "start": 24.300000000046566,
+            "ms": 3.5999999998603016,
+            "bytes": 3237
+          },
+          {
+            "path": "/assets/mic-recorder.js",
+            "start": 24.399999999906868,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/ai-access.js",
+            "start": 24.5,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/chat-journey.js",
+            "start": 24.600000000093132,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/career-question.js",
+            "start": 24.699999999953434,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/story-journey.js",
+            "start": 24.800000000046566,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/navigation-actions.js",
+            "start": 24.899999999906868,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/mobile-chat.js",
+            "start": 24.899999999906868,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/interaction-motion.js",
+            "start": 29.399999999906868,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/interaction-motion.css",
+            "start": 35.800000000046566,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/mobile-chat.css",
+            "start": 36.10000000009313,
+            "ms": 0,
+            "bytes": 0
+          }
+        ],
+        "navigation": [
+          {
+            "ttfb": 5.800000000046566,
+            "dom": 38.39999999990687,
+            "load": 39.39999999990687
+          }
+        ],
+        "create_ready_ms": 173.69999999995343,
+        "create_requests": [
+          {
+            "path": "/api/ai/sessions",
+            "method": "POST",
+            "ms": 12.300000000046566,
+            "status": 201,
+            "timing": "app;dur=6.8, db_connections;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+          }
+        ]
+      },
+      {
+        "shell": 571,
+        "ready": 571.1000000000931,
+        "requests": [
+          {
+            "path": "/api/ai/sessions",
+            "method": "GET",
+            "ms": 6.800000000046566,
+            "status": 200,
+            "timing": "app;dur=3.8, db_connections;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+          },
+          {
+            "path": "/api/ai/config",
+            "method": "GET",
+            "ms": 517.8000000000466,
+            "status": 200,
+            "timing": "app;dur=3.6, db_connections;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+          }
+        ],
+        "resources": [
+          {
+            "path": "/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
+            "start": 15.699999999953434,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/style.css",
+            "start": 15.800000000046566,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/chat.css",
+            "start": 15.899999999906868,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/npm/marked@15.0.12/marked.min.js",
+            "start": 16.100000000093132,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/npm/dompurify@3.3.0/dist/purify.min.js",
+            "start": 16.100000000093132,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/chat.js",
+            "start": 16.300000000046566,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/survey-result.js",
+            "start": 29,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/firebase-client.js",
+            "start": 29.199999999953434,
+            "ms": 4.400000000139698,
+            "bytes": 3237
+          },
+          {
+            "path": "/assets/mic-recorder.js",
+            "start": 29.5,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/ai-access.js",
+            "start": 29.699999999953434,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/chat-journey.js",
+            "start": 29.699999999953434,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/career-question.js",
+            "start": 29.899999999906868,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/story-journey.js",
+            "start": 29.899999999906868,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/navigation-actions.js",
+            "start": 30.100000000093132,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/mobile-chat.js",
+            "start": 30.199999999953434,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/interaction-motion.js",
+            "start": 37.5,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/interaction-motion.css",
+            "start": 38.39999999990687,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/mobile-chat.css",
+            "start": 38.60000000009313,
+            "ms": 0,
+            "bytes": 0
+          }
+        ],
+        "navigation": [
+          {
+            "ttfb": 6.300000000046566,
+            "dom": 40.89999999990687,
+            "load": 41.89999999990687
+          }
+        ],
+        "create_ready_ms": 155.70000000018626,
+        "create_requests": [
+          {
+            "path": "/api/ai/sessions",
+            "method": "POST",
+            "ms": 16.5,
+            "status": 201,
+            "timing": "app;dur=6.7, db_connections;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+          }
+        ]
+      }
+    ],
+    "widths": {
+      "320": {
+        "overflow": false,
+        "about": [
+          {
+            "class": "about-visual",
+            "w": 268,
+            "scroll": 266,
+            "client": 266
+          },
+          {
+            "class": "about-big",
+            "w": 214,
+            "scroll": 214,
+            "client": 214
+          },
+          {
+            "class": "col-lg-7 about-copy",
+            "w": 304,
+            "scroll": 304,
+            "client": 304
+          }
+        ],
+        "groups": 12,
+        "selected": {
+          "count": 14,
+          "back": 353.375,
+          "loading": 0,
+          "requests": 1
+        },
+        "chat": {
+          "overflow": false,
+          "main": 320,
+          "composerBottom": 900,
+          "viewport": 900
+        }
+      },
+      "360": {
+        "overflow": false,
+        "about": [
+          {
+            "class": "about-visual",
+            "w": 308,
+            "scroll": 306,
+            "client": 306
+          },
+          {
+            "class": "about-big",
+            "w": 254,
+            "scroll": 254,
+            "client": 254
+          },
+          {
+            "class": "col-lg-7 about-copy",
+            "w": 344,
+            "scroll": 344,
+            "client": 344
+          }
+        ],
+        "groups": 12,
+        "selected": {
+          "count": 14,
+          "back": 314.78125,
+          "loading": 0,
+          "requests": 1
+        },
+        "chat": {
+          "overflow": false,
+          "main": 360,
+          "composerBottom": 900,
+          "viewport": 900
+        }
+      },
+      "390": {
+        "overflow": false,
+        "about": [
+          {
+            "class": "about-visual",
+            "w": 338,
+            "scroll": 336,
+            "client": 336
+          },
+          {
+            "class": "about-big",
+            "w": 284,
+            "scroll": 284,
+            "client": 284
+          },
+          {
+            "class": "col-lg-7 about-copy",
+            "w": 374,
+            "scroll": 374,
+            "client": 374
+          }
+        ],
+        "groups": 12,
+        "selected": {
+          "count": 14,
+          "back": 318.78125,
+          "loading": 0,
+          "requests": 1
+        },
+        "chat": {
+          "overflow": false,
+          "main": 390,
+          "composerBottom": 900,
+          "viewport": 900
+        }
+      },
+      "412": {
+        "overflow": false,
+        "about": [
+          {
+            "class": "about-visual",
+            "w": 360,
+            "scroll": 358,
+            "client": 358
+          },
+          {
+            "class": "about-big",
+            "w": 306,
+            "scroll": 306,
+            "client": 306
+          },
+          {
+            "class": "col-lg-7 about-copy",
+            "w": 396,
+            "scroll": 396,
+            "client": 396
+          }
+        ],
+        "groups": 12,
+        "selected": {
+          "count": 14,
+          "back": 318.78125,
+          "loading": 0,
+          "requests": 1
+        },
+        "chat": {
+          "overflow": false,
+          "main": 412,
+          "composerBottom": 900,
+          "viewport": 900
+        }
+      },
+      "1280": {
+        "overflow": false,
+        "about": [
+          {
+            "class": "about-visual",
+            "w": 400,
+            "scroll": 398,
+            "client": 398
+          },
+          {
+            "class": "about-big",
+            "w": 322,
+            "scroll": 322,
+            "client": 322
+          },
+          {
+            "class": "col-lg-7 about-copy",
+            "w": 737.328125,
+            "scroll": 737,
+            "client": 737
+          }
+        ],
+        "groups": 12,
+        "selected": {
+          "count": 14,
+          "back": 308.78125,
+          "loading": 0,
+          "requests": 1
+        },
+        "chat": {
+          "overflow": false,
+          "main": 962,
+          "composerBottom": 887,
+          "viewport": 900
+        }
+      },
+      "1440": {
+        "overflow": false,
+        "about": [
+          {
+            "class": "about-visual",
+            "w": 400,
+            "scroll": 398,
+            "client": 398
+          },
+          {
+            "class": "about-big",
+            "w": 322,
+            "scroll": 322,
+            "client": 322
+          },
+          {
+            "class": "col-lg-7 about-copy",
+            "w": 774.65625,
+            "scroll": 775,
+            "client": 775
+          }
+        ],
+        "groups": 12,
+        "selected": {
+          "count": 14,
+          "back": 308.78125,
+          "loading": 0,
+          "requests": 1
+        },
+        "chat": {
+          "overflow": false,
+          "main": 1122,
+          "composerBottom": 887,
+          "viewport": 900
+        }
+      }
+    },
+    "js_errors": [],
+    "status": "PASS"
+  },
+  "after": {
+    "environment": "Local Chrome emulation + synthetic Member/Firebase/AI fixture, fresh SQLite; not LIVE services or physical phones",
+    "controlled_delay_ms": {
+      "auth_config": 500,
+      "ai_config": 500
+    },
+    "label": "after-final",
+    "browser": {
+      "protocolVersion": "1.3",
+      "product": "Chrome/157.0.8103.38",
+      "revision": "@a733b5afbb3ba618844ff8876b89ad1a774b2f18",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+      "jsVersion": "15.7.112.23"
+    },
+    "timings": [
+      {
+        "shell": 32.90000000037253,
+        "ready": 868.9000000003725,
+        "requests": [
+          {
+            "path": "/api/ai/sessions",
+            "method": "GET",
+            "ms": 25.700000000186265,
+            "status": 200,
+            "timing": "app;dur=20.9, db_connections;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+          },
+          {
+            "path": "/api/ai/config",
+            "method": "GET",
+            "ms": 514.6000000000931,
+            "status": 200,
+            "timing": "app;dur=5.4, db_connections;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+          }
+        ],
+        "resources": [
+          {
+            "path": "/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
+            "start": 18.200000000186265,
+            "ms": 172.89999999990687,
+            "bytes": 33348
+          },
+          {
+            "path": "/assets/style.css",
+            "start": 18.300000000279397,
+            "ms": 83.10000000009313,
+            "bytes": 16010
+          },
+          {
+            "path": "/assets/chat.css",
+            "start": 18.5,
+            "ms": 84.10000000009313,
+            "bytes": 33096
+          },
+          {
+            "path": "/npm/marked@15.0.12/marked.min.js",
+            "start": 18.600000000093132,
+            "ms": 189.39999999990687,
+            "bytes": 13252
+          },
+          {
+            "path": "/npm/dompurify@3.3.0/dist/purify.min.js",
+            "start": 18.800000000279397,
+            "ms": 193.79999999981374,
+            "bytes": 8084
+          },
+          {
+            "path": "/assets/mobile-chat.css",
+            "start": 18.90000000037253,
+            "ms": 83.39999999990687,
+            "bytes": 6910
+          },
+          {
+            "path": "/assets/interaction-motion.css",
+            "start": 19.100000000093132,
+            "ms": 88.10000000009313,
+            "bytes": 6038
+          },
+          {
+            "path": "/assets/chat.js",
+            "start": 19.300000000279397,
+            "ms": 86.79999999981374,
+            "bytes": 56443
+          },
+          {
+            "path": "/assets/bee-experience.css",
+            "start": 19.40000000037253,
+            "ms": 88,
+            "bytes": 12476
+          },
+          {
+            "path": "/assets/survey-result.js",
+            "start": 110.8000000002794,
+            "ms": 33.5,
+            "bytes": 4140
+          },
+          {
+            "path": "/assets/firebase-client.js",
+            "start": 111,
+            "ms": 16.700000000186265,
+            "bytes": 3237
+          },
+          {
+            "path": "/assets/mic-recorder.js",
+            "start": 111.20000000018626,
+            "ms": 31.799999999813735,
+            "bytes": 6595
+          },
+          {
+            "path": "/assets/ai-access.js",
+            "start": 111.40000000037253,
+            "ms": 31.199999999720603,
+            "bytes": 1363
+          },
+          {
+            "path": "/assets/chat-journey.js",
+            "start": 111.70000000018626,
+            "ms": 30.700000000186265,
+            "bytes": 7749
+          },
+          {
+            "path": "/assets/career-question.js",
+            "start": 111.90000000037253,
+            "ms": 40.5,
+            "bytes": 1578
+          },
+          {
+            "path": "/assets/story-journey.js",
+            "start": 112,
+            "ms": 41.10000000009313,
+            "bytes": 2830
+          },
+          {
+            "path": "/assets/navigation-actions.js",
+            "start": 112.10000000009313,
+            "ms": 52.60000000009313,
+            "bytes": 2650
+          },
+          {
+            "path": "/assets/mobile-chat.js",
+            "start": 112.20000000018626,
+            "ms": 51.89999999990687,
+            "bytes": 6251
+          },
+          {
+            "path": "/assets/interaction-motion.js",
+            "start": 165.8000000002794,
+            "ms": 6.699999999720603,
+            "bytes": 2069
+          }
+        ],
+        "navigation": [
+          {
+            "ttfb": 8.800000000279397,
+            "dom": 322.3000000002794,
+            "load": 516.8000000002794
+          }
+        ],
+        "create_ready_ms": 171.20000000018626,
+        "create_requests": [
+          {
+            "path": "/api/ai/sessions",
+            "method": "POST",
+            "ms": 13,
+            "status": 201,
+            "timing": "app;dur=7.7, db_connections;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+          }
+        ]
+      },
+      {
+        "shell": 31.600000000093132,
+        "ready": 572.6000000000931,
+        "requests": [
+          {
+            "path": "/api/ai/sessions",
+            "method": "GET",
+            "ms": 8.100000000093132,
+            "status": 200,
+            "timing": "app;dur=4.3, db_connections;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+          },
+          {
+            "path": "/api/ai/config",
+            "method": "GET",
+            "ms": 511.90000000037253,
+            "status": 200,
+            "timing": "app;dur=3.5, db_connections;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+          }
+        ],
+        "resources": [
+          {
+            "path": "/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
+            "start": 14,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/style.css",
+            "start": 14.200000000186265,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/chat.css",
+            "start": 14.300000000279397,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/npm/marked@15.0.12/marked.min.js",
+            "start": 14.5,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/npm/dompurify@3.3.0/dist/purify.min.js",
+            "start": 14.700000000186265,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/mobile-chat.css",
+            "start": 14.900000000372529,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/interaction-motion.css",
+            "start": 15.100000000093132,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/chat.js",
+            "start": 15.200000000186265,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/bee-experience.css",
+            "start": 15.400000000372529,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/survey-result.js",
+            "start": 32.8000000002794,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/firebase-client.js",
+            "start": 32.90000000037253,
+            "ms": 4.5,
+            "bytes": 3237
+          },
+          {
+            "path": "/assets/mic-recorder.js",
+            "start": 33.200000000186265,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/ai-access.js",
+            "start": 33.40000000037253,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/chat-journey.js",
+            "start": 33.5,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/career-question.js",
+            "start": 33.60000000009313,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/story-journey.js",
+            "start": 33.90000000037253,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/navigation-actions.js",
+            "start": 34,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/mobile-chat.js",
+            "start": 34.200000000186265,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/interaction-motion.js",
+            "start": 48.60000000009313,
+            "ms": 0,
+            "bytes": 0
+          }
+        ],
+        "navigation": [
+          {
+            "ttfb": 5.600000000093132,
+            "dom": 52.10000000009313,
+            "load": 54
+          }
+        ],
+        "create_ready_ms": 157.59999999962747,
+        "create_requests": [
+          {
+            "path": "/api/ai/sessions",
+            "method": "POST",
+            "ms": 13.399999999906868,
+            "status": 201,
+            "timing": "app;dur=7.1, db_connections;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+          }
+        ]
+      },
+      {
+        "shell": 30.799999999813735,
+        "ready": 575.3999999999069,
+        "requests": [
+          {
+            "path": "/api/ai/sessions",
+            "method": "GET",
+            "ms": 7.199999999720603,
+            "status": 200,
+            "timing": "app;dur=3.2, db_connections;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+          },
+          {
+            "path": "/api/ai/config",
+            "method": "GET",
+            "ms": 517.6000000000931,
+            "status": 200,
+            "timing": "app;dur=3.4, db_connections;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+          }
+        ],
+        "resources": [
+          {
+            "path": "/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
+            "start": 16.399999999906868,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/style.css",
+            "start": 16.5,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/chat.css",
+            "start": 16.699999999720603,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/npm/marked@15.0.12/marked.min.js",
+            "start": 16.899999999906868,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/npm/dompurify@3.3.0/dist/purify.min.js",
+            "start": 17.100000000093132,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/mobile-chat.css",
+            "start": 17.299999999813735,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/interaction-motion.css",
+            "start": 17.399999999906868,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/chat.js",
+            "start": 17.600000000093132,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/bee-experience.css",
+            "start": 17.699999999720603,
+            "ms": 7.100000000093132,
+            "bytes": 300
+          },
+          {
+            "path": "/assets/survey-result.js",
+            "start": 31.799999999813735,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/firebase-client.js",
+            "start": 31.899999999906868,
+            "ms": 3.7999999998137355,
+            "bytes": 3237
+          },
+          {
+            "path": "/assets/mic-recorder.js",
+            "start": 32,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/ai-access.js",
+            "start": 32.10000000009313,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/chat-journey.js",
+            "start": 32.1999999997206,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/career-question.js",
+            "start": 32.299999999813735,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/story-journey.js",
+            "start": 32.39999999990687,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/navigation-actions.js",
+            "start": 32.5,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/mobile-chat.js",
+            "start": 32.60000000009313,
+            "ms": 0,
+            "bytes": 0
+          },
+          {
+            "path": "/assets/interaction-motion.js",
+            "start": 34.799999999813735,
+            "ms": 0,
+            "bytes": 0
+          }
+        ],
+        "navigation": [
+          {
+            "ttfb": 7.5,
+            "dom": 49,
+            "load": 51.1999999997206
+          }
+        ],
+        "create_ready_ms": 172.6999999997206,
+        "create_requests": [
+          {
+            "path": "/api/ai/sessions",
+            "method": "POST",
+            "ms": 12.899999999906868,
+            "status": 201,
+            "timing": "app;dur=6.8, db_connections;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+          }
+        ]
+      }
+    ],
+    "widths": {
+      "320": {
+        "overflow": false,
+        "about": [
+          {
+            "class": "about-visual",
+            "w": 268,
+            "scroll": 266,
+            "client": 266
+          },
+          {
+            "class": "about-big",
+            "w": 218,
+            "scroll": 218,
+            "client": 218
+          },
+          {
+            "class": "col-lg-7 about-copy",
+            "w": 280,
+            "scroll": 280,
+            "client": 280
+          }
+        ],
+        "groups": 12,
+        "selected": {
+          "count": 14,
+          "loading": 0,
+          "requests": 1
+        },
+        "chat": {
+          "overflow": false,
+          "main": 320,
+          "composerBottom": 900,
+          "viewport": 900
+        }
+      },
+      "360": {
+        "overflow": false,
+        "about": [
+          {
+            "class": "about-visual",
+            "w": 308,
+            "scroll": 306,
+            "client": 306
+          },
+          {
+            "class": "about-big",
+            "w": 258,
+            "scroll": 258,
+            "client": 258
+          },
+          {
+            "class": "col-lg-7 about-copy",
+            "w": 320,
+            "scroll": 320,
+            "client": 320
+          }
+        ],
+        "groups": 12,
+        "selected": {
+          "count": 14,
+          "loading": 0,
+          "requests": 1
+        },
+        "chat": {
+          "overflow": false,
+          "main": 360,
+          "composerBottom": 900,
+          "viewport": 900
+        }
+      },
+      "390": {
+        "overflow": false,
+        "about": [
+          {
+            "class": "about-visual",
+            "w": 338,
+            "scroll": 336,
+            "client": 336
+          },
+          {
+            "class": "about-big",
+            "w": 288,
+            "scroll": 288,
+            "client": 288
+          },
+          {
+            "class": "col-lg-7 about-copy",
+            "w": 350,
+            "scroll": 350,
+            "client": 350
+          }
+        ],
+        "groups": 12,
+        "selected": {
+          "count": 14,
+          "loading": 0,
+          "requests": 1
+        },
+        "chat": {
+          "overflow": false,
+          "main": 390,
+          "composerBottom": 900,
+          "viewport": 900
+        }
+      },
+      "412": {
+        "overflow": false,
+        "about": [
+          {
+            "class": "about-visual",
+            "w": 360,
+            "scroll": 358,
+            "client": 358
+          },
+          {
+            "class": "about-big",
+            "w": 310,
+            "scroll": 310,
+            "client": 310
+          },
+          {
+            "class": "col-lg-7 about-copy",
+            "w": 372,
+            "scroll": 372,
+            "client": 372
+          }
+        ],
+        "groups": 12,
+        "selected": {
+          "count": 14,
+          "loading": 0,
+          "requests": 1
+        },
+        "chat": {
+          "overflow": false,
+          "main": 412,
+          "composerBottom": 900,
+          "viewport": 900
+        }
+      },
+      "1280": {
+        "overflow": false,
+        "about": [
+          {
+            "class": "about-visual",
+            "w": 400,
+            "scroll": 398,
+            "client": 398
+          },
+          {
+            "class": "about-big",
+            "w": 322,
+            "scroll": 322,
+            "client": 322
+          },
+          {
+            "class": "col-lg-7 about-copy",
+            "w": 679.484375,
+            "scroll": 679,
+            "client": 679
+          }
+        ],
+        "groups": 12,
+        "selected": {
+          "count": 14,
+          "loading": 0,
+          "requests": 1
+        },
+        "chat": {
+          "overflow": false,
+          "main": 962,
+          "composerBottom": 887,
+          "viewport": 900
+        }
+      },
+      "1440": {
+        "overflow": false,
+        "about": [
+          {
+            "class": "about-visual",
+            "w": 400,
+            "scroll": 398,
+            "client": 398
+          },
+          {
+            "class": "about-big",
+            "w": 322,
+            "scroll": 322,
+            "client": 322
+          },
+          {
+            "class": "col-lg-7 about-copy",
+            "w": 713.078125,
+            "scroll": 713,
+            "client": 713
+          }
+        ],
+        "groups": 12,
+        "selected": {
+          "count": 14,
+          "loading": 0,
+          "requests": 1
+        },
+        "chat": {
+          "overflow": false,
+          "main": 1122,
+          "composerBottom": 887,
+          "viewport": 900
+        }
+      }
+    },
+    "js_errors": [],
+    "status": "PASS"
+  },
+  "comparison": {
+    "before": {
+      "shell": {
+        "samples_ms": [
+          922.8,
+          561.8,
+          571
+        ],
+        "median_ms": 571
+      },
+      "ready": {
+        "samples_ms": [
+          922.8,
+          561.8,
+          571.1
+        ],
+        "median_ms": 571.1
+      },
+      "create_ready_ms": {
+        "samples_ms": [
+          164.7,
+          173.7,
+          155.7
+        ],
+        "median_ms": 164.7
+      }
+    },
+    "after": {
+      "shell": {
+        "samples_ms": [
+          32.9,
+          31.6,
+          30.8
+        ],
+        "median_ms": 31.6
+      },
+      "ready": {
+        "samples_ms": [
+          868.9,
+          572.6,
+          575.4
+        ],
+        "median_ms": 575.4
+      },
+      "create_ready_ms": {
+        "samples_ms": [
+          171.2,
+          157.6,
+          172.7
+        ],
+        "median_ms": 171.2
+      }
+    },
+    "limits": "Shell = DOM shell visibility, not server/model completion; create_ready includes up to150ms browser polling. Fixture config has500ms delay in both versions; Firebase stub makes no auth/config request. Do not extrapolate to LIVE latency."
+  },
+  "flow": {
+    "environment": "Local Chrome emulation + synthetic Member/Firebase/AI fixture, fresh SQLite; not LIVE services or physical phones",
+    "controlled_delay_ms": {
+      "auth_config": 500,
+      "ai_config": 500
+    },
+    "label": "flow-final",
+    "checks": [
+      "Group/back/order/BackForward and compact back above grid PASS",
+      "Native Enter/back focus and mobile touch press feedback PASS",
+      "Search/double submit/all200/resize without reload/stale response PASS",
+      "Career popup/video/comic switches and scene reload PASS; no full video playback assertion",
+      "Long synthetic answer/full conclusion/disclosures without read-position jump/6width/composer PASS",
+      "Conversation/survey/draft across homepage/reload PASS",
+      "Network failure/retry same request_id PASS",
+      "Browser-mic synthetic transcript/manual send/cancel controls PASS; hardware not tested",
+      "Bootstrap failure/visible shell/disabled private actions/retry recovery PASS"
+    ],
+    "catalog_200": true,
+    "resize_requests": {
+      "before": 12,
+      "after": 12
+    },
+    "analysis": "PG-backed LIVE analysis not tested in SQLite. Saved five answers and visible retry/error PASS.",
+    "status": "PASS",
+    "js_errors": 0,
+    "physical_devices": "NOT_TESTED",
+    "live_ai": "NOT_TESTED",
+    "preview_ui": "NOT_TESTED_HERE"
+  },
+  "orange_banner": {
+    "before": {
+      "320": {
+        "banner": {
+          "w": 280,
+          "h": 422.46875,
+          "x": 20,
+          "y": 6525.828125
+        },
+        "copy": {
+          "w": 236,
+          "h": 232.96875,
+          "x": 42,
+          "y": 6617.828125
+        },
+        "title": {
+          "w": 236,
+          "h": 121.78125,
+          "x": 42,
+          "y": 6669.421875
+        },
+        "cta": {
+          "w": 236,
+          "h": 51.5,
+          "x": 42,
+          "y": 6868.796875
+        },
+        "overflow": false
+      },
+      "360": {
+        "banner": {
+          "w": 320,
+          "h": 362.078125,
+          "x": 20,
+          "y": 6113.671875
+        },
+        "copy": {
+          "w": 276,
+          "h": 172.578125,
+          "x": 42,
+          "y": 6205.671875
+        },
+        "title": {
+          "w": 276,
+          "h": 81.1875,
+          "x": 42,
+          "y": 6237.46875
+        },
+        "cta": {
+          "w": 276,
+          "h": 51.5,
+          "x": 42,
+          "y": 6396.25
+        },
+        "overflow": false
+      },
+      "390": {
+        "banner": {
+          "w": 350,
+          "h": 362.078125,
+          "x": 20,
+          "y": 6064.828125
+        },
+        "copy": {
+          "w": 306,
+          "h": 172.578125,
+          "x": 42,
+          "y": 6156.828125
+        },
+        "title": {
+          "w": 306,
+          "h": 81.1875,
+          "x": 42,
+          "y": 6188.625
+        },
+        "cta": {
+          "w": 306,
+          "h": 51.5,
+          "x": 42,
+          "y": 6347.40625
+        },
+        "overflow": false
+      },
+      "412": {
+        "banner": {
+          "w": 372,
+          "h": 362.078125,
+          "x": 20,
+          "y": 6081.5625
+        },
+        "copy": {
+          "w": 328,
+          "h": 172.578125,
+          "x": 42,
+          "y": 6173.5625
+        },
+        "title": {
+          "w": 328,
+          "h": 81.1875,
+          "x": 42,
+          "y": 6205.359375
+        },
+        "cta": {
+          "w": 328,
+          "h": 51.5,
+          "x": 42,
+          "y": 6364.140625
+        },
+        "overflow": false
+      },
+      "576": {
+        "banner": {
+          "w": 512,
+          "h": 350.890625,
+          "x": 22,
+          "y": 6131.265625
+        },
+        "copy": {
+          "w": 324.046875,
+          "h": 175.390625,
+          "x": 161.953125,
+          "y": 6179.265625
+        },
+        "title": {
+          "w": 324.046875,
+          "h": 84,
+          "x": 161.953125,
+          "y": 6211.0625
+        },
+        "cta": {
+          "w": 199.140625,
+          "h": 51.5,
+          "x": 170,
+          "y": 6382.65625
+        },
+        "overflow": false
+      },
+      "600": {
+        "banner": {
+          "w": 536,
+          "h": 1193.5,
+          "x": 22,
+          "y": 6171.765625
+        },
+        "copy": {
+          "w": 20.90625,
+          "h": 1097.5,
+          "x": 161.953125,
+          "y": 6219.765625
+        },
+        "title": {
+          "w": 20.90625,
+          "h": 336,
+          "x": 161.953125,
+          "y": 6350.546875
+        },
+        "cta": {
+          "w": 199.140625,
+          "h": 51.5,
+          "x": 310.859375,
+          "y": 6742.765625
+        },
+        "overflow": false
+      },
+      "640": {
+        "banner": {
+          "w": 576,
+          "h": 765.15625,
+          "x": 22,
+          "y": 6228.671875
+        },
+        "copy": {
+          "w": 60.90625,
+          "h": 669.15625,
+          "x": 161.953125,
+          "y": 6276.671875
+        },
+        "title": {
+          "w": 60.90625,
+          "h": 336,
+          "x": 161.953125,
+          "y": 6407.453125
+        },
+        "cta": {
+          "w": 199.140625,
+          "h": 51.5,
+          "x": 350.859375,
+          "y": 6585.5
+        },
+        "overflow": false
+      },
+      "760": {
+        "banner": {
+          "w": 696,
+          "h": 398.984375,
+          "x": 22,
+          "y": 6405.515625
+        },
+        "copy": {
+          "w": 180.90625,
+          "h": 302.984375,
+          "x": 161.953125,
+          "y": 6453.515625
+        },
+        "title": {
+          "w": 180.90625,
+          "h": 168,
+          "x": 161.953125,
+          "y": 6505.109375
+        },
+        "cta": {
+          "w": 199.140625,
+          "h": 51.5,
+          "x": 470.859375,
+          "y": 6579.25
+        },
+        "overflow": false
+      },
+      "768": {
+        "banner": {
+          "w": 704,
+          "h": 356.984375,
+          "x": 32,
+          "y": 4921.796875
+        },
+        "copy": {
+          "w": 188.90625,
+          "h": 260.984375,
+          "x": 171.953125,
+          "y": 4969.796875
+        },
+        "title": {
+          "w": 188.90625,
+          "h": 126,
+          "x": 171.953125,
+          "y": 5021.390625
+        },
+        "cta": {
+          "w": 199.140625,
+          "h": 51.5,
+          "x": 488.859375,
+          "y": 5074.53125
+        },
+        "overflow": false
+      },
+      "1280": {
+        "banner": {
+          "w": 1201,
+          "h": 205.59375,
+          "x": 32,
+          "y": 3951.234375
+        },
+        "copy": {
+          "w": 478.65625,
+          "h": 109.59375,
+          "x": 171.953125,
+          "y": 3999.234375
+        },
+        "title": {
+          "w": 478.65625,
+          "h": 42,
+          "x": 171.953125,
+          "y": 4031.03125
+        },
+        "cta": {
+          "w": 199.140625,
+          "h": 51.5,
+          "x": 985.859375,
+          "y": 4028.28125
+        },
+        "overflow": false
+      },
+      "1440": {
+        "banner": {
+          "w": 1280,
+          "h": 205.59375,
+          "x": 72.5,
+          "y": 3992.96875
+        },
+        "copy": {
+          "w": 478.65625,
+          "h": 109.59375,
+          "x": 212.453125,
+          "y": 4040.96875
+        },
+        "title": {
+          "w": 478.65625,
+          "h": 42,
+          "x": 212.453125,
+          "y": 4072.765625
+        },
+        "cta": {
+          "w": 199.140625,
+          "h": 51.5,
+          "x": 1105.359375,
+          "y": 4070.015625
+        },
+        "overflow": false
+      }
+    },
+    "after": {
+      "320": {
+        "banner": {
+          "w": 280,
+          "h": 362.28125,
+          "x": 20,
+          "y": 6525.828125
+        },
+        "copy": {
+          "w": 232,
+          "h": 186.78125,
+          "x": 44,
+          "y": 6609.828125
+        },
+        "title": {
+          "w": 232,
+          "h": 75.59375,
+          "x": 44,
+          "y": 6661.421875
+        },
+        "cta": {
+          "w": 232,
+          "h": 51.5,
+          "x": 44,
+          "y": 6812.609375
+        },
+        "overflow": false
+      },
+      "360": {
+        "banner": {
+          "w": 320,
+          "h": 342.484375,
+          "x": 20,
+          "y": 6113.671875
+        },
+        "copy": {
+          "w": 272,
+          "h": 166.984375,
+          "x": 44,
+          "y": 6197.671875
+        },
+        "title": {
+          "w": 272,
+          "h": 75.59375,
+          "x": 44,
+          "y": 6229.46875
+        },
+        "cta": {
+          "w": 272,
+          "h": 51.5,
+          "x": 44,
+          "y": 6380.65625
+        },
+        "overflow": false
+      },
+      "390": {
+        "banner": {
+          "w": 350,
+          "h": 342.484375,
+          "x": 20,
+          "y": 6064.828125
+        },
+        "copy": {
+          "w": 302,
+          "h": 166.984375,
+          "x": 44,
+          "y": 6148.828125
+        },
+        "title": {
+          "w": 302,
+          "h": 75.59375,
+          "x": 44,
+          "y": 6180.625
+        },
+        "cta": {
+          "w": 302,
+          "h": 51.5,
+          "x": 44,
+          "y": 6331.8125
+        },
+        "overflow": false
+      },
+      "412": {
+        "banner": {
+          "w": 372,
+          "h": 342.484375,
+          "x": 20,
+          "y": 6081.5625
+        },
+        "copy": {
+          "w": 324,
+          "h": 166.984375,
+          "x": 44,
+          "y": 6165.5625
+        },
+        "title": {
+          "w": 324,
+          "h": 75.59375,
+          "x": 44,
+          "y": 6197.359375
+        },
+        "cta": {
+          "w": 324,
+          "h": 51.5,
+          "x": 44,
+          "y": 6348.546875
+        },
+        "overflow": false
+      },
+      "576": {
+        "banner": {
+          "w": 512,
+          "h": 280.890625,
+          "x": 22,
+          "y": 6131.265625
+        },
+        "copy": {
+          "w": 464,
+          "h": 105.390625,
+          "x": 46,
+          "y": 6215.265625
+        },
+        "title": {
+          "w": 464,
+          "h": 37.796875,
+          "x": 46,
+          "y": 6247.0625
+        },
+        "cta": {
+          "w": 464,
+          "h": 51.5,
+          "x": 46,
+          "y": 6336.65625
+        },
+        "overflow": false
+      },
+      "600": {
+        "banner": {
+          "w": 536,
+          "h": 280.890625,
+          "x": 22,
+          "y": 6171.765625
+        },
+        "copy": {
+          "w": 488,
+          "h": 105.390625,
+          "x": 46,
+          "y": 6255.765625
+        },
+        "title": {
+          "w": 488,
+          "h": 37.796875,
+          "x": 46,
+          "y": 6287.5625
+        },
+        "cta": {
+          "w": 488,
+          "h": 51.5,
+          "x": 46,
+          "y": 6377.15625
+        },
+        "overflow": false
+      },
+      "640": {
+        "banner": {
+          "w": 576,
+          "h": 280.890625,
+          "x": 22,
+          "y": 6228.671875
+        },
+        "copy": {
+          "w": 528,
+          "h": 105.390625,
+          "x": 46,
+          "y": 6312.671875
+        },
+        "title": {
+          "w": 528,
+          "h": 37.796875,
+          "x": 46,
+          "y": 6344.46875
+        },
+        "cta": {
+          "w": 528,
+          "h": 51.5,
+          "x": 46,
+          "y": 6434.0625
+        },
+        "overflow": false
+      },
+      "760": {
+        "banner": {
+          "w": 696,
+          "h": 280.890625,
+          "x": 22,
+          "y": 6405.515625
+        },
+        "copy": {
+          "w": 648,
+          "h": 105.390625,
+          "x": 46,
+          "y": 6489.515625
+        },
+        "title": {
+          "w": 648,
+          "h": 37.796875,
+          "x": 46,
+          "y": 6521.3125
+        },
+        "cta": {
+          "w": 648,
+          "h": 51.5,
+          "x": 46,
+          "y": 6610.90625
+        },
+        "overflow": false
+      },
+      "768": {
+        "banner": {
+          "w": 704,
+          "h": 233.09375,
+          "x": 32,
+          "y": 4921.796875
+        },
+        "copy": {
+          "w": 584,
+          "h": 109.59375,
+          "x": 124,
+          "y": 4949.796875
+        },
+        "title": {
+          "w": 584,
+          "h": 42,
+          "x": 124,
+          "y": 4981.59375
+        },
+        "cta": {
+          "w": 199.140625,
+          "h": 51.5,
+          "x": 124,
+          "y": 5075.390625
+        },
+        "overflow": false
+      },
+      "1280": {
+        "banner": {
+          "w": 1201,
+          "h": 205.59375,
+          "x": 32,
+          "y": 3951.234375
+        },
+        "copy": {
+          "w": 793.90625,
+          "h": 109.59375,
+          "x": 167.953125,
+          "y": 3999.234375
+        },
+        "title": {
+          "w": 793.90625,
+          "h": 42,
+          "x": 167.953125,
+          "y": 4031.03125
+        },
+        "cta": {
+          "w": 199.140625,
+          "h": 51.5,
+          "x": 985.859375,
+          "y": 4028.28125
+        },
+        "overflow": false
+      },
+      "1440": {
+        "banner": {
+          "w": 1280,
+          "h": 205.59375,
+          "x": 72.5,
+          "y": 3992.96875
+        },
+        "copy": {
+          "w": 872.90625,
+          "h": 109.59375,
+          "x": 208.453125,
+          "y": 4040.96875
+        },
+        "title": {
+          "w": 872.90625,
+          "h": 42,
+          "x": 208.453125,
+          "y": 4072.765625
+        },
+        "cta": {
+          "w": 199.140625,
+          "h": 51.5,
+          "x": 1105.359375,
+          "y": 4070.015625
+        },
+        "overflow": false
+      }
+    },
+    "source": "PDF page7 / actual reproduced600px copy20.9px ->488px"
+  },
+  "recordings": {
+    "environment": "Local synthetic Member/AI fixture, Chrome viewport emulation; not LIVE AI or physical devices",
+    "controlled_delay_ms": {
+      "auth_config": 500,
+      "ai_config": 500
+    },
+    "label": "recordings",
+    "videos": {
+      "careers-1440": {
+        "file": "experience-careers-1440.mp4",
+        "seconds": 8.0,
+        "decoded_frames": 240,
+        "captured_frames": 50,
+        "first_timestamp": 1793802186.474687,
+        "last_timestamp": 1793802194.391471,
+        "timestamps_preserved": true,
+        "static_dwell_preserved": true
+      },
+      "chat-1440": {
+        "file": "experience-chat-1440.mp4",
+        "seconds": 8.23,
+        "decoded_frames": 247,
+        "captured_frames": 48,
+        "first_timestamp": 1793802200.291527,
+        "last_timestamp": 1793802208.441462,
+        "timestamps_preserved": true,
+        "static_dwell_preserved": true
+      },
+      "careers-390": {
+        "file": "experience-careers-390.mp4",
+        "seconds": 8.3,
+        "decoded_frames": 249,
+        "captured_frames": 86,
+        "first_timestamp": 1793802212.724807,
+        "last_timestamp": 1793802220.941533,
+        "timestamps_preserved": true,
+        "static_dwell_preserved": true
+      },
+      "chat-390": {
+        "file": "experience-chat-390.mp4",
+        "seconds": 8.26,
+        "decoded_frames": 248,
+        "captured_frames": 39,
+        "first_timestamp": 1793802224.441554,
+        "last_timestamp": 1793802232.608277,
+        "timestamps_preserved": true,
+        "static_dwell_preserved": true
+      }
+    },
+    "status": "PASS",
+    "js_errors": 0,
+    "recording": "Actual Page.screencastFrame; original timestamps, held static dwell; no simulated movement"
+  },
+  "production_before": {
+    "shell": 13404.90000000014,
+    "ready": 19073,
+    "requests": [
+      {
+        "path": "/api/auth/config",
+        "method": "GET",
+        "status": 200,
+        "ms": 300,
+        "timing": null
+      },
+      {
+        "path": "/api/ai/guest/session",
+        "method": "POST",
+        "status": 200,
+        "ms": 3581.1999999999534,
+        "timing": "db_connect;dur=1945.7, db_sql;dur=919.7, app;dur=3314.5, db_connections;desc=\"1\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+      },
+      {
+        "path": "/api/ai/sessions",
+        "method": "GET",
+        "status": 200,
+        "ms": 3584,
+        "timing": "db_connect;dur=1464.2, db_sql;dur=933.5, auth_verify;dur=2384.6, app;dur=3320.6, db_connections;desc=\"1\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+      },
+      {
+        "path": "/api/ai/config",
+        "method": "GET",
+        "status": 200,
+        "ms": 5670.90000000014,
+        "timing": "db_connect;dur=2711.6, db_sql;dur=1798.0, auth_verify;dur=2296.9, app;dur=5407.6, db_connections;desc=\"2\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+      },
+      {
+        "path": "/api/ai/sessions",
+        "method": "POST",
+        "status": 201,
+        "ms": 5553.600000000093,
+        "timing": "db_connect;dur=1327.5, db_sql;dur=2632.9, auth_verify;dur=2200.2, app;dur=5273.8, db_connections;desc=\"1\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+      }
+    ],
+    "resources": [
+      {
+        "host": "cdn.jsdelivr.net",
+        "path": "/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
+        "ms": 0,
+        "start": 2987.8000000000466,
+        "bytes": 0
+      },
+      {
+        "host": "labanhuongnghiep.vercel.app",
+        "path": "/assets/style.css",
+        "ms": 52.89999999990687,
+        "start": 2987.9000000001397,
+        "bytes": 5050
+      },
+      {
+        "host": "labanhuongnghiep.vercel.app",
+        "path": "/assets/chat.css",
+        "ms": 72.10000000009313,
+        "start": 2988.3000000000466,
+        "bytes": 8419
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "path": "/npm/marked@15.0.12/marked.min.js",
+        "ms": 46.89999999990687,
+        "start": 2988.4000000001397,
+        "bytes": 13252
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "path": "/npm/dompurify@3.3.0/dist/purify.min.js",
+        "ms": 70,
+        "start": 2988.5,
+        "bytes": 8084
+      },
+      {
+        "host": "labanhuongnghiep.vercel.app",
+        "path": "/assets/chat.js",
+        "ms": 324.5,
+        "start": 2988.7000000001863,
+        "bytes": 17351
+      },
+      {
+        "host": "labanhuongnghiep.vercel.app",
+        "path": "/assets/survey-result.js",
+        "ms": 269.10000000009313,
+        "start": 3319,
+        "bytes": 2018
+      },
+      {
+        "host": "labanhuongnghiep.vercel.app",
+        "path": "/assets/firebase-client.js",
+        "ms": 157.39999999990687,
+        "start": 3319.100000000093,
+        "bytes": 300
+      },
+      {
+        "host": "labanhuongnghiep.vercel.app",
+        "path": "/assets/mic-recorder.js",
+        "ms": 327.5999999998603,
+        "start": 3319.2000000001863,
+        "bytes": 2606
+      },
+      {
+        "host": "labanhuongnghiep.vercel.app",
+        "path": "/assets/chat-journey.js",
+        "ms": 156.0999999998603,
+        "start": 3319.4000000001397,
+        "bytes": 300
+      },
+      {
+        "host": "labanhuongnghiep.vercel.app",
+        "path": "/assets/ai-access.js",
+        "ms": 357.5,
+        "start": 3319.4000000001397,
+        "bytes": 925
+      },
+      {
+        "host": "labanhuongnghiep.vercel.app",
+        "path": "/assets/career-question.js",
+        "ms": 386.89999999990687,
+        "start": 3319.600000000093,
+        "bytes": 1076
+      },
+      {
+        "host": "labanhuongnghiep.vercel.app",
+        "path": "/assets/story-journey.js",
+        "ms": 349.5999999998603,
+        "start": 3319.7000000001863,
+        "bytes": 1607
+      },
+      {
+        "host": "labanhuongnghiep.vercel.app",
+        "path": "/assets/navigation-actions.js",
+        "ms": 327.80000000004657,
+        "start": 3319.8000000000466,
+        "bytes": 1431
+      },
+      {
+        "host": "labanhuongnghiep.vercel.app",
+        "path": "/assets/mobile-chat.js",
+        "ms": 351.60000000009313,
+        "start": 3320,
+        "bytes": 2968
+      },
+      {
+        "host": "labanhuongnghiep.vercel.app",
+        "path": "/assets/interaction-motion.js",
+        "ms": 61.4000000001397,
+        "start": 3673.5,
+        "bytes": 300
+      },
+      {
+        "host": "labanhuongnghiep.vercel.app",
+        "path": "/assets/interaction-motion.css",
+        "ms": 37.39999999990687,
+        "start": 3736.4000000001397,
+        "bytes": 300
+      },
+      {
+        "host": "labanhuongnghiep.vercel.app",
+        "path": "/assets/mobile-chat.css",
+        "ms": 303,
+        "start": 3737.4000000001397,
+        "bytes": 2100
+      },
+      {
+        "host": "www.gstatic.com",
+        "path": "/firebasejs/12.19.0/firebase-app.js",
+        "ms": 0,
+        "start": 4045.600000000093,
+        "bytes": 0
+      },
+      {
+        "host": "www.gstatic.com",
+        "path": "/firebasejs/12.19.0/firebase-auth.js",
+        "ms": 0,
+        "start": 4046,
+        "bytes": 0
+      }
+    ],
+    "nav": [
+      {
+        "ttfb": 41,
+        "dom": 3745.7000000001863,
+        "load": 4042.600000000093
+      }
+    ],
+    "quota": "Khách · còn 8/8 lượt",
+    "notice": "Đang mở góc trò chuyện của bạn…",
+    "chatVisible": true,
+    "home": {
+      "title": "Bee | La Bàn Hướng Nghiệp",
+      "hero": true,
+      "target": "/ai-career-advisor?mode=career_discovery",
+      "nav": [
+        {
+          "ttfb": 160.5,
+          "dom": 1115.7999999998137,
+          "load": 1445.8999999999069
+        }
+      ]
+    },
+    "environment": "Production, Chrome fresh isolated Guest, one normal entry; no AI messages, no quota reset",
+    "js_errors": 0,
+    "live_ai": "NOT_CALLED",
+    "cold_start": "NOT_DETERMINED",
+    "database_and_search_llm": "No server log access for separate LIVE stages; browser Server-Timing recorded where supplied"
+  },
+  "production_ai_attempt": {
+    "environment": "Unchanged Production910d4a2, same isolated QA Guest as baseline probe; five synthetic answers and at most one chat message, not real user data",
+    "status": "BLOCKED",
+    "reason": "QA_GUEST_NOT_RESTORED_NO_REPLACEMENT_CREATED"
+  },
+  "protected_unchanged_files_sha256": {
+    "public/assets/hero-3d.css": "450fd7dff6128cd0d5d184a7039fdeb73e414ad658651be0768bf67cde87a1cf",
+    "public/assets/hero-3d.js": "26c38c8a7718f00d942ee10a27a7e73bb1af8864500d4c2b205db2b51e9ce053",
+    "public/assets/hero-vtv-videos.js": "87f9feb7d3aa9aa118e0c1858e405177142e54583e6e764b02b970db71a1bfa4",
+    "public/assets/home-vtv-videos.js": "34a1254c1201c3cd3f7cc788400c470bcf371b224864312e78a556b8559a8cf5",
+    "data/career-videos.json": "3332949119ce274f17f5d29f222cc00d5a977399f25b12d27f4918583b97d51f"
+  },
+  "hero_markup_identical": true,
+  "tests": "12 Python +7subtests,13Node PASS",
+  "new_live_ai": "BLOCKED_NOT_MEASURED",
+  "physical_devices": "NOT_TESTED",
+  "catalog_video_evidence": "200 catalog preserved; previous playback evidence inherited, not replayed200. This run verifies Video/Comic UI, not fresh player LIVE200."
+}

@@ -1,5 +1,9 @@
 # Bộ nhớ dự án: Website Hướng nghiệp KHKT 2027
 
+## Bee — hiệu năng và UI theo PDF, 04/11/2026
+
+Nhánh riêng `feat/bee-performance-ui-20261104` từ `9180f69`; giữ các worktree/local khác. Production đọc được là `dpl_AW6BEFNsqsZ4FEeTdBZxDiqBrcji` / `910d4a2`, không thay đổi. Một lượt Guest QA thật cho thấy config 5.67s / 2 kết nối DB và shell ẩn chờ auth/config. `7fc2726` cho shell HTML sớm, reuse một kết nối trong config request và tải catalog có hủy/query snapshot/cache công khai; `40c07fc` sửa chuyển home→chat nhanh tạo phiên mới, vẫn GET kiểm owner. UI gọn nhóm/chat, back nhỏ phía trên; đọc đủ 11 trang PDF, tái hiện banner cam tại 600px chỉ còn 20.9px cho chữ và sửa lên 488px. Sáu width chính + năm width bổ sung, 12 Python + 7 subtests, 13 Node và các luồng UI PASS, 0 JS exception; có 54 ảnh/clip. DOM shell median 571→32ms trong fixture; controls ready không đổi, không khẳng định AI/Neon LIVE nhanh hơn. Guest cookie QA không restore được nên dừng đo AI, không thay UID/reset quota. Hero và dữ liệu200 giữ hash. Chỉ commit nhánh và Preview; chưa main/Production. Chi tiết `docs/bee-experience-checkpoint.md`; receipt Preview ghi riêng sau.
+
 ## UI cuối: lưới nhóm chung PC/mobile và popup đầy đủ — 2026-10-31
 
 Hậu kiểm cuối: Preview `https://quocan4-g6cyh2wi1-khkt3.vercel.app`, deployment `dpl_EVzJzsAG9SZnV4Nx3omtUecyV5WY` READY/target null, runtime `bb469a2778beb038e7a39c7f89a9eff90a9cfc63`.6width UI/rapid/focus/keyboard/reduced-motion/nooverflow và Member đã lưu/toolbar PASS; popup390/1440 đủ29 giá trị/mẫu và action đúng nghề. Kế thừa QA popup6width, gửi DeepSeek/nháp/thảo luận và1video mẫu từ13e65ed (chênh runtime chỉ1dòng CSS toolbar). Guest QA cũ401 BLOCKED, không reset/thay Guest; phần cứng thật chưa thử. Project env/Production/main giữ nguyên. Xem `docs/ui-ux-final-checkpoint.md`; tài liệu hậu kiểm commit riêng sau runtime.

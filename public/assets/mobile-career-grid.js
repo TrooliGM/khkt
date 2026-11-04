@@ -19,7 +19,7 @@ const paths=[
 ];
 function icon(index){const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');const p=document.createElementNS(svg.namespaceURI,'path');p.setAttribute('d',paths[index%paths.length]);svg.append(p);return svg;}
 function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;}
-export function renderMobileCareers(host,{categories,category='',items=null,kind='career',onSelect,onBack,onCareer,href,loading=false}){
+export function renderMobileCareers(host,{categories,category='',items=null,kind='career',onSelect,onBack,onCareer,href,loading=false,compactBack=false,loadingLabel=true}){
   const hadFocus=host.contains(document.activeElement);
   host.classList.add('mobile-career-grid');host.replaceChildren();
   host.setAttribute('aria-busy',String(loading));
@@ -32,7 +32,7 @@ export function renderMobileCareers(host,{categories,category='',items=null,kind
     }
     revealGrid(host);return;
   }
-  if(selected){
+  if(selected&&!compactBack){
     const back=el('button','mobile-grid-back');back.type='button';back.dataset.mobileBack=category;
     // Vị trí tường minh giữ đúng ô A, các thẻ còn lại tự lấp những ô trống.
     const columns=wideCareers.matches?4:mobileCareers.matches?2:3;
@@ -59,7 +59,7 @@ export function renderMobileCareers(host,{categories,category='',items=null,kind
       card.append(video,title,comic);host.append(card);
     }
   }
-  if(loading)host.append(el('p','mobile-grid-loading','Đang tải nghề…'));
+  if(loading){if(loadingLabel)host.append(el('p','mobile-grid-loading','Đang tải nghề…'));}
   else if(!items.length)host.append(el('p','mobile-grid-empty','Chưa có nghề phù hợp. Em thử từ khóa khác nhé.'));
   if(hadFocus)host.querySelector('[data-mobile-back]')?.focus({preventScroll:true});
   revealGrid(host);

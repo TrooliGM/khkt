@@ -26,6 +26,7 @@ if(location.hostname==='127.0.0.1')sessionStorage.setItem('__fixture_login','1')
 '''
 
 async def shot(b,name,selector=None):
+ await asyncio.sleep(.2)
  p={'format':'png','captureBeyondViewport':True}
  if selector:
   await b.evaluate('document.querySelector('+json.dumps(selector)+').scrollIntoView({block:"start",behavior:"instant"})')

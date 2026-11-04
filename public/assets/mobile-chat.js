@@ -1,7 +1,7 @@
 // Chỉ tổ chức DOM đã được làm sạch. Không sửa nội dung, gọi model hay ghi hội thoại.
 import {reveal} from './interaction-motion.js';
 export const mobileChat=matchMedia('(max-width: 760px)');
-const link=document.createElement('link');link.rel='stylesheet';link.href='/assets/mobile-chat.css?v=1';document.head.append(link);
+if(!document.querySelector('link[href^="/assets/mobile-chat.css"]')){const link=document.createElement('link');link.rel='stylesheet';link.href='/assets/mobile-chat.css?v=1';document.head.append(link);}
 const records=new WeakMap(),opened=new Map();
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/^\s*[\d.()\-:]+\s*/,'').trim();
 const protectedTitle=s=>/^(ket luan|tom lai|tom tat|nguon|luu y|dieu can nho|loi khuyen cuoi|buoc tiep theo)/.test(norm(s));
