@@ -42,3 +42,31 @@ Firebase là stub nên không gọi auth/config; delay cấu hình chỉ thực 
 54 ảnh/clip tại `docs/qa/bee-experience-20261104/`, có manifest hash. Bốn clip thực tế dài 8.00/8.23/8.30/8.26 giây từ Chrome compositor, giữ timestamp giữa các frame. Đã xem frame đối chiếu banner, nhóm, disclosure và ô nhập. Đây là QA mô phỏng, chưa phải nghiệm thu của người dùng hay thiết bị thật. Chi tiết: `docs/bee-experience-qa.json`.
 
 Tiếp theo: commit giao diện và tạo Preview; đối chiếu source, Production và fingerprints project/env/auth. Nếu Vercel Authentication chặn, ghi BLOCKED riêng; không dùng local PASS thay cho Preview.
+
+
+## Preview đã tạo — không phát hành Production
+
+- URL: https://khkt-3onk6pieq-khkt3.vercel.app/
+- Deployment: `dpl_GUHDwJUF2fEZPQhVqyqfBCeo2R5U`, READY, target null.
+- Runtime SHA: `395e9fcdd54407fcce1be43fcc1fca8c75289c1a`, nhánh `feat/bee-performance-ui-20261104`, gitDirty0, 116/116 file source khớp.
+- Project thực tế: `khkt3/khkt`, ID `prj_ZYNrx6mJp1SUWEX7vGO8c98G7489` (giữ project cũ đã đổi tên, không tạo project). Kế thừa Preview đầy đủ `dpl_8Kc2rgx6YijmC8zLac4ALnBPeDWY`, không dùng môi trường QA/SQLite/demo để deploy.
+- URL thật HTTP302; Chrome157 chuyển tới `https://vercel.com/login`, không có Hero trong DOM. **Preview UI BLOCKED**, không coi READY/source hash hoặc local PASS là nghiệm thu Preview. Không bật bypass/tắt Authentication.
+- Production vẫn `dpl_AW6BEFNsqsZ4FEeTdBZxDiqBrcji` / `910d4a24269acebb9d15d134505242de2bcf4fce`; origin/main vẫn `775019cf70c52fc5090a2eeedf142ebbfe82f4bb`. Fingerprints project/env/auth không đổi. Không push/merge main hoặc deploy Production.
+- Chưa có số đo LIVE sau sửa cho DeepSeek/DDGS/phân tích 5 câu. Không khẳng định giảm thời gian mô hình hay hoàn thành kiểm tra LIVE. Thiết bị/mic/OS keyboard thật và Google/Member LIVE mới chưa kiểm. Kế thừa bằng chứng video cũ, không phát lại200.
+- Một Guest QA riêng qua luồng Production bình thường tạo một hội thoại tạm để đo; không gửi câu hỏi AI tại Production, không thay danh tính/reset quota. Các câu trả lời/AI/mic tổng hợp chỉ dùng trong tests/, không đưa lên website.
+- Receipt: `docs/bee-experience-preview.json`. Commit hậu kiểm tài liệu sau runtime không được coi là SHA đang chạy.
+
+## Các file runtime đã sửa
+
+- `app.py`: reuse kết nối trong config request; giữ API và transaction/quyền hiện có.
+- `deepseek_client.py`: chỉ thêm thời gian `llm_completion`, không đổi payload/model/prompt.
+- `chat.html`, `public/chat.html`: shell kết nối sớm, trạng thái lỗi/retry và CSS nạp sớm.
+- `index.html`, `public/index.html`: link CSS mới và phiên bản module nghề; Hero markup nguyên vẹn.
+- `public/assets/chat.js`: trạng thái khởi tạo, timeout request thường và khôi phục hội thoại khi chuyển nhanh.
+- `public/assets/career-library.js`: snapshot/hủy/tải nghề, back nhỏ, focus và trạng thái tải.
+- `public/assets/career-results.js`: tải tối đa3trang đồng thời, giữ thứ tự, cache catalog công khai có giới hạn.
+- `public/assets/bee-experience.css`: giao diện Khám phá/chat và responsive About/banner cam, không CSS Hero.
+- `public/assets/mobile-career-grid.js`: tùy chọn compactBack/loadingLabel; Truyện dùng mặc định cũ.
+- `public/assets/mobile-chat.js`, `public/assets/interaction-motion.js`: tránh chèn link CSS đã có; logic accordion/animation không đổi.
+
+Các file tests/, checkpoint, bộ nhớ/quyết định, receipt và54ảnh/clip chỉ phục vụ QA/tài liệu; đã xác minh loại khỏi deployment.

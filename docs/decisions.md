@@ -347,3 +347,6 @@ Người dùng cung cấp HTMLthamchiếu và yêu cầu đọc/chạy trước 
 Người dùng yêu cầu bỏ controls, giữ thiết kế3D và chỉđổi3videoHero. Đã tách hero-vtv-videos.js khỏi sectiondưới/catalog200. Chọn phi công/báochí/mỹthuật từVTV24chínhthức; kếtquả IFrame thực ownerblocked được ưu tiên hơn metadata playableInEmbedtrue, chuyển cả3thành nativeanchornguồn. Khôngcốvượtchặn hoặc đưa3thẻ lỗi vào modal. Giữreducedmotion, chỉcommitnhánh/Preview, khôngProduction/main/API/DB/quota. Xem docs/bee-hero-careers-checkpoint.md.
 
 Preview910d4a2 READY/source114khớp, vẫnAuth302 nên chưa nghiệmthuUIđãdeploy. Giữpolicynguồnchínhthức cho3nhúng bịpublisherchặn, khôngbypass; Production/main/cấuhình nguyêntrạng. Receipt docs/bee-hero-careers-preview.json.
+
+
+Preview Bee experience chỉ là bản chờ duyệt: source395e9fc/116file đúng và READY nhưng VercelAuth302 chặn UI. Giữ bảo vệ và cấu hình, không promote/Production/main. Không dùng số đo DOM shell fixture571→32ms để khẳng định AI/Neon nhanh hơn; cần phiên Preview có quyền và QA LIVE riêng trước nghiệm thu hiệu năng toàn hành trình.

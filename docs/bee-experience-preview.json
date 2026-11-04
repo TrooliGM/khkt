@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-04",
+  "deployment": {
+    "id": "dpl_GUHDwJUF2fEZPQhVqyqfBCeo2R5U",
+    "url": "https://khkt-3onk6pieq-khkt3.vercel.app",
+    "state": "READY",
+    "target": null,
+    "project_id": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+    "source_sha": "395e9fcdd54407fcce1be43fcc1fca8c75289c1a",
+    "git_dirty": "0",
+    "source_files_verified": 116,
+    "production_unchanged": true,
+    "project_env_and_auth_config_unchanged": true,
+    "url_http": 302,
+    "url_requires_vercel_authentication": true,
+    "runtime_ui_check": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION"
+  },
+  "browser": {
+    "requested_url": "https://khkt-3onk6pieq-khkt3.vercel.app",
+    "deployment": "dpl_GUHDwJUF2fEZPQhVqyqfBCeo2R5U",
+    "source_sha": "395e9fcdd54407fcce1be43fcc1fca8c75289c1a",
+    "browser": {
+      "protocolVersion": "1.3",
+      "product": "Chrome/157.0.8103.38",
+      "revision": "@a733b5afbb3ba618844ff8876b89ad1a774b2f18",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+      "jsVersion": "15.7.112.23"
+    },
+    "landed_origin": "https://vercel.com",
+    "landed_path": "/login",
+    "title": "",
+    "hero_reference_count": 0,
+    "runtime_ui": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION"
+  },
+  "production_before_and_after": {
+    "id": "dpl_AW6BEFNsqsZ4FEeTdBZxDiqBrcji",
+    "sha": "910d4a24269acebb9d15d134505242de2bcf4fce",
+    "url": "https://labanhuongnghiep.vercel.app/"
+  },
+  "main_sha": "775019cf70c52fc5090a2eeedf142ebbfe82f4bb",
+  "branch": "feat/bee-performance-ui-20261104",
+  "worktree": "D:\\ui-resources\\bee-hero-reference-20261103",
+  "commits": {
+    "performance": "7fc2726",
+    "restore_navigation": "40c07fc",
+    "runtime_ui": "395e9fcdd54407fcce1be43fcc1fca8c75289c1a"
+  },
+  "pass": [
+    "12 Python +7subtests;13 Node",
+    "Chrome local6required+5intermediate widths;0JSexceptions",
+    "Synthetic Member survey/draft/long answer/retry/mic/disclosures and navigation",
+    "Preview READY, target null,116sourcefilehashes exact",
+    "Existing project/env/auth config and Production preserved"
+  ],
+  "blocked": [
+    "Actual deployed UI:302 and real Chrome Vercel login",
+    "LIVE model/search/analysis before-after: same QA Guest could not be restored; no replacement/reset used"
+  ],
+  "not_tested": [
+    "Physical phones/OS keyboard/microphone",
+    "New Firebase Google/Member LIVE login",
+    "Fresh200video LIVE playback (prior evidence inherited)"
+  ],
+  "database": "No migration/schema/env/URL changes or quota reset. One ordinary isolated QA Guest navigation on unchanged Production created its own temporary conversation; no AI chat questions consumed there. Other database writes only in disposable local SQLite UI tests."
+}
