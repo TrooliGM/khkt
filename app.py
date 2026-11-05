@@ -32,7 +32,7 @@ app = FastAPI(title="Bee | La Bàn Hướng Nghiệp", version="0.1.0")
 @app.middleware('http')
 async def request_performance(request, call_next):
     from advisor.performance import current, RequestPerformance, measure
-    state=RequestPerformance(reuse=request.url.path in ('/api/ai/config','/api/ai/sessions') or request.url.path.startswith('/api/ai/sessions/'))
+    state=RequestPerformance(reuse=request.url.path in ('/api/ai/config','/api/ai/sessions','/api/ai/chat','/api/ai/guest/session') or request.url.path.startswith('/api/ai/sessions/'))
     token=current.set(state)
     try:
         if (os.getenv('VERCEL_ENV')=='preview' and os.getenv('ADVISOR_READ_ONLY_PREVIEW')=='true'

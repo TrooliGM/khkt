@@ -298,15 +298,15 @@ async def chat(payload: ChatInput, request: Request, user=Depends(require_user))
     is_guest = user.get("provider") == "anonymous"
     store = get_store()
     reservation = None
-    store.get(uid, session_id)  # Ownership before rate/quota/provider calls.
+    await asyncio.to_thread(store.get,uid,session_id)  # Ownership before rate/quota/provider calls.
     try:
         async with asyncio.timeout(90):
             async with lock_for(session_id):
-                current = store.get(uid, session_id)
+                current = await asyncio.to_thread(store.get,uid,session_id)
                 if needs_survey(current):
                     raise HTTPException(409, "Em hãy hoàn thành khảo sát trước khi tư vấn nhé.")
                 if completed_answer(current, request_id, payload.message):
-                    return {"session": current, "duplicate": True, "pipeline":"saved_response", "guest_quota": guest_usage(user)}
+                    return {"session": current, "duplicate": True, "pipeline":"saved_response", "guest_quota": await asyncio.to_thread(guest_usage,user)}
                 if len(current["messages"]) >= 501:
                     raise HTTPException(409, "Phiên đã dài. Bạn hãy tạo cuộc trò chuyện mới nhé.")
                 if not demo_mode() and not os.getenv("DEEPSEEK_API_KEY", "").strip():
@@ -318,9 +318,9 @@ async def chat(payload: ChatInput, request: Request, user=Depends(require_user))
                             raise HTTPException(503, "Chế độ khách cần PostgreSQL và migration quota.")
                         reservation = await asyncio.to_thread(reserve_guest_request, uid, session_id, request_id, payload.message, is_guest)
                         if not reservation["new_reservation"]:
-                            current = store.get(uid, session_id)
+                            current = await asyncio.to_thread(store.get,uid,session_id)
                             if completed_answer(current, request_id, payload.message):
-                                return {"session": current, "duplicate": True, "pipeline":"saved_response", "guest_quota": guest_usage(user)}
+                                return {"session": current, "duplicate": True, "pipeline":"saved_response", "guest_quota": await asyncio.to_thread(guest_usage,user)}
                             raise HTTPException(409, {"code": "GUEST_REQUEST_PENDING" if reservation['status'] == 'reserved' else "GUEST_REQUEST_COMPLETED",
                                 "message": "Yêu cầu này đang xử lý hoặc đã hoàn thành. Hãy tải lại cuộc trò chuyện trước khi thử gửi lại."})
                     state = {"uid": uid, "session_id": session_id, "request_id": request_id, "message": payload.message}
@@ -329,18 +329,18 @@ async def chat(payload: ChatInput, request: Request, user=Depends(require_user))
                     from .rollout import search_allowed
                     state['web_search_allowed']=search_allowed(user)
                     result = await advisor_graph.ainvoke(state)
-                return {"session": result["session"], "duplicate": False, "pipeline":"task41", "guest_quota": guest_usage(user)}
+                return {"session": result["session"], "duplicate": False, "pipeline":"task41", "guest_quota": await asyncio.to_thread(guest_usage,user)}
     except BaseException as error:
         # Lỗi sau COMMIT có thể xảy ra do mạng/response/graph. Đọc lại trước khi
         # hoàn lượt; câu trả lời và status completed đã được commit nguyên tử.
         if reservation and reservation.get('new_reservation'):
             try:
                 await asyncio.shield(asyncio.to_thread(finish_guest_request, uid, request_id, False, reservation['reservation_token']))
-                current = store.get(uid, session_id)
+                current = await asyncio.to_thread(store.get,uid,session_id)
                 if completed_answer(current, request_id, payload.message):
                     if isinstance(error, asyncio.CancelledError):
                         raise error
-                    return {"session": current, "duplicate": True, "pipeline":"saved_response", "guest_quota": guest_usage(user)}
+                    return {"session": current, "duplicate": True, "pipeline":"saved_response", "guest_quota": await asyncio.to_thread(guest_usage,user)}
             except asyncio.CancelledError:
                 raise
             except Exception as settlement_error:

@@ -13,6 +13,7 @@ from pydantic import BaseModel, ConfigDict, Field, StrictInt
 
 from career_library import find_career, normalize_search
 from deepseek_client import post_completion, model_name
+from .performance import timed
 
 logger = logging.getLogger(__name__)
 
@@ -60,6 +61,7 @@ def _contains(text, quote):
     return bool(quote.strip()) and normal(quote) in normal(text)
 
 
+@timed('navigation_review')
 async def review_navigation(state, answer, actions):
     """Return only a subset of server-canonical actions, plus a safe result code."""
     if not actions:

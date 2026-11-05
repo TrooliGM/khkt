@@ -21,6 +21,10 @@ def postgres_connection():
     # Serialize reuse within one request. No global pool, identity cache or open transaction during AI.
     with state.lock if reuse else nullcontext():
         connection=state.db if reuse else None
+        # An idle connection may be closed during provider I/O. Recovery/quota
+        # settlement must reconnect rather than reuse an unusable connection.
+        if connection is not None and (connection.closed or getattr(connection,'broken',False)):
+            connection.close();connection=None;state.db=None
         own=connection is None
         if own:
             with measure('db_connect'):
