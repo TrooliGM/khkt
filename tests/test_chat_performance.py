@@ -1,5 +1,9 @@
 """Real local PostgreSQL; no provider requests or Production connection strings."""
 import os,re,unittest
+import psycopg
+import io,json
+from contextlib import redirect_stdout
+from uuid import uuid4
 from contextlib import contextmanager
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import quote
@@ -67,6 +71,56 @@ class NavigationStorageTests(unittest.TestCase):
             except HTTPException as e:return e.status_code
         with ThreadPoolExecutor(2) as pool:self.assertEqual(sorted(pool.map(create,range(2))),[201,409])
         self.assertEqual(len(store.list('capacity')),100)
+    def test_pipeline_startup_flushes_settings_and_keeps_nested_rollback(self):
+        state=RequestPerformance(reuse=True);token=current.set(state)
+        try:
+            with pg.postgres_connection() as db:
+                self.assertEqual(int(db.pgconn.pipeline_status),0)
+                for key,value in [('statement_timeout','10s'),('lock_timeout','3s'),('idle_in_transaction_session_timeout','15s')]:
+                    self.assertEqual(db.execute('SELECT current_setting(%s) AS value',(key,)).fetchone()['value'],value)
+                db.execute("INSERT INTO advisor_sessions VALUES ('nested','owner','outer','0','0','[]','{}','')")
+                with self.assertRaises(ValueError):
+                    with pg.postgres_connection() as nested:
+                        self.assertIs(nested,db)
+                        nested.execute("UPDATE advisor_sessions SET title='inner' WHERE id='nested'")
+                        raise ValueError('rollback inner')
+                self.assertEqual(db.execute("SELECT title FROM advisor_sessions WHERE id='nested'").fetchone()['title'],'outer')
+            self.assertEqual(int(state.db.info.transaction_status),0)
+            self.assertIn('db_transaction_start',state.values)
+        finally:state.close();current.reset(token)
+    def test_startup_failure_never_yields_and_connection_can_recover(self):
+        state=RequestPerformance(reuse=True);token=current.set(state)
+        try:
+            with pg.postgres_connection():pass
+            original=state.db.execute;yielded=False
+            def invalid_settings(query,*args,**kwargs):
+                if 'set_config' in query:return original("SELECT set_config('statement_timeout','invalid',true)")
+                return original(query,*args,**kwargs)
+            with patch.object(state.db,'execute',invalid_settings):
+                with self.assertRaises(psycopg.errors.InvalidParameterValue):
+                    with pg.postgres_connection():yielded=True
+            self.assertFalse(yielded)
+            with pg.postgres_connection() as db:self.assertEqual(db.execute('SELECT 1 AS ok').fetchone()['ok'],1)
+        finally:state.close();current.reset(token)
+    def test_opt_in_trace_correlates_sql_and_never_logs_chat_or_identity(self):
+        self.client.post('/api/ai/guest/session')
+        sid=self.client.post('/api/ai/sessions',json={}).json()['session']['id'];rid=str(uuid4())
+        output=io.StringIO()
+        with patch.dict(os.environ,{'BEE_AI_TRACE_TIMING':'true'}),redirect_stdout(output):
+            reply=self.client.post('/api/ai/chat',json={'session_id':sid,'request_id':rid,'message':'PRIVATE_QA_MESSAGE'})
+        self.assertEqual(reply.status_code,200)
+        self.assertEqual(reply.headers['x-bee-request-id'],rid)
+        text=output.getvalue();rows=[json.loads(line) for line in text.splitlines()]
+        self.assertTrue(rows);self.assertTrue(all(r['request_id']==rid for r in rows))
+        self.assertNotIn('PRIVATE_QA_MESSAGE',text);self.assertNotIn(sid,text)
+        self.assertNotIn('postgresql',text);self.assertNotIn('cookie',text.lower())
+        summary=next(r for r in rows if r['event']=='bee_ai_timing')
+        self.assertEqual(summary['db_queries'],sum(r.get('stage')=='db_sql' for r in rows))
+        self.assertTrue(any(r.get('stage')=='db_commit' for r in rows))
+        self.assertTrue(all(r['end_ms']>=r['start_ms']>=0 for r in rows if r['event']=='bee_ai_span'))
+        output=io.StringIO()
+        with redirect_stdout(output):self.client.get('/api/ai/config')
+        self.assertEqual(output.getvalue(),'')
     def test_request_connection_and_identity_never_shared(self):
         clients=[self.client,TestClient(app,client=('127.0.0.2',1))]
         try:
@@ -77,3 +131,17 @@ class NavigationStorageTests(unittest.TestCase):
             self.assertEqual(len(b.get('/api/ai/sessions').json()['items']),0)
             self.assertEqual(a.get('/api/ai/sessions/'+sid).status_code,200)
         finally:clients[1].close()
+
+class TimingSafetyTests(unittest.TestCase):
+    def test_failed_trace_sink_does_not_change_request_outcome(self):
+        state=RequestPerformance(trace=True)
+        with patch('builtins.print',side_effect=BrokenPipeError):state.emit_trace(200)
+    def test_trace_is_bounded_and_off_by_default(self):
+        from advisor.performance import measure
+        for enabled in (False,True):
+            state=RequestPerformance(trace=enabled);token=current.set(state)
+            try:
+                for _ in range(200):
+                    with measure('db_sql'):pass
+                self.assertEqual(len(state.events),160 if enabled else 0)
+            finally:current.reset(token)

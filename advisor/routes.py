@@ -294,6 +294,9 @@ def completed_answer(session, request_id, message):
 @router.post("/api/ai/chat")
 async def chat(payload: ChatInput, request: Request, user=Depends(require_user)):
     session_id, request_id = str(payload.session_id), str(payload.request_id)
+    from .performance import current
+    timing=current.get()
+    if timing is not None:timing.request_id=request_id
     uid = user["uid"]
     is_guest = user.get("provider") == "anonymous"
     store = get_store()

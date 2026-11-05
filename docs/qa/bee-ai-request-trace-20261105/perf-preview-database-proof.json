@@ -1,0 +1,18 @@
+{
+  "status": "PASS_READ_ONLY",
+  "project": "frosty-math-90753534",
+  "branch_id": "br-morning-tooth-aznv081q",
+  "branch_name": "task41-preview-schema-20261025",
+  "database": "neondb",
+  "role": "task41_preview_app",
+  "endpoint_id": "ep-lingering-boat-azb3i7ln",
+  "production_branch_id": "br-delicate-wave-azxcb1jo",
+  "distinct_from_production": true,
+  "schema_ready": true,
+  "app_table_privileges_ready": true,
+  "read_only_startup_enforced": true,
+  "tls": true,
+  "sql_writes": 0,
+  "migration": false,
+  "created_database": false
+}

@@ -2,7 +2,7 @@
 """Kết nối PostgreSQL (Neon) cho La Bàn."""
 
 import os
-from contextlib import contextmanager, nullcontext
+from contextlib import contextmanager, nullcontext, ExitStack
 
 import psycopg
 from psycopg.rows import dict_row
@@ -15,7 +15,7 @@ def postgres_connection():
     if not database_url.startswith(("postgresql://", "postgres://")):
         raise RuntimeError("DATABASE_URL chưa được cấu hình cho PostgreSQL.")
 
-    from .performance import current, measure, TimingCursor
+    from .performance import current, measure, TimingCursor, TimingTransaction
     state=current.get()
     reuse=state is not None and state.reuse and not state.closed
     # Serialize reuse within one request. No global pool, identity cache or open transaction during AI.
@@ -33,9 +33,19 @@ def postgres_connection():
             if reuse:state.db=connection
         try:
             # Each existing context remains an independent transaction; nested contexts use savepoints.
-            with connection.transaction():
-                # Transaction-local settings also work with Neon transaction pooling.
-                connection.execute('SET LOCAL statement_timeout = 10000; SET LOCAL lock_timeout = 3000; SET LOCAL idle_in_transaction_session_timeout = 15000')
+            with ExitStack() as transaction:
+                # Batch only startup, then flush before any caller code runs. No
+                # deferred caller queries, changed commit boundaries or AI in a transaction.
+                with measure('db_transaction_start'):
+                    with connection.pipeline():
+                        # Use the public Transaction context directly: Connection.transaction()
+                        # keeps its own nested pipeline open until commit in psycopg 3.3.
+                        transaction.enter_context(TimingTransaction(connection))
+                        # One statement: pipeline mode doesn't accept multi-statement SQL.
+                        # Local settings remain safe with Neon transaction pooling.
+                        connection.execute("SELECT set_config('statement_timeout', '10000', true), "
+                                           "set_config('lock_timeout', '3000', true), "
+                                           "set_config('idle_in_transaction_session_timeout', '15000', true)")
                 yield connection
         finally:
             if own and not reuse:connection.close()

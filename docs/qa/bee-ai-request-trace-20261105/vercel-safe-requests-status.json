@@ -1,0 +1,105 @@
+{
+  "cli_exit": 0,
+  "safe_cli_errors": [],
+  "records": [
+    {
+      "type": "request",
+      "safe": {
+        "requestId": "rsrvl-1793892591545-9affd1a9598b",
+        "httpStatus": 200,
+        "timestamp": "2026-11-05T15:29:51.545Z",
+        "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+        "edgeNetworkRegion": "hkg1"
+      },
+      "field_names": [
+        "timestamp",
+        "projectId",
+        "requestId",
+        "deploymentId",
+        "environment",
+        "requestHostname",
+        "requestPath",
+        "requestMethod",
+        "httpStatus",
+        "route",
+        "pathType",
+        "cacheResult",
+        "edgeNetworkRegion",
+        "service",
+        "clientIpCountry",
+        "clientUserAgent",
+        "wafAction"
+      ],
+      "attribute_keys": [],
+      "message_flags": {
+        "ERROR": false,
+        "WARNING": false,
+        "Traceback": false,
+        "OperationalError": false,
+        "statement timeout": false,
+        "password authentication failed": false,
+        "RequestPerformance": false,
+        "INFO:": false,
+        "POST /api/ai/chat": false
+      }
+    },
+    {
+      "type": "request",
+      "safe": {
+        "requestId": "25psh-1793890907680-625ac65daa3b",
+        "httpStatus": 200,
+        "timestamp": "2026-11-05T15:01:47.680Z",
+        "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+        "edgeNetworkRegion": "hkg1"
+      },
+      "field_names": [
+        "timestamp",
+        "projectId",
+        "requestId",
+        "deploymentId",
+        "environment",
+        "requestHostname",
+        "requestPath",
+        "requestMethod",
+        "httpStatus",
+        "route",
+        "pathType",
+        "cacheResult",
+        "edgeNetworkRegion",
+        "service",
+        "clientIpCountry",
+        "clientUserAgent",
+        "wafAction"
+      ],
+      "attribute_keys": [],
+      "message_flags": {
+        "ERROR": false,
+        "WARNING": false,
+        "Traceback": false,
+        "OperationalError": false,
+        "statement timeout": false,
+        "password authentication failed": false,
+        "RequestPerformance": false,
+        "INFO:": false,
+        "POST /api/ai/chat": false
+      }
+    },
+    {
+      "type": "summary",
+      "safe": {},
+      "field_names": [],
+      "attribute_keys": [],
+      "message_flags": {
+        "ERROR": false,
+        "WARNING": false,
+        "Traceback": false,
+        "OperationalError": false,
+        "statement timeout": false,
+        "password authentication failed": false,
+        "RequestPerformance": false,
+        "INFO:": false,
+        "POST /api/ai/chat": false
+      }
+    }
+  ]
+}

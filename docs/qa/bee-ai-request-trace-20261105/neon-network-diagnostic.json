@@ -1,0 +1,36 @@
+{
+  "environment": "Standalone diagnostics from local machine, NOT in-request TLS or Vercel cold-start measurements",
+  "endpoint": {
+    "id": "ep-lingering-boat-azb3i7ln",
+    "region_id": "aws-ap-southeast-1",
+    "current_state": "active",
+    "pending_state": null,
+    "suspend_timeout_seconds": 0
+  },
+  "samples": [
+    {
+      "dns_ms": 0.68,
+      "tcp_ms": 80.994,
+      "postgres_ssl_request_ms": 62.338,
+      "tls_handshake_ms": 176.167,
+      "separate_libpq_full_connect_ms": 528.896,
+      "select_one_ms": 70.228
+    },
+    {
+      "dns_ms": 0.64,
+      "tcp_ms": 85.22,
+      "postgres_ssl_request_ms": 64.965,
+      "tls_handshake_ms": 93.541,
+      "separate_libpq_full_connect_ms": 541.842,
+      "select_one_ms": 71.537
+    },
+    {
+      "dns_ms": 0.714,
+      "tcp_ms": 86.446,
+      "postgres_ssl_request_ms": 69.451,
+      "tls_handshake_ms": 93.308,
+      "separate_libpq_full_connect_ms": 541.074,
+      "select_one_ms": 73.749
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "source_base": "233c614ee5578d9c546d0ae85b7cbbdb8fe281dc",
+  "environment": "Local ASGI FastAPI + ACTUAL authorized Neon Preview/DeepSeek/DDGS; not deployed-browser end-to-end",
+  "before": [
+    {
+      "case": "greeting",
+      "request_id": "60c96944-d160-4caa-885a-aa5aa023ef37",
+      "total_ms": 7699.221,
+      "db_union_ms": 5393.527,
+      "model_union_ms": 2150.587,
+      "search_union_ms": 0.301,
+      "unexplained_ms": 95.235,
+      "ddgs_calls": 0,
+      "model_attempts": 1,
+      "main_retries": 0,
+      "verified_sources": 0,
+      "status": 200
+    },
+    {
+      "case": "career",
+      "request_id": "85921746-4701-4b41-a96b-5b2eca90874c",
+      "total_ms": 10771.122,
+      "db_union_ms": 4647.583,
+      "model_union_ms": 6020.551,
+      "search_union_ms": 0.243,
+      "unexplained_ms": 67.451,
+      "ddgs_calls": 0,
+      "model_attempts": 2,
+      "main_retries": 0,
+      "verified_sources": 0,
+      "status": 200
+    },
+    {
+      "case": "internet",
+      "request_id": "1230708c-ce04-448c-abaf-f0142bfce264",
+      "total_ms": 16050.744,
+      "db_union_ms": 6942.952,
+      "model_union_ms": 4368.046,
+      "search_union_ms": 4652.826,
+      "unexplained_ms": 49.934,
+      "ddgs_calls": 1,
+      "model_attempts": 1,
+      "main_retries": 0,
+      "verified_sources": 3,
+      "status": 200
+    }
+  ],
+  "after": [
+    {
+      "case": "greeting",
+      "request_id": "66756cb4-3ce8-4152-8232-dce01c173f26",
+      "total_ms": 6317.623,
+      "db_union_ms": 4293.024,
+      "model_union_ms": 1886.817,
+      "search_union_ms": 0.299,
+      "unexplained_ms": 77.998,
+      "ddgs_calls": 0,
+      "model_attempts": 1,
+      "main_retries": 0,
+      "verified_sources": 0,
+      "status": 200
+    },
+    {
+      "case": "career",
+      "request_id": "84cc0b6f-d910-4aee-9f37-28e400e8a4d4",
+      "total_ms": 14300.448,
+      "db_union_ms": 5057.608,
+      "model_union_ms": 9119.755,
+      "search_union_ms": 0.22,
+      "unexplained_ms": 78.927,
+      "ddgs_calls": 0,
+      "model_attempts": 3,
+      "main_retries": 1,
+      "verified_sources": 0,
+      "status": 200
+    },
+    {
+      "case": "internet",
+      "request_id": "2bcc01c8-bda6-4ae3-849f-d221425a9e8b",
+      "total_ms": 14552.698,
+      "db_union_ms": 4989.484,
+      "model_union_ms": 4501.687,
+      "search_union_ms": 4970.096,
+      "unexplained_ms": 48.551,
+      "ddgs_calls": 1,
+      "model_attempts": 1,
+      "main_retries": 0,
+      "verified_sources": 3,
+      "status": 200
+    }
+  ],
+  "final_trace_enabled": [
+    {
+      "case": "greeting",
+      "request_id": "cdfda39f-f5cb-4534-8756-b96f78cb6661",
+      "total_ms": 11895.764,
+      "db_union_ms": 9874.543,
+      "model_union_ms": 1874.079,
+      "search_union_ms": 0.333,
+      "unexplained_ms": 91.459,
+      "ddgs_calls": 0,
+      "model_attempts": 1,
+      "main_retries": 0,
+      "verified_sources": 0,
+      "status": 200
+    },
+    {
+      "case": "internet",
+      "request_id": "69cfd94d-742a-4029-b25e-a85637ef5083",
+      "total_ms": 17264.291,
+      "db_union_ms": 5338.546,
+      "model_union_ms": 2838.262,
+      "search_union_ms": 9003.899,
+      "unexplained_ms": 43.273,
+      "ddgs_calls": 1,
+      "model_attempts": 1,
+      "main_retries": 0,
+      "verified_sources": 0,
+      "status": 200
+    }
+  ],
+  "user_chrome_preview_report": {
+    "total_ms_approx": 17250,
+    "status": 200,
+    "response_kb_approx": 2,
+    "ttfb_ms": null,
+    "server_timing": null,
+    "request_id": null,
+    "source": "User reported direct Chrome measurement; cannot correlate to backend request yet"
+  },
+  "production_historical_greeting": {
+    "total_ms": 25228.7,
+    "app_ms": 24956.9,
+    "db_connect_ms": 10599.8,
+    "db_sql_ms": 8359.6,
+    "llm_ms": 2177.8,
+    "remaining_inside_app_ms": 3819.7,
+    "outside_app_ms": 271.8,
+    "warning": "Auth overlaps DB. Historical remaining cannot be retrospectively assigned to BEGIN/COMMIT or cold start without data."
+  },
+  "tests": {
+    "chat_performance": 10,
+    "ai_latency_safety": 5,
+    "guest_postgres": 16,
+    "postgres_release": 5,
+    "all_pass": true,
+    "scope": "Real disposable local PostgreSQL; no migration on Neon; synthetic provider/Member tests are not live Firebase/DeepSeek tests"
+  },
+  "protected_runtime_files_changed": false,
+  "runtime_files_sha256": {
+    "app.py": "657d5934be4ab462ea27c8a98476855e84dff95638beabed1bd37daec11e6b97",
+    "advisor/routes.py": "158c77c250a63f8eb58571d5c8876c95b617272c456bc5933fc33f6d757bbe22",
+    "advisor/performance.py": "31703cac4d25972cc52f8ceb191a9ff7574bd5bb8e2997713d4d22ccd09598a8",
+    "advisor/postgres_store.py": "ed457bbdf5f72d633e915bf8aa3d592f1f753d4e500e1b19e9f44a35e7aafe9d"
+  },
+  "cold_start_vercel": "BLOCKED_NO_PLATFORM_METRICS",
+  "firebase_member_live": "NOT_TESTED",
+  "frontend_paint_metrics": "BLOCKED_BROWSER_POLICY",
+  "guest_quota_actual_test": "Same server-issued QA Guest, 8 successful turns, used 0→8; never reset/replaced; stop further sends",
+  "cloud_performance_fixed": false
+}

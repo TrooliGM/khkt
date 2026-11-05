@@ -1,0 +1,298 @@
+{
+  "cli_exit": 0,
+  "safe_cli_errors": [],
+  "records": [
+    {
+      "type": "log",
+      "safe": {
+        "region": "hkg1",
+        "runtime": "python3.14",
+        "source": "function",
+        "requestId": "rsrvl-1793892591545-9affd1a9598b",
+        "timestamp": "2026-11-05T15:30:16.405Z",
+        "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB"
+      },
+      "attribute_keys": [],
+      "message_flags": {
+        "ERROR": false,
+        "WARNING": false,
+        "Traceback": false,
+        "OperationalError": false,
+        "statement timeout": false,
+        "password authentication failed": false,
+        "RequestPerformance": false,
+        "INFO:": false,
+        "POST /api/ai/chat": false
+      }
+    },
+    {
+      "type": "log",
+      "safe": {
+        "region": "hkg1",
+        "runtime": "python3.14",
+        "source": "function",
+        "requestId": "rsrvl-1793892591545-9affd1a9598b",
+        "timestamp": "2026-11-05T15:30:14.576Z",
+        "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB"
+      },
+      "attribute_keys": [],
+      "message_flags": {
+        "ERROR": false,
+        "WARNING": false,
+        "Traceback": false,
+        "OperationalError": false,
+        "statement timeout": false,
+        "password authentication failed": false,
+        "RequestPerformance": false,
+        "INFO:": false,
+        "POST /api/ai/chat": false
+      }
+    },
+    {
+      "type": "log",
+      "safe": {
+        "region": "hkg1",
+        "runtime": "python3.14",
+        "source": "function",
+        "requestId": "rsrvl-1793892591545-9affd1a9598b",
+        "timestamp": "2026-11-05T15:30:09.022Z",
+        "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB"
+      },
+      "attribute_keys": [],
+      "message_flags": {
+        "ERROR": false,
+        "WARNING": false,
+        "Traceback": false,
+        "OperationalError": false,
+        "statement timeout": false,
+        "password authentication failed": false,
+        "RequestPerformance": false,
+        "INFO:": false,
+        "POST /api/ai/chat": false
+      }
+    },
+    {
+      "type": "log",
+      "safe": {
+        "region": "hkg1",
+        "runtime": "python3.14",
+        "source": "function",
+        "requestId": "rsrvl-1793892591545-9affd1a9598b",
+        "timestamp": "2026-11-05T15:30:08.582Z",
+        "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB"
+      },
+      "attribute_keys": [],
+      "message_flags": {
+        "ERROR": false,
+        "WARNING": false,
+        "Traceback": false,
+        "OperationalError": false,
+        "statement timeout": false,
+        "password authentication failed": false,
+        "RequestPerformance": false,
+        "INFO:": false,
+        "POST /api/ai/chat": false
+      }
+    },
+    {
+      "type": "log",
+      "safe": {
+        "region": "hkg1",
+        "runtime": "python3.14",
+        "source": "function",
+        "requestId": "rsrvl-1793892591545-9affd1a9598b",
+        "timestamp": "2026-11-05T15:30:08.581Z",
+        "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB"
+      },
+      "attribute_keys": [],
+      "message_flags": {
+        "ERROR": false,
+        "WARNING": false,
+        "Traceback": false,
+        "OperationalError": false,
+        "statement timeout": false,
+        "password authentication failed": false,
+        "RequestPerformance": false,
+        "INFO:": false,
+        "POST /api/ai/chat": false
+      }
+    },
+    {
+      "type": "log",
+      "safe": {
+        "region": "hkg1",
+        "runtime": "python3.14",
+        "source": "function",
+        "requestId": "rsrvl-1793892591545-9affd1a9598b",
+        "timestamp": "2026-11-05T15:30:06.921Z",
+        "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB"
+      },
+      "attribute_keys": [],
+      "message_flags": {
+        "ERROR": false,
+        "WARNING": false,
+        "Traceback": false,
+        "OperationalError": false,
+        "statement timeout": false,
+        "password authentication failed": false,
+        "RequestPerformance": false,
+        "INFO:": false,
+        "POST /api/ai/chat": false
+      }
+    },
+    {
+      "type": "log",
+      "safe": {
+        "region": "hkg1",
+        "runtime": "python3.14",
+        "source": "function",
+        "requestId": "rsrvl-1793892591545-9affd1a9598b",
+        "timestamp": "2026-11-05T15:30:01.540Z",
+        "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB"
+      },
+      "attribute_keys": [],
+      "message_flags": {
+        "ERROR": false,
+        "WARNING": false,
+        "Traceback": false,
+        "OperationalError": false,
+        "statement timeout": false,
+        "password authentication failed": false,
+        "RequestPerformance": false,
+        "INFO:": false,
+        "POST /api/ai/chat": false
+      }
+    },
+    {
+      "type": "log",
+      "safe": {
+        "region": "hkg1",
+        "runtime": "python3.14",
+        "source": "function",
+        "requestId": "4m9tf-1793891942294-7827f77e598f",
+        "timestamp": "2026-11-05T15:19:02.525Z",
+        "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB"
+      },
+      "attribute_keys": [],
+      "message_flags": {
+        "ERROR": false,
+        "WARNING": false,
+        "Traceback": false,
+        "OperationalError": false,
+        "statement timeout": false,
+        "password authentication failed": false,
+        "RequestPerformance": false,
+        "INFO:": false,
+        "POST /api/ai/chat": false
+      }
+    },
+    {
+      "type": "log",
+      "safe": {
+        "region": "hkg1",
+        "runtime": "python3.14",
+        "source": "function",
+        "requestId": "smxq2-1793890964048-9dec8751fc22",
+        "timestamp": "2026-11-05T15:02:44.213Z",
+        "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB"
+      },
+      "attribute_keys": [],
+      "message_flags": {
+        "ERROR": false,
+        "WARNING": false,
+        "Traceback": false,
+        "OperationalError": false,
+        "statement timeout": false,
+        "password authentication failed": false,
+        "RequestPerformance": false,
+        "INFO:": false,
+        "POST /api/ai/chat": false
+      }
+    },
+    {
+      "type": "log",
+      "safe": {
+        "region": "hkg1",
+        "runtime": "python3.14",
+        "source": "function",
+        "requestId": "25psh-1793890907680-625ac65daa3b",
+        "timestamp": "2026-11-05T15:02:03.207Z",
+        "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB"
+      },
+      "attribute_keys": [],
+      "message_flags": {
+        "ERROR": false,
+        "WARNING": false,
+        "Traceback": false,
+        "OperationalError": false,
+        "statement timeout": false,
+        "password authentication failed": false,
+        "RequestPerformance": false,
+        "INFO:": false,
+        "POST /api/ai/chat": false
+      }
+    },
+    {
+      "type": "log",
+      "safe": {
+        "region": "hkg1",
+        "runtime": "python3.14",
+        "source": "function",
+        "requestId": "25psh-1793890907680-625ac65daa3b",
+        "timestamp": "2026-11-05T15:02:01.492Z",
+        "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB"
+      },
+      "attribute_keys": [],
+      "message_flags": {
+        "ERROR": false,
+        "WARNING": false,
+        "Traceback": false,
+        "OperationalError": false,
+        "statement timeout": false,
+        "password authentication failed": false,
+        "RequestPerformance": false,
+        "INFO:": false,
+        "POST /api/ai/chat": false
+      }
+    },
+    {
+      "type": "log",
+      "safe": {
+        "region": "hkg1",
+        "runtime": "python3.14",
+        "source": "function",
+        "requestId": "25psh-1793890907680-625ac65daa3b",
+        "timestamp": "2026-11-05T15:01:57.246Z",
+        "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB"
+      },
+      "attribute_keys": [],
+      "message_flags": {
+        "ERROR": false,
+        "WARNING": false,
+        "Traceback": false,
+        "OperationalError": false,
+        "statement timeout": false,
+        "password authentication failed": false,
+        "RequestPerformance": false,
+        "INFO:": false,
+        "POST /api/ai/chat": false
+      }
+    },
+    {
+      "type": "summary",
+      "safe": {},
+      "attribute_keys": [],
+      "message_flags": {
+        "ERROR": false,
+        "WARNING": false,
+        "Traceback": false,
+        "OperationalError": false,
+        "statement timeout": false,
+        "password authentication failed": false,
+        "RequestPerformance": false,
+        "INFO:": false,
+        "POST /api/ai/chat": false
+      }
+    }
+  ]
+}

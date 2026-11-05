@@ -1,0 +1,1834 @@
+{
+  "phase": "after",
+  "source_sha": "233c614ee5578d9c546d0ae85b7cbbdb8fe281dc",
+  "environment": "Equivalent local FastAPI ASGI transport, ACTUAL authorized Neon Preview + DeepSeek/DDGS. Not Vercel platform/browser; no fake services.",
+  "preview_branch": "br-morning-tooth-aznv081q",
+  "production_database_writes": 0,
+  "app_import_ms_local_excluding_observer_imports": 900.808,
+  "model": "deepseek-flash",
+  "cases": [
+    {
+      "case": "greeting",
+      "request_id": "66756cb4-3ce8-4152-8232-dce01c173f26",
+      "status": 200,
+      "client_to_complete_ms": 6317.623,
+      "asgi_ttfb_ms": 6316.437,
+      "asgi_body_complete_ms": 6316.789,
+      "server_timing": "db_connect;dur=653.2, db_sql;dur=2267.2, db_transaction_start;dur=771.2, auth_verify;dur=968.5, context_history;dur=1.2, context_careers;dur=57.5, web_search;dur=0.3, context_prompt;dur=4.1, llm_completion;dur=1825.3, answer_and_validation;dur=1892.3, memory_compression;dur=0.0, persist_answer;dur=834.5, app;dur=6313.2, db_connections;desc=\"1\", db_queries;desc=\"38\", llm_calls;desc=\"1\", llm_input_tokens;desc=\"10789\", llm_output_tokens;desc=\"177\", ai_pipeline;desc=\"task41\"",
+      "events": [
+        {
+          "stage": "fastapi_arrival",
+          "start_ms": 1.767,
+          "end_ms": 1.767,
+          "duration_ms": 0.0,
+          "status": "ok"
+        },
+        {
+          "stage": "app",
+          "start_ms": 2.053,
+          "end_ms": 6315.274,
+          "duration_ms": 6313.221,
+          "status": "ok"
+        },
+        {
+          "stage": "auth_verify",
+          "start_ms": 5.003,
+          "end_ms": 973.471,
+          "duration_ms": 968.467,
+          "status": "ok"
+        },
+        {
+          "stage": "db_connect",
+          "start_ms": 5.123,
+          "end_ms": 658.342,
+          "duration_ms": 653.219,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 658.411,
+          "end_ms": 826.604,
+          "duration_ms": 168.193,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 658.564,
+          "end_ms": 658.825,
+          "duration_ms": 0.26,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 826.726,
+          "end_ms": 900.999,
+          "duration_ms": 74.273,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 901.093,
+          "end_ms": 973.172,
+          "duration_ms": 72.079,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 974.897,
+          "end_ms": 1050.764,
+          "duration_ms": 75.867,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 975.047,
+          "end_ms": 975.454,
+          "duration_ms": 0.407,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1050.862,
+          "end_ms": 1127.752,
+          "duration_ms": 76.89,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 1127.86,
+          "end_ms": 1204.159,
+          "duration_ms": 76.299,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 1204.91,
+          "end_ms": 1366.844,
+          "duration_ms": 161.934,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1205.054,
+          "end_ms": 1205.311,
+          "duration_ms": 0.257,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1366.939,
+          "end_ms": 1447.598,
+          "duration_ms": 80.659,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 1447.705,
+          "end_ms": 1523.368,
+          "duration_ms": 75.663,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 1524.774,
+          "end_ms": 1597.289,
+          "duration_ms": 72.515,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1524.911,
+          "end_ms": 1525.175,
+          "duration_ms": 0.264,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1597.448,
+          "end_ms": 1685.131,
+          "duration_ms": 87.683,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1685.347,
+          "end_ms": 1763.289,
+          "duration_ms": 77.942,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1763.484,
+          "end_ms": 1837.36,
+          "duration_ms": 73.876,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1837.514,
+          "end_ms": 1913.767,
+          "duration_ms": 76.253,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 1913.845,
+          "end_ms": 1986.267,
+          "duration_ms": 72.422,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 1986.734,
+          "end_ms": 2059.591,
+          "duration_ms": 72.856,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1986.841,
+          "end_ms": 1987.027,
+          "duration_ms": 0.185,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2059.679,
+          "end_ms": 2134.621,
+          "duration_ms": 74.942,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2134.733,
+          "end_ms": 2211.627,
+          "duration_ms": 76.893,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2211.744,
+          "end_ms": 2288.967,
+          "duration_ms": 77.223,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2289.087,
+          "end_ms": 2363.197,
+          "duration_ms": 74.11,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2363.328,
+          "end_ms": 2436.636,
+          "duration_ms": 73.309,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2436.752,
+          "end_ms": 2513.016,
+          "duration_ms": 76.264,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2513.243,
+          "end_ms": 2587.833,
+          "duration_ms": 74.589,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2587.968,
+          "end_ms": 2660.697,
+          "duration_ms": 72.728,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 2660.781,
+          "end_ms": 2735.328,
+          "duration_ms": 74.547,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 2745.497,
+          "end_ms": 2818.419,
+          "duration_ms": 72.922,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2745.638,
+          "end_ms": 2745.958,
+          "duration_ms": 0.319,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2818.51,
+          "end_ms": 2894.405,
+          "duration_ms": 75.895,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 2894.512,
+          "end_ms": 2970.184,
+          "duration_ms": 75.672,
+          "status": "ok"
+        },
+        {
+          "stage": "context_history",
+          "start_ms": 2972.971,
+          "end_ms": 2974.213,
+          "duration_ms": 1.243,
+          "status": "ok"
+        },
+        {
+          "stage": "context_careers",
+          "start_ms": 2976.121,
+          "end_ms": 3033.627,
+          "duration_ms": 57.506,
+          "status": "ok"
+        },
+        {
+          "stage": "web_search",
+          "start_ms": 3058.753,
+          "end_ms": 3059.052,
+          "duration_ms": 0.299,
+          "status": "ok"
+        },
+        {
+          "stage": "answer_and_validation",
+          "start_ms": 3061.539,
+          "end_ms": 4953.867,
+          "duration_ms": 1892.327,
+          "status": "ok"
+        },
+        {
+          "stage": "llm_call",
+          "start_ms": 3065.671,
+          "end_ms": 4952.488,
+          "duration_ms": 1886.817,
+          "status": "ok",
+          "call": 1,
+          "purpose": "main"
+        },
+        {
+          "stage": "llm_completion",
+          "start_ms": 3126.687,
+          "end_ms": 4951.998,
+          "duration_ms": 1825.311,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_connect_tcp",
+          "start_ms": 3127.969,
+          "end_ms": 3253.764,
+          "duration_ms": 125.795,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_start_tls",
+          "start_ms": 3253.859,
+          "end_ms": 3330.963,
+          "duration_ms": 77.104,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_send_request_headers",
+          "start_ms": 3331.448,
+          "end_ms": 3332.095,
+          "duration_ms": 0.648,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_send_request_body",
+          "start_ms": 3332.129,
+          "end_ms": 3332.757,
+          "duration_ms": 0.628,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_receive_response_headers",
+          "start_ms": 3332.791,
+          "end_ms": 3678.57,
+          "duration_ms": 345.779,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_receive_response_body",
+          "start_ms": 3679.45,
+          "end_ms": 4951.341,
+          "duration_ms": 1271.89,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_response_closed",
+          "start_ms": 4951.511,
+          "end_ms": 4951.65,
+          "duration_ms": 0.139,
+          "status": "ok"
+        },
+        {
+          "stage": "memory_compression",
+          "start_ms": 4955.653,
+          "end_ms": 4955.695,
+          "duration_ms": 0.043,
+          "status": "ok"
+        },
+        {
+          "stage": "persist_answer",
+          "start_ms": 4959.04,
+          "end_ms": 5793.526,
+          "duration_ms": 834.486,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 4959.679,
+          "end_ms": 5033.636,
+          "duration_ms": 73.957,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 4959.865,
+          "end_ms": 4960.158,
+          "duration_ms": 0.293,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 5033.749,
+          "end_ms": 5105.796,
+          "duration_ms": 72.047,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 5105.931,
+          "end_ms": 5177.384,
+          "duration_ms": 71.454,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 5177.496,
+          "end_ms": 5249.276,
+          "duration_ms": 71.78,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 5249.408,
+          "end_ms": 5323.173,
+          "duration_ms": 73.765,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 5323.399,
+          "end_ms": 5397.337,
+          "duration_ms": 73.939,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 5397.456,
+          "end_ms": 5476.772,
+          "duration_ms": 79.316,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 5481.59,
+          "end_ms": 5558.632,
+          "duration_ms": 77.042,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 5558.759,
+          "end_ms": 5633.81,
+          "duration_ms": 75.05,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 5633.956,
+          "end_ms": 5710.926,
+          "duration_ms": 76.97,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 5711.001,
+          "end_ms": 5793.451,
+          "duration_ms": 82.451,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 5795.858,
+          "end_ms": 5868.962,
+          "duration_ms": 73.103,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 5795.986,
+          "end_ms": 5796.234,
+          "duration_ms": 0.249,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 5869.047,
+          "end_ms": 5940.958,
+          "duration_ms": 71.912,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 5941.066,
+          "end_ms": 6017.983,
+          "duration_ms": 76.917,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 6018.124,
+          "end_ms": 6092.612,
+          "duration_ms": 74.488,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 6092.734,
+          "end_ms": 6167.571,
+          "duration_ms": 74.837,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 6167.696,
+          "end_ms": 6240.182,
+          "duration_ms": 72.486,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 6240.285,
+          "end_ms": 6314.077,
+          "duration_ms": 73.792,
+          "status": "ok"
+        },
+        {
+          "stage": "db_release",
+          "start_ms": 6315.556,
+          "end_ms": 6315.888,
+          "duration_ms": 0.332,
+          "status": "ok"
+        }
+      ],
+      "answer_characters": 194,
+      "search_status": "not_needed",
+      "sources": 0,
+      "quota": {
+        "limit": 8,
+        "used_questions": 4,
+        "remaining": 4
+      },
+      "explained_union_ms": 6239.625,
+      "unexplained_or_local_cpu_ms": 77.998,
+      "ddgs_calls": 0,
+      "model_attempts": 1,
+      "main_attempts": 1
+    },
+    {
+      "case": "career",
+      "request_id": "84cc0b6f-d910-4aee-9f37-28e400e8a4d4",
+      "status": 200,
+      "client_to_complete_ms": 14300.448,
+      "asgi_ttfb_ms": 14299.287,
+      "asgi_body_complete_ms": 14299.634,
+      "server_timing": "db_connect;dur=672.5, db_sql;dur=2850.7, db_transaction_start;dur=892.3, auth_verify;dur=971.9, context_history;dur=0.0, context_careers;dur=43.2, web_search;dur=0.2, context_prompt;dur=1.4, llm_completion;dur=9049.4, navigation_review;dur=1694.5, answer_and_validation;dur=9161.2, memory_compression;dur=0.0, persist_answer;dur=940.2, app;dur=14295.5, db_connections;desc=\"1\", db_queries;desc=\"38\", llm_calls;desc=\"3\", llm_input_tokens;desc=\"23533\", llm_output_tokens;desc=\"1414\", ai_pipeline;desc=\"task41\"",
+      "events": [
+        {
+          "stage": "fastapi_arrival",
+          "start_ms": 2.112,
+          "end_ms": 2.112,
+          "duration_ms": 0.0,
+          "status": "ok"
+        },
+        {
+          "stage": "app",
+          "start_ms": 2.615,
+          "end_ms": 14298.138,
+          "duration_ms": 14295.523,
+          "status": "ok"
+        },
+        {
+          "stage": "auth_verify",
+          "start_ms": 5.102,
+          "end_ms": 976.981,
+          "duration_ms": 971.879,
+          "status": "ok"
+        },
+        {
+          "stage": "db_connect",
+          "start_ms": 5.219,
+          "end_ms": 677.733,
+          "duration_ms": 672.514,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 677.79,
+          "end_ms": 805.423,
+          "duration_ms": 127.633,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 677.932,
+          "end_ms": 678.184,
+          "duration_ms": 0.252,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 805.546,
+          "end_ms": 893.186,
+          "duration_ms": 87.64,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 893.287,
+          "end_ms": 976.771,
+          "duration_ms": 83.485,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 978.362,
+          "end_ms": 1057.099,
+          "duration_ms": 78.738,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 978.521,
+          "end_ms": 978.779,
+          "duration_ms": 0.258,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1057.189,
+          "end_ms": 1170.532,
+          "duration_ms": 113.343,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 1170.651,
+          "end_ms": 1250.095,
+          "duration_ms": 79.445,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 1250.871,
+          "end_ms": 1422.746,
+          "duration_ms": 171.875,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1251.005,
+          "end_ms": 1251.25,
+          "duration_ms": 0.245,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1422.842,
+          "end_ms": 1501.892,
+          "duration_ms": 79.05,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 1502.011,
+          "end_ms": 1581.209,
+          "duration_ms": 79.199,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 1582.811,
+          "end_ms": 1662.521,
+          "duration_ms": 79.71,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1582.942,
+          "end_ms": 1583.219,
+          "duration_ms": 0.277,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1662.669,
+          "end_ms": 1812.048,
+          "duration_ms": 149.379,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1812.24,
+          "end_ms": 2137.611,
+          "duration_ms": 325.37,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2137.804,
+          "end_ms": 2218.622,
+          "duration_ms": 80.818,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2218.81,
+          "end_ms": 2299.663,
+          "duration_ms": 80.853,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 2299.772,
+          "end_ms": 2384.236,
+          "duration_ms": 84.464,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 2384.878,
+          "end_ms": 2468.003,
+          "duration_ms": 83.125,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2385.018,
+          "end_ms": 2385.276,
+          "duration_ms": 0.259,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2468.091,
+          "end_ms": 2553.646,
+          "duration_ms": 85.555,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2553.754,
+          "end_ms": 2637.368,
+          "duration_ms": 83.614,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2637.5,
+          "end_ms": 2715.726,
+          "duration_ms": 78.225,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2715.844,
+          "end_ms": 2799.014,
+          "duration_ms": 83.17,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2799.138,
+          "end_ms": 2880.728,
+          "duration_ms": 81.59,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2880.852,
+          "end_ms": 2963.443,
+          "duration_ms": 82.591,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2963.649,
+          "end_ms": 3042.691,
+          "duration_ms": 79.042,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 3042.825,
+          "end_ms": 3121.685,
+          "duration_ms": 78.86,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 3121.774,
+          "end_ms": 3201.242,
+          "duration_ms": 79.469,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 3205.391,
+          "end_ms": 3288.367,
+          "duration_ms": 82.976,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 3205.53,
+          "end_ms": 3205.856,
+          "duration_ms": 0.326,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 3288.462,
+          "end_ms": 3380.152,
+          "duration_ms": 91.69,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 3380.292,
+          "end_ms": 3459.34,
+          "duration_ms": 79.048,
+          "status": "ok"
+        },
+        {
+          "stage": "context_history",
+          "start_ms": 3461.49,
+          "end_ms": 3461.555,
+          "duration_ms": 0.065,
+          "status": "ok"
+        },
+        {
+          "stage": "context_careers",
+          "start_ms": 3463.168,
+          "end_ms": 3506.335,
+          "duration_ms": 43.166,
+          "status": "ok"
+        },
+        {
+          "stage": "web_search",
+          "start_ms": 3508.511,
+          "end_ms": 3508.731,
+          "duration_ms": 0.22,
+          "status": "ok"
+        },
+        {
+          "stage": "answer_and_validation",
+          "start_ms": 3511.59,
+          "end_ms": 12672.775,
+          "duration_ms": 9161.185,
+          "status": "ok"
+        },
+        {
+          "stage": "llm_call",
+          "start_ms": 3513.076,
+          "end_ms": 7472.834,
+          "duration_ms": 3959.758,
+          "status": "ok",
+          "call": 1,
+          "purpose": "main"
+        },
+        {
+          "stage": "llm_completion",
+          "start_ms": 3540.172,
+          "end_ms": 7472.329,
+          "duration_ms": 3932.157,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_connect_tcp",
+          "start_ms": 3543.272,
+          "end_ms": 3599.645,
+          "duration_ms": 56.372,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_start_tls",
+          "start_ms": 3599.725,
+          "end_ms": 3682.813,
+          "duration_ms": 83.087,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_send_request_headers",
+          "start_ms": 3683.201,
+          "end_ms": 3683.758,
+          "duration_ms": 0.557,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_send_request_body",
+          "start_ms": 3683.794,
+          "end_ms": 3684.443,
+          "duration_ms": 0.649,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_receive_response_headers",
+          "start_ms": 3684.475,
+          "end_ms": 3992.344,
+          "duration_ms": 307.869,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_receive_response_body",
+          "start_ms": 3993.125,
+          "end_ms": 7471.745,
+          "duration_ms": 3478.619,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_response_closed",
+          "start_ms": 7471.906,
+          "end_ms": 7472.048,
+          "duration_ms": 0.142,
+          "status": "ok"
+        },
+        {
+          "stage": "llm_call",
+          "start_ms": 7473.722,
+          "end_ms": 10939.984,
+          "duration_ms": 3466.263,
+          "status": "ok",
+          "call": 2,
+          "purpose": "main"
+        },
+        {
+          "stage": "llm_completion",
+          "start_ms": 7499.935,
+          "end_ms": 10939.561,
+          "duration_ms": 3439.627,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_connect_tcp",
+          "start_ms": 7500.759,
+          "end_ms": 7547.732,
+          "duration_ms": 46.973,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_start_tls",
+          "start_ms": 7547.798,
+          "end_ms": 7625.023,
+          "duration_ms": 77.225,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_send_request_headers",
+          "start_ms": 7625.359,
+          "end_ms": 7625.836,
+          "duration_ms": 0.477,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_send_request_body",
+          "start_ms": 7625.867,
+          "end_ms": 7626.391,
+          "duration_ms": 0.525,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_receive_response_headers",
+          "start_ms": 7626.424,
+          "end_ms": 7933.207,
+          "duration_ms": 306.783,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_receive_response_body",
+          "start_ms": 7933.874,
+          "end_ms": 10939.071,
+          "duration_ms": 3005.197,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_response_closed",
+          "start_ms": 10939.219,
+          "end_ms": 10939.333,
+          "duration_ms": 0.114,
+          "status": "ok"
+        },
+        {
+          "stage": "navigation_review",
+          "start_ms": 10978.061,
+          "end_ms": 12672.547,
+          "duration_ms": 1694.486,
+          "status": "ok"
+        },
+        {
+          "stage": "llm_call",
+          "start_ms": 10978.222,
+          "end_ms": 12671.957,
+          "duration_ms": 1693.735,
+          "status": "ok",
+          "call": 3,
+          "purpose": "navigation"
+        },
+        {
+          "stage": "llm_completion",
+          "start_ms": 10994.084,
+          "end_ms": 12671.681,
+          "duration_ms": 1677.597,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_connect_tcp",
+          "start_ms": 10994.607,
+          "end_ms": 11116.734,
+          "duration_ms": 122.127,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_start_tls",
+          "start_ms": 11116.797,
+          "end_ms": 11189.536,
+          "duration_ms": 72.739,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_send_request_headers",
+          "start_ms": 11189.862,
+          "end_ms": 11190.356,
+          "duration_ms": 0.494,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_send_request_body",
+          "start_ms": 11190.387,
+          "end_ms": 11190.785,
+          "duration_ms": 0.397,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_receive_response_headers",
+          "start_ms": 11190.814,
+          "end_ms": 11368.082,
+          "duration_ms": 177.268,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_receive_response_body",
+          "start_ms": 11368.743,
+          "end_ms": 12671.336,
+          "duration_ms": 1302.593,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_response_closed",
+          "start_ms": 12671.429,
+          "end_ms": 12671.524,
+          "duration_ms": 0.094,
+          "status": "ok"
+        },
+        {
+          "stage": "memory_compression",
+          "start_ms": 12673.774,
+          "end_ms": 12673.804,
+          "duration_ms": 0.03,
+          "status": "ok"
+        },
+        {
+          "stage": "persist_answer",
+          "start_ms": 12676.393,
+          "end_ms": 13616.607,
+          "duration_ms": 940.214,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 12676.804,
+          "end_ms": 12755.648,
+          "duration_ms": 78.844,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 12676.889,
+          "end_ms": 12677.052,
+          "duration_ms": 0.163,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 12755.74,
+          "end_ms": 12837.061,
+          "duration_ms": 81.321,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 12837.2,
+          "end_ms": 12915.742,
+          "duration_ms": 78.541,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 12915.848,
+          "end_ms": 12996.937,
+          "duration_ms": 81.089,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 12997.082,
+          "end_ms": 13083.176,
+          "duration_ms": 86.093,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13083.377,
+          "end_ms": 13167.329,
+          "duration_ms": 83.953,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13167.449,
+          "end_ms": 13247.672,
+          "duration_ms": 80.223,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13248.188,
+          "end_ms": 13376.576,
+          "duration_ms": 128.387,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13376.695,
+          "end_ms": 13458.193,
+          "duration_ms": 81.497,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13458.31,
+          "end_ms": 13537.028,
+          "duration_ms": 78.717,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 13537.103,
+          "end_ms": 13616.528,
+          "duration_ms": 79.426,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 13619.001,
+          "end_ms": 13808.527,
+          "duration_ms": 189.526,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13619.131,
+          "end_ms": 13619.375,
+          "duration_ms": 0.244,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13808.617,
+          "end_ms": 13898.443,
+          "duration_ms": 89.826,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13898.551,
+          "end_ms": 13977.675,
+          "duration_ms": 79.124,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13977.806,
+          "end_ms": 14057.218,
+          "duration_ms": 79.412,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 14057.333,
+          "end_ms": 14137.858,
+          "duration_ms": 80.525,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 14137.984,
+          "end_ms": 14217.674,
+          "duration_ms": 79.69,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 14217.788,
+          "end_ms": 14296.731,
+          "duration_ms": 78.943,
+          "status": "ok"
+        },
+        {
+          "stage": "db_release",
+          "start_ms": 14298.42,
+          "end_ms": 14298.738,
+          "duration_ms": 0.318,
+          "status": "ok"
+        }
+      ],
+      "answer_characters": 995,
+      "search_status": "not_needed",
+      "sources": 0,
+      "quota": {
+        "limit": 8,
+        "used_questions": 5,
+        "remaining": 3
+      },
+      "explained_union_ms": 14221.521,
+      "unexplained_or_local_cpu_ms": 78.927,
+      "ddgs_calls": 0,
+      "model_attempts": 3,
+      "main_attempts": 2
+    },
+    {
+      "case": "internet",
+      "request_id": "2bcc01c8-bda6-4ae3-849f-d221425a9e8b",
+      "status": 200,
+      "client_to_complete_ms": 14552.698,
+      "asgi_ttfb_ms": 14551.544,
+      "asgi_body_complete_ms": 14551.899,
+      "server_timing": "db_connect;dur=558.5, db_sql;dur=2380.5, db_transaction_start;dur=1199.3, auth_verify;dur=1035.0, context_history;dur=0.0, context_careers;dur=48.7, web_search;dur=4970.1, context_prompt;dur=2.1, llm_completion;dur=4471.6, answer_and_validation;dur=4504.9, memory_compression;dur=0.0, persist_answer;dur=902.2, app;dur=14547.8, db_connections;desc=\"1\", db_queries;desc=\"38\", llm_calls;desc=\"1\", llm_input_tokens;desc=\"14238\", llm_output_tokens;desc=\"824\", ai_pipeline;desc=\"task41\"",
+      "events": [
+        {
+          "stage": "fastapi_arrival",
+          "start_ms": 2.052,
+          "end_ms": 2.052,
+          "duration_ms": 0.0,
+          "status": "ok"
+        },
+        {
+          "stage": "app",
+          "start_ms": 2.524,
+          "end_ms": 14550.343,
+          "duration_ms": 14547.819,
+          "status": "ok"
+        },
+        {
+          "stage": "auth_verify",
+          "start_ms": 4.826,
+          "end_ms": 1039.809,
+          "duration_ms": 1034.983,
+          "status": "ok"
+        },
+        {
+          "stage": "db_connect",
+          "start_ms": 4.945,
+          "end_ms": 563.496,
+          "duration_ms": 558.551,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 563.551,
+          "end_ms": 889.298,
+          "duration_ms": 325.747,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 563.695,
+          "end_ms": 563.953,
+          "duration_ms": 0.258,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 889.414,
+          "end_ms": 965.025,
+          "duration_ms": 75.611,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 965.132,
+          "end_ms": 1039.595,
+          "duration_ms": 74.462,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 1041.132,
+          "end_ms": 1120.277,
+          "duration_ms": 79.145,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1041.27,
+          "end_ms": 1041.522,
+          "duration_ms": 0.252,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1120.362,
+          "end_ms": 1198.097,
+          "duration_ms": 77.735,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 1198.229,
+          "end_ms": 1275.117,
+          "duration_ms": 76.888,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 1275.943,
+          "end_ms": 1594.008,
+          "duration_ms": 318.065,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1276.089,
+          "end_ms": 1276.343,
+          "duration_ms": 0.254,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1594.096,
+          "end_ms": 1671.496,
+          "duration_ms": 77.401,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 1671.635,
+          "end_ms": 1747.927,
+          "duration_ms": 76.292,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 1749.353,
+          "end_ms": 1829.141,
+          "duration_ms": 79.788,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1749.487,
+          "end_ms": 1749.741,
+          "duration_ms": 0.254,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1829.284,
+          "end_ms": 1906.645,
+          "duration_ms": 77.361,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1906.835,
+          "end_ms": 1983.492,
+          "duration_ms": 76.656,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 1983.676,
+          "end_ms": 2060.985,
+          "duration_ms": 77.31,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2061.167,
+          "end_ms": 2136.547,
+          "duration_ms": 75.38,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 2136.635,
+          "end_ms": 2215.181,
+          "duration_ms": 78.547,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 2215.816,
+          "end_ms": 2384.175,
+          "duration_ms": 168.359,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2215.963,
+          "end_ms": 2216.22,
+          "duration_ms": 0.257,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2384.262,
+          "end_ms": 2460.189,
+          "duration_ms": 75.926,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2460.29,
+          "end_ms": 2538.545,
+          "duration_ms": 78.256,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2538.677,
+          "end_ms": 2619.538,
+          "duration_ms": 80.861,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2619.652,
+          "end_ms": 2696.232,
+          "duration_ms": 76.579,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2696.35,
+          "end_ms": 2773.145,
+          "duration_ms": 76.795,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2773.258,
+          "end_ms": 2848.832,
+          "duration_ms": 75.575,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2849.032,
+          "end_ms": 2926.036,
+          "duration_ms": 77.004,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 2926.164,
+          "end_ms": 3003.839,
+          "duration_ms": 77.675,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 3003.919,
+          "end_ms": 3082.561,
+          "duration_ms": 78.642,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 3086.251,
+          "end_ms": 3163.209,
+          "duration_ms": 76.957,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 3086.378,
+          "end_ms": 3086.677,
+          "duration_ms": 0.299,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 3163.291,
+          "end_ms": 3240.361,
+          "duration_ms": 77.07,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 3240.498,
+          "end_ms": 3314.921,
+          "duration_ms": 74.422,
+          "status": "ok"
+        },
+        {
+          "stage": "context_history",
+          "start_ms": 3317.068,
+          "end_ms": 3317.13,
+          "duration_ms": 0.062,
+          "status": "ok"
+        },
+        {
+          "stage": "context_careers",
+          "start_ms": 3318.724,
+          "end_ms": 3367.419,
+          "duration_ms": 48.695,
+          "status": "ok"
+        },
+        {
+          "stage": "web_search",
+          "start_ms": 3369.464,
+          "end_ms": 8339.56,
+          "duration_ms": 4970.096,
+          "status": "ok"
+        },
+        {
+          "stage": "ddgs_call",
+          "start_ms": 3370.08,
+          "end_ms": 5707.227,
+          "duration_ms": 2337.147,
+          "status": "ok"
+        },
+        {
+          "stage": "source_link_validation",
+          "start_ms": 5710.492,
+          "end_ms": 6183.877,
+          "duration_ms": 473.385,
+          "status": "ok"
+        },
+        {
+          "stage": "source_link_validation",
+          "start_ms": 5710.724,
+          "end_ms": 8336.65,
+          "duration_ms": 2625.926,
+          "status": "TimeoutError"
+        },
+        {
+          "stage": "source_link_validation",
+          "start_ms": 5711.981,
+          "end_ms": 6134.096,
+          "duration_ms": 422.115,
+          "status": "ok"
+        },
+        {
+          "stage": "source_link_validation",
+          "start_ms": 5713.669,
+          "end_ms": 8336.445,
+          "duration_ms": 2622.777,
+          "status": "TimeoutError"
+        },
+        {
+          "stage": "source_link_validation",
+          "start_ms": 5714.924,
+          "end_ms": 6146.839,
+          "duration_ms": 431.915,
+          "status": "ok"
+        },
+        {
+          "stage": "answer_and_validation",
+          "start_ms": 8342.858,
+          "end_ms": 12847.8,
+          "duration_ms": 4504.943,
+          "status": "ok"
+        },
+        {
+          "stage": "llm_call",
+          "start_ms": 8345.107,
+          "end_ms": 12846.794,
+          "duration_ms": 4501.687,
+          "status": "ok",
+          "call": 1,
+          "purpose": "main"
+        },
+        {
+          "stage": "llm_completion",
+          "start_ms": 8374.684,
+          "end_ms": 12846.342,
+          "duration_ms": 4471.658,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_connect_tcp",
+          "start_ms": 8375.639,
+          "end_ms": 8498.383,
+          "duration_ms": 122.744,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_start_tls",
+          "start_ms": 8498.449,
+          "end_ms": 8574.426,
+          "duration_ms": 75.977,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_send_request_headers",
+          "start_ms": 8574.76,
+          "end_ms": 8575.252,
+          "duration_ms": 0.491,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_send_request_body",
+          "start_ms": 8575.284,
+          "end_ms": 8575.811,
+          "duration_ms": 0.527,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_receive_response_headers",
+          "start_ms": 8575.842,
+          "end_ms": 9017.822,
+          "duration_ms": 441.98,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_receive_response_body",
+          "start_ms": 9018.509,
+          "end_ms": 12845.826,
+          "duration_ms": 3827.317,
+          "status": "ok"
+        },
+        {
+          "stage": "provider_wire_response_closed",
+          "start_ms": 12845.965,
+          "end_ms": 12846.105,
+          "duration_ms": 0.141,
+          "status": "ok"
+        },
+        {
+          "stage": "memory_compression",
+          "start_ms": 12849.338,
+          "end_ms": 12849.383,
+          "duration_ms": 0.044,
+          "status": "ok"
+        },
+        {
+          "stage": "persist_answer",
+          "start_ms": 12852.49,
+          "end_ms": 13754.744,
+          "duration_ms": 902.254,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 12853.174,
+          "end_ms": 12929.017,
+          "duration_ms": 75.842,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 12853.308,
+          "end_ms": 12853.658,
+          "duration_ms": 0.35,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 12929.102,
+          "end_ms": 13005.936,
+          "duration_ms": 76.834,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13006.064,
+          "end_ms": 13082.526,
+          "duration_ms": 76.462,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13082.649,
+          "end_ms": 13157.778,
+          "duration_ms": 75.129,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13157.902,
+          "end_ms": 13233.554,
+          "duration_ms": 75.652,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13233.764,
+          "end_ms": 13311.541,
+          "duration_ms": 77.777,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13311.699,
+          "end_ms": 13388.738,
+          "duration_ms": 77.039,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13389.356,
+          "end_ms": 13514.41,
+          "duration_ms": 125.054,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13514.533,
+          "end_ms": 13599.669,
+          "duration_ms": 85.136,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13599.793,
+          "end_ms": 13678.538,
+          "duration_ms": 78.745,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 13678.6,
+          "end_ms": 13754.676,
+          "duration_ms": 76.077,
+          "status": "ok"
+        },
+        {
+          "stage": "db_transaction_start",
+          "start_ms": 13757.11,
+          "end_ms": 13832.646,
+          "duration_ms": 75.537,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13757.234,
+          "end_ms": 13757.586,
+          "duration_ms": 0.353,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13832.73,
+          "end_ms": 13910.623,
+          "duration_ms": 77.894,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13910.759,
+          "end_ms": 13986.082,
+          "duration_ms": 75.323,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 13986.206,
+          "end_ms": 14066.927,
+          "duration_ms": 80.72,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 14067.04,
+          "end_ms": 14143.056,
+          "duration_ms": 76.016,
+          "status": "ok"
+        },
+        {
+          "stage": "db_sql",
+          "start_ms": 14143.178,
+          "end_ms": 14231.015,
+          "duration_ms": 87.837,
+          "status": "ok"
+        },
+        {
+          "stage": "transaction_commit",
+          "start_ms": 14231.114,
+          "end_ms": 14548.464,
+          "duration_ms": 317.349,
+          "status": "ok"
+        },
+        {
+          "stage": "db_release",
+          "start_ms": 14550.636,
+          "end_ms": 14550.939,
+          "duration_ms": 0.304,
+          "status": "ok"
+        }
+      ],
+      "answer_characters": 1731,
+      "search_status": "ok",
+      "sources": 3,
+      "quota": {
+        "limit": 8,
+        "used_questions": 6,
+        "remaining": 2
+      },
+      "explained_union_ms": 14504.147,
+      "unexplained_or_local_cpu_ms": 48.551,
+      "ddgs_calls": 1,
+      "model_attempts": 1,
+      "main_attempts": 1
+    }
+  ],
+  "browser": {
+    "status": "BLOCKED_TOOL_POLICY",
+    "send_click": null,
+    "first_display": null,
+    "render_complete": null
+  },
+  "initial_quota": {
+    "limit": 8,
+    "used_questions": 3,
+    "remaining": 5
+  },
+  "status": "MEASURED_REAL_SERVICES"
+}

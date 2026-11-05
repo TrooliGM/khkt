@@ -33,21 +33,27 @@ app = FastAPI(title="Bee | La Bàn Hướng Nghiệp", version="0.1.0")
 async def request_performance(request, call_next):
     from advisor.performance import current, RequestPerformance, measure
     state=RequestPerformance(reuse=request.url.path in ('/api/ai/config','/api/ai/sessions','/api/ai/chat','/api/ai/guest/session') or request.url.path.startswith('/api/ai/sessions/'))
+    state.trace=request.url.path=='/api/ai/chat' and os.getenv('BEE_AI_TRACE_TIMING')=='true'
     token=current.set(state)
+    status=500
     try:
         if (os.getenv('VERCEL_ENV')=='preview' and os.getenv('ADVISOR_READ_ONLY_PREVIEW')=='true'
             and request.method not in ('GET','HEAD','OPTIONS')
             and (request.url.path.startswith('/api/ai/') or request.url.path=='/api/advice' or request.url.path.startswith('/api/career-stories/') and request.url.path.endswith('/ask'))):
+            status=503
             return JSONResponse({'detail':'Preview cách ly chỉ để xem giao diện; AI, hồ sơ và ghi dữ liệu chưa được bật.'},status_code=503,headers={'Cache-Control':'no-store'})
         with measure('app'):
             response=await call_next(request)
+        status=response.status_code
         if (request.url.path.startswith('/api/ai/') or request.url.path=='/api/advice'
             or request.url.path.startswith('/api/career-stories/') and request.url.path.endswith('/ask')):
             response.headers['Server-Timing']=state.header()
             response.headers['Cache-Control']='no-store'
+            if request.url.path=='/api/ai/chat':response.headers['X-Bee-Request-ID']=state.request_id
         return response
     finally:
         await asyncio.to_thread(state.close)
+        state.emit_trace(status)
         current.reset(token)
 
 app.include_router(advisor_router)

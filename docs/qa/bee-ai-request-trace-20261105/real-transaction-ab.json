@@ -1,0 +1,162 @@
+{
+  "environment": "Actual authorized pooled Neon Preview; SELECT 1 only; one shared warm connection; alternating A/B order; no provider or chat calls",
+  "branch_id": "br-morning-tooth-aznv081q",
+  "rounds": [
+    {
+      "phase": "before",
+      "round": 1,
+      "eight_transactions_ms": 2731.724,
+      "transactions_ms": [
+        542.58,
+        307.91,
+        313.292,
+        282.682,
+        296.952,
+        362.182,
+        329.221,
+        296.905
+      ]
+    },
+    {
+      "phase": "after",
+      "round": 1,
+      "eight_transactions_ms": 1747.295,
+      "transactions_ms": [
+        226.105,
+        218.245,
+        216.439,
+        218.199,
+        213.014,
+        213.545,
+        223.61,
+        218.138
+      ]
+    },
+    {
+      "phase": "after",
+      "round": 2,
+      "eight_transactions_ms": 2328.593,
+      "transactions_ms": [
+        235.604,
+        220.596,
+        213.718,
+        214.758,
+        211.583,
+        761.405,
+        236.02,
+        234.909
+      ]
+    },
+    {
+      "phase": "before",
+      "round": 2,
+      "eight_transactions_ms": 2342.818,
+      "transactions_ms": [
+        281.674,
+        315.278,
+        301.814,
+        286.17,
+        291.282,
+        290.236,
+        290.878,
+        285.486
+      ]
+    },
+    {
+      "phase": "before",
+      "round": 3,
+      "eight_transactions_ms": 2338.734,
+      "transactions_ms": [
+        288.042,
+        278.729,
+        295.83,
+        305.651,
+        296.329,
+        300.044,
+        285.497,
+        288.612
+      ]
+    },
+    {
+      "phase": "after",
+      "round": 3,
+      "eight_transactions_ms": 1966.334,
+      "transactions_ms": [
+        212.163,
+        459.443,
+        216.79,
+        215.936,
+        214.706,
+        212.669,
+        219.258,
+        215.369
+      ]
+    },
+    {
+      "phase": "after",
+      "round": 4,
+      "eight_transactions_ms": 1926.171,
+      "transactions_ms": [
+        219.324,
+        292.263,
+        292.061,
+        214.529,
+        219.44,
+        231.772,
+        231.354,
+        225.428
+      ]
+    },
+    {
+      "phase": "before",
+      "round": 4,
+      "eight_transactions_ms": 2794.452,
+      "transactions_ms": [
+        296.286,
+        291.834,
+        297.627,
+        775.053,
+        291.653,
+        277.697,
+        282.055,
+        282.247
+      ]
+    },
+    {
+      "phase": "before",
+      "round": 5,
+      "eight_transactions_ms": 2589.658,
+      "transactions_ms": [
+        527.823,
+        304.655,
+        300.224,
+        293.816,
+        301.407,
+        289.335,
+        280.786,
+        291.612
+      ]
+    },
+    {
+      "phase": "after",
+      "round": 5,
+      "eight_transactions_ms": 2047.168,
+      "transactions_ms": [
+        265.024,
+        210.132,
+        501.106,
+        218.78,
+        216.827,
+        212.074,
+        211.271,
+        211.954
+      ]
+    }
+  ],
+  "median_eight_transactions_ms": {
+    "before": 2589.658,
+    "after": 1966.334
+  },
+  "guest_quota_writes": 0,
+  "schema_changes": 0
+}
