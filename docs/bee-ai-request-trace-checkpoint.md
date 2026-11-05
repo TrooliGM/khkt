@@ -57,3 +57,17 @@ Preview bản vá/trace sẽ được ghi bằng receipt sau khi deployment xác
 ## Preview mới đã xác minh
 
 Source **3b0fd6aea536f25e8cb361c762ffc61cd7056cc9**, deployment **dpl_FKm6DhagGP89RpoUCBiE9nCWQmr1**, URL https://khkt-db65pohid-khkt3.vercel.app. READY,121/121sourcefileSHA1khớp commit, gitDirty0, targetPreview. Kế thừa fullPreviewGcB, explicitDATABASE_URLtrỏ đúng DBPreviewđã cấp phép; chỉ deployment này bật trace QA. Globalproject/env/auth/region và ProductionDs3Acu6T không đổi. HTTP302 bảo vệVercelAuthentication giữ nguyên. **Chưa đo được tốc độ/UI trên Preview mới**; đã đề nghị người dùng gửi1lời chào bằng Guest kiểm thử còn quota và cung cấp Timing/X-Bee-Request-ID. Không tạoGuest néquota, khôngbypass. Receipt docs/bee-ai-request-trace-preview.json.
+
+
+## Đối chiếu log thật sau báo cáo Chrome17,25/21,46s
+
+Người dùng báo hai requestHTTP200 trên Chrome,17,25s và21,46s. Đã đọc control-plane và logs thật, không gửi thêm chat/test hoặc tiêu/reset quota. Lúc đối chiếu, truy vấn requests6giờ trên deploymenttraceFKm không có POSTchat; runtime1giờ cũng không có trace. HaiPOST200 gần nhất đều requestHostname=khkt-hurgldxi0-khkt3.vercel.app, deploymentGcB/source233c614:
+
+-23:06:01,032 giờ Việt Nam (UTC16:06:01,032), request6mw8c-1793894761032-7639d7e960b8.
+-23:18:58,926 giờ Việt Nam (UTC16:18:58,926), requesth9xg6-1793895538926-40fd1a23ca20.
+
+Request mới nhất có warningnavigation_metadata_invalid(supplied1/accepted0) vàadvisor_output_invalid(attempt1), cùng mốc23:19:13,285. Đối chiếugraph.py/navigation.py xác nhận nhánh lỗi này gọi lại AI để sửa câu trả lời. Warning cách CDNrequesttimestamp14,359s **không phải thời gian riêng DeepSeek**, cũng không phải tổngrequest. Log không chứa per-stageServerTiming ở commit233c614, nên **chưa xác định công đoạn lớn nhất** hoặc chắc chắn ghép21,46s của Chrome với request này. Không bỏ validation/retry hoặc chỉnh thêm code từ suy đoán.
+
+APIđã xác minh URLdb65pohid ánh xạ đúngFKm/source3b0fd6a/READY/buildSkippedfalse; URLhurgldxi0 ánh xạGcB/source233c614; ProductionDs3Acu6T/source963e49f không đổi. Kiểm tra hẹp api(path), guestSession và return-path: fetchsame-origin/cache:no-store, returnpath kiểm origin; chưa thấy hardcodeđẩy sanghostcũ ở các đoạn liên quan. Chưa có bằng chứng cache/redirect là nguyên nhân, không nói người dùng đã mở nhầm chắc chắn khi thiếu RequestURL từ Chrome.
+
+Đã đề nghị lấy RequestURL/TTFB/ServerTiming/X-Bee-Request-ID hoặc X-Vercel-ID của **request21,46s đã có**, chưa yêu cầu gửi thêm/đổiGuest. Link chat bản trace: https://khkt-db65pohid-khkt3.vercel.app/ai-career-advisor. Bằng chứng chỉmetadata/logcodes/counters tại docs/qa/bee-ai-request-trace-20261105/live-correlation-followup.json. Khôngsửa runtime/UI/DB/Production, khôngchạytestmôphỏng rồiclaimPASS.

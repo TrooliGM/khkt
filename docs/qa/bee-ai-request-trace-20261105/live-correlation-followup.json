@@ -1,0 +1,319 @@
+{
+  "observed_at_utc": "2026-11-05T16:28:31.422284+00:00",
+  "user_report": {
+    "http_status": 200,
+    "browser_durations_ms_approx": [
+      17250,
+      21460
+    ],
+    "ttfb_ms": null,
+    "server_timing": null,
+    "browser_request_id": null
+  },
+  "deployment_routes_verified": [
+    {
+      "hostname": "khkt-db65pohid-khkt3.vercel.app",
+      "deployment_id": "dpl_FKm6DhagGP89RpoUCBiE9nCWQmr1",
+      "sha": "3b0fd6aea536f25e8cb361c762ffc61cd7056cc9",
+      "state": "READY",
+      "project_id": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+      "build_skipped": false,
+      "target": null
+    },
+    {
+      "hostname": "khkt-hurgldxi0-khkt3.vercel.app",
+      "deployment_id": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+      "sha": "233c614ee5578d9c546d0ae85b7cbbdb8fe281dc",
+      "state": "READY",
+      "project_id": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+      "build_skipped": false,
+      "target": null
+    },
+    {
+      "hostname": "labanhuongnghiep.vercel.app",
+      "deployment_id": "dpl_Ds3Acu6Tjy4z6BLfNRuVyfHnJZxh",
+      "sha": "963e49f69a2c5918729a79ad9a43ec02c440e07b",
+      "state": "READY",
+      "project_id": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+      "build_skipped": false,
+      "target": "production"
+    }
+  ],
+  "scoped_cloud_records": [
+    {
+      "label": "trace",
+      "deployment": "dpl_FKm6DhagGP89RpoUCBiE9nCWQmr1",
+      "kind": "requests",
+      "exit": 0,
+      "records": [],
+      "safe_errors": []
+    },
+    {
+      "label": "trace",
+      "deployment": "dpl_FKm6DhagGP89RpoUCBiE9nCWQmr1",
+      "kind": "runtime",
+      "exit": 0,
+      "records": [],
+      "safe_errors": []
+    },
+    {
+      "label": "previous",
+      "deployment": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+      "kind": "requests",
+      "exit": 0,
+      "records": [
+        {
+          "timestamp": "2026-11-05T16:19:29.354Z",
+          "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+          "requestId": "h9xg6-1793895569354-e841378b9f35",
+          "httpStatus": 405,
+          "edgeNetworkRegion": "hkg1",
+          "requestMethod": "GET",
+          "requestHostname": "khkt-hurgldxi0-khkt3.vercel.app",
+          "message_type": "str",
+          "has_timing_literal": false,
+          "known_log_codes": [],
+          "safe_counters": {}
+        },
+        {
+          "timestamp": "2026-11-05T16:18:58.926Z",
+          "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+          "requestId": "h9xg6-1793895538926-40fd1a23ca20",
+          "httpStatus": 200,
+          "edgeNetworkRegion": "hkg1",
+          "requestMethod": "POST",
+          "requestHostname": "khkt-hurgldxi0-khkt3.vercel.app",
+          "message_type": "str",
+          "has_timing_literal": false,
+          "known_log_codes": [],
+          "safe_counters": {}
+        },
+        {
+          "timestamp": "2026-11-05T16:06:01.032Z",
+          "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+          "requestId": "6mw8c-1793894761032-7639d7e960b8",
+          "httpStatus": 200,
+          "edgeNetworkRegion": "hkg1",
+          "requestMethod": "POST",
+          "requestHostname": "khkt-hurgldxi0-khkt3.vercel.app",
+          "message_type": "str",
+          "has_timing_literal": false,
+          "known_log_codes": [],
+          "safe_counters": {}
+        },
+        {
+          "timestamp": "2026-11-05T15:29:51.545Z",
+          "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+          "requestId": "rsrvl-1793892591545-9affd1a9598b",
+          "httpStatus": 200,
+          "edgeNetworkRegion": "hkg1",
+          "requestMethod": "POST",
+          "requestHostname": "khkt-hurgldxi0-khkt3.vercel.app",
+          "message_type": "str",
+          "has_timing_literal": false,
+          "known_log_codes": [],
+          "safe_counters": {}
+        },
+        {
+          "timestamp": "2026-11-05T15:01:47.680Z",
+          "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+          "requestId": "25psh-1793890907680-625ac65daa3b",
+          "httpStatus": 200,
+          "edgeNetworkRegion": "hkg1",
+          "requestMethod": "POST",
+          "requestHostname": "khkt-hurgldxi0-khkt3.vercel.app",
+          "message_type": "str",
+          "has_timing_literal": false,
+          "known_log_codes": [],
+          "safe_counters": {}
+        }
+      ],
+      "safe_errors": []
+    },
+    {
+      "label": "previous",
+      "deployment": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+      "kind": "runtime",
+      "exit": 0,
+      "records": [
+        {
+          "timestamp": "2026-11-05T16:19:13.720Z",
+          "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+          "requestId": "h9xg6-1793895538926-40fd1a23ca20",
+          "region": "hkg1",
+          "runtime": "python3.14",
+          "requestMethod": "POST",
+          "message_type": "str",
+          "has_timing_literal": false,
+          "known_log_codes": [],
+          "safe_counters": {}
+        },
+        {
+          "timestamp": "2026-11-05T16:19:13.285Z",
+          "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+          "requestId": "h9xg6-1793895538926-40fd1a23ca20",
+          "region": "hkg1",
+          "runtime": "python3.14",
+          "requestMethod": "POST",
+          "message_type": "str",
+          "has_timing_literal": false,
+          "known_log_codes": [
+            "navigation_metadata_invalid",
+            "advisor_output_invalid"
+          ],
+          "safe_counters": {
+            "attempt": 1
+          }
+        },
+        {
+          "timestamp": "2026-11-05T16:19:13.285Z",
+          "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+          "requestId": "h9xg6-1793895538926-40fd1a23ca20",
+          "region": "hkg1",
+          "runtime": "python3.14",
+          "requestMethod": "POST",
+          "message_type": "str",
+          "has_timing_literal": false,
+          "known_log_codes": [
+            "navigation_metadata_invalid"
+          ],
+          "safe_counters": {
+            "supplied": 1,
+            "accepted": 0
+          }
+        },
+        {
+          "timestamp": "2026-11-05T16:19:11.814Z",
+          "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+          "requestId": "h9xg6-1793895538926-40fd1a23ca20",
+          "region": "hkg1",
+          "runtime": "python3.14",
+          "requestMethod": "POST",
+          "message_type": "str",
+          "has_timing_literal": false,
+          "known_log_codes": [],
+          "safe_counters": {}
+        },
+        {
+          "timestamp": "2026-11-05T16:06:10.464Z",
+          "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+          "requestId": "6mw8c-1793894761032-7639d7e960b8",
+          "region": "hkg1",
+          "runtime": "python3.14",
+          "requestMethod": "POST",
+          "message_type": "str",
+          "has_timing_literal": false,
+          "known_log_codes": [],
+          "safe_counters": {}
+        },
+        {
+          "timestamp": "2026-11-05T15:30:16.405Z",
+          "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+          "requestId": "rsrvl-1793892591545-9affd1a9598b",
+          "region": "hkg1",
+          "runtime": "python3.14",
+          "requestMethod": "POST",
+          "message_type": "str",
+          "has_timing_literal": false,
+          "known_log_codes": [
+            "navigation_review"
+          ],
+          "safe_counters": {
+            "supplied": 3,
+            "accepted": 3
+          }
+        },
+        {
+          "timestamp": "2026-11-05T15:30:14.576Z",
+          "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+          "requestId": "rsrvl-1793892591545-9affd1a9598b",
+          "region": "hkg1",
+          "runtime": "python3.14",
+          "requestMethod": "POST",
+          "message_type": "str",
+          "has_timing_literal": false,
+          "known_log_codes": [],
+          "safe_counters": {}
+        },
+        {
+          "timestamp": "2026-11-05T15:30:09.022Z",
+          "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+          "requestId": "rsrvl-1793892591545-9affd1a9598b",
+          "region": "hkg1",
+          "runtime": "python3.14",
+          "requestMethod": "POST",
+          "message_type": "str",
+          "has_timing_literal": false,
+          "known_log_codes": [],
+          "safe_counters": {}
+        },
+        {
+          "timestamp": "2026-11-05T15:30:08.582Z",
+          "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+          "requestId": "rsrvl-1793892591545-9affd1a9598b",
+          "region": "hkg1",
+          "runtime": "python3.14",
+          "requestMethod": "POST",
+          "message_type": "str",
+          "has_timing_literal": false,
+          "known_log_codes": [
+            "advisor_output_invalid"
+          ],
+          "safe_counters": {
+            "attempt": 1
+          }
+        },
+        {
+          "timestamp": "2026-11-05T15:30:08.581Z",
+          "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+          "requestId": "rsrvl-1793892591545-9affd1a9598b",
+          "region": "hkg1",
+          "runtime": "python3.14",
+          "requestMethod": "POST",
+          "message_type": "str",
+          "has_timing_literal": false,
+          "known_log_codes": [
+            "navigation_review"
+          ],
+          "safe_counters": {
+            "supplied": 3,
+            "accepted": 2
+          }
+        },
+        {
+          "timestamp": "2026-11-05T15:30:06.921Z",
+          "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+          "requestId": "rsrvl-1793892591545-9affd1a9598b",
+          "region": "hkg1",
+          "runtime": "python3.14",
+          "requestMethod": "POST",
+          "message_type": "str",
+          "has_timing_literal": false,
+          "known_log_codes": [],
+          "safe_counters": {}
+        },
+        {
+          "timestamp": "2026-11-05T15:30:01.540Z",
+          "deploymentId": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+          "requestId": "rsrvl-1793892591545-9affd1a9598b",
+          "region": "hkg1",
+          "runtime": "python3.14",
+          "requestMethod": "POST",
+          "message_type": "str",
+          "has_timing_literal": false,
+          "known_log_codes": [],
+          "safe_counters": {}
+        }
+      ],
+      "safe_errors": []
+    }
+  ],
+  "finding": "Latest two POST 200 records are on old hurgldxi0 / 233c614. Trace db65pohid / 3b0fd6a has zero chat records in the six-hour request query. Browser durations not yet conclusively correlated.",
+  "latest_old_request_id": "h9xg6-1793895538926-40fd1a23ca20",
+  "retry_warning_at_utc": "2026-11-05T16:19:13.285Z",
+  "confirmed_old_request_behavior": "navigation_metadata_invalid / advisor_output_invalid attempt=1 activates another response-generation call; do not remove validation.",
+  "largest_stage": "UNKNOWN_WITHOUT_SERVER_TIMING_OR_MATCHED_TRACE",
+  "runtime_changes": false,
+  "production_changes": false,
+  "guest_sends_or_quota_reset": false
+}
