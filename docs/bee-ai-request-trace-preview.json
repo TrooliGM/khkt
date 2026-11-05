@@ -1,0 +1,28 @@
+{
+  "id": "dpl_FKm6DhagGP89RpoUCBiE9nCWQmr1",
+  "url": "https://khkt-db65pohid-khkt3.vercel.app",
+  "state": "READY",
+  "target": null,
+  "project_id": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+  "source_sha": "3b0fd6aea536f25e8cb361c762ffc61cd7056cc9",
+  "git_dirty": "0",
+  "source_files_verified": 121,
+  "production_unchanged": true,
+  "project_env_and_auth_config_unchanged": true,
+  "url_http": 302,
+  "url_requires_vercel_authentication": true,
+  "runtime_ui_check": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION",
+  "deployment_scoped_env_names": [
+    "DATABASE_URL",
+    "SEARCH_PROVIDER",
+    "AI_DEMO_MODE",
+    "ADVISOR_READ_ONLY_PREVIEW",
+    "STORIES_PREVIEW_READ_ONLY",
+    "BEE_AI_TRACE_TIMING"
+  ],
+  "database_branch_id": "br-morning-tooth-aznv081q",
+  "database_isolation": "existing_dedicated_preview",
+  "user_report_old_preview_ms_approx": 17250,
+  "new_preview_performance": "BLOCKED_PENDING_AUTHORIZED_BROWSER_REQUEST",
+  "trace_contains_chat_or_secrets": false
+}

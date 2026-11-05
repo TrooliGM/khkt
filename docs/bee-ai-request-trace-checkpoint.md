@@ -52,3 +52,8 @@ Standalone từ local: DNS0,64–0,71ms; TCP81–86ms; PostgreSQLSSLRequest62–
 Diff runtime chỉ app.py, advisor/performance.py, advisor/postgres_store.py, advisor/routes.py. Không đổi HTML/CSS/JS/UI/Hero/Firebase/DeepSeekclient/prompts/DDGS/data200/schema/APIrequest-responsebody. Không kiểm lại200video. Bằng chứng [summary.json](qa/bee-ai-request-trace-20261105/summary.json) và JSON span kèm theo; các khoảng song song phải dùng union, không cộng tất cảduration.
 
 Preview bản vá/trace sẽ được ghi bằng receipt sau khi deployment xác minh; READY/sourcehash không phải PASS tốc độ hoặc chức năng trên Preview.
+
+
+## Preview mới đã xác minh
+
+Source **3b0fd6aea536f25e8cb361c762ffc61cd7056cc9**, deployment **dpl_FKm6DhagGP89RpoUCBiE9nCWQmr1**, URL https://khkt-db65pohid-khkt3.vercel.app. READY,121/121sourcefileSHA1khớp commit, gitDirty0, targetPreview. Kế thừa fullPreviewGcB, explicitDATABASE_URLtrỏ đúng DBPreviewđã cấp phép; chỉ deployment này bật trace QA. Globalproject/env/auth/region và ProductionDs3Acu6T không đổi. HTTP302 bảo vệVercelAuthentication giữ nguyên. **Chưa đo được tốc độ/UI trên Preview mới**; đã đề nghị người dùng gửi1lời chào bằng Guest kiểm thử còn quota và cung cấp Timing/X-Bee-Request-ID. Không tạoGuest néquota, khôngbypass. Receipt docs/bee-ai-request-trace-preview.json.
