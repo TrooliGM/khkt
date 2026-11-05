@@ -435,3 +435,8 @@ Nguồn mới nhất người dùng duyệt: D:/Bee_Demo_KhaoSat_Chat_QuayVeGon_
 
 
 Preview optional-survey963e49f/dpl_5ijJmov6GjAnpib9b6wX37zQP5EG đã READY/source121filekhớp, URLkhkt-kc1ao4a1c-khkt3.vercel.app vẫn302/Auth và Chrome tới login. UI/LIVE trên Preview còn BLOCKED; local fixture không thay nghiệm thu này. Giữ main/Production/env/auth/database. Kho nghiên cứu vẫn proposal chưa duyệt; xem docs/bee-approved-survey-preview.json và checkpoint.
+
+
+### Bee AI performance — 05/11/2026, đã xác nhận phạm vi
+
+Chỉ hiệu suất, không UI/DDL/main/Production. Worktree D:/ui-resources/bee-ai-performance-20261105, nhánh fix/bee-ai-performance-20261105 từc8f2dde. LIVE trước lời chào25.23s gồm8kết nối PG và2.18s model. Đã sửa reuse theo request/offload DB/reconnect, gối config với tải/tạo session sau auth, giữ prompt/owner/single-flight và pointer khi config lỗi. QA94Python+231subtests,13Node/Chrome4width PASS; DeepSeek thật local route đạt, DDGS chưa nguồn kiểm chứng. Tăng tốc đo có kiểm soát, chưa khẳng định Vercel/Neon sau sửa. Preview cũ963e49f thực thiếu DATABASE_URL/SEARCH_PROVIDER theo metadata/scope, đính chính nhận định cấu hình full trước đây; không tạo Preview thiếu cấu hình hoặc đổi Production để né blocker. Streaming end-to-end chưa triển khai vì cần giữ kiểm định/atomic quota. Chi tiết docs/bee-ai-performance-checkpoint.md; proposal nghiên cứu cũ vẫn chưa duyệt, không làm migration.

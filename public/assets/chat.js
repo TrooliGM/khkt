@@ -324,15 +324,21 @@ function renderMessages() {
   renderHistory();
   if (active && !needsSurvey()) scrollBottom(); else $('#chat-scroll').scrollTop = 0;
 }
+let preparedCreation=null;
+async function requestNewSession() {
+  const source=surveyFlow.sourceID(),body={remember:$('#remember-chat').checked,...(entryContext||{}),...(source?{survey_source_id:source}:{})};
+  try{return await jsonAPI('/api/ai/sessions',{method:'POST',body:JSON.stringify(body)});}
+  catch(error){if(error.code!=='SURVEY_CONTEXT_UNAVAILABLE'||!source)throw error;surveyFlow.clearSource();delete body.survey_source_id;return jsonAPI('/api/ai/sessions',{method:'POST',body:JSON.stringify(body)});}
+}
 async function createSession() {
   if (active) return active;
   if (creation) return creation;
   const epoch = identityEpoch;
   const task=(async()=>{
-    const source=surveyFlow.sourceID(),body={remember:$('#remember-chat').checked,...(entryContext||{}),...(source?{survey_source_id:source}:{})};
-    let data;
-    try{data=await jsonAPI('/api/ai/sessions',{method:'POST',body:JSON.stringify(body)});}
-    catch(error){if(error.code!=='SURVEY_CONTEXT_UNAVAILABLE'||!source)throw error;surveyFlow.clearSource();delete body.survey_source_id;data=await jsonAPI('/api/ai/sessions',{method:'POST',body:JSON.stringify(body)});}
+    const prepared=preparedCreation;preparedCreation=null;
+    const ready=prepared?await prepared:null;
+    if(ready?.error)throw ready.error;
+    const data=ready?.data||await requestNewSession();
     if (epoch !== identityEpoch) throw new Error('Phiên đăng nhập đã thay đổi.');
     active = data.session; selectedSession=active.id; entryContext = null; pending = null;
     surveyFlow.restore(active,{careerEntry:Boolean(entryCareer)});upsertSession(active);rememberActive(); renderMessages();return active;
@@ -353,7 +359,7 @@ async function startChat(prompt = '') {
   } catch (error) { notice(failure(error)); }
   finally { busy = false;phase='idle'; updateControls(); if (active) $('#message-input').focus(); }
 }
-async function loadSession(id) {
+async function loadSession(id, preloaded = null) {
   if (!user || (!user.server_guest && auth?.currentUser?.uid!==user.uid)) {
     const target=loginURL();persistJourney();clearPrivateUI();location.replace(target);return;
   }
@@ -367,7 +373,9 @@ async function loadSession(id) {
   if(window.innerWidth<=760)setSidebar(false);
   const epoch = identityEpoch;
   try {
-    const data = savedCache ? {session:savedCache} : await jsonAPI(`/api/ai/sessions/${id}`,{signal:controller.signal});
+    const prepared = !savedCache && preloaded ? await preloaded : null;
+    if (prepared?.error) throw prepared.error;
+    const data = savedCache ? {session:savedCache} : prepared?.data || await jsonAPI(`/api/ai/sessions/${id}`,{signal:controller.signal});
     if (epoch !== identityEpoch || ticket!==navigation) return;
     $('#message-input').value = '';
     active = data.session;
@@ -573,7 +581,7 @@ async function runAnalysis(id,retry=false,show=false) {
 
 function clearPrivateUI() {
   analysisRequests.clear();analysisFailures.clear();
-  navigation++;navigationAbort?.abort();navigationAbort=null;loadingSession=null;selectedSession=null;sessionCache.clear();creation=null;
+  navigation++;navigationAbort?.abort();navigationAbort=null;loadingSession=null;selectedSession=null;sessionCache.clear();creation=null;preparedCreation=null;
   identityEpoch++; entryContext = null; cancelMic(); surveyFlow.clear(); preparedQuestions.clear();preparedCareers.clear();previousDrafts.clear(); $('#career-survey').hidden = true;
   $('#survey-answer').value = '';
   $('#survey-suggestions').replaceChildren();
@@ -663,6 +671,30 @@ async function initialize() {
         persistJourney();const target=loginURL();clearPrivateUI();location.replace(target);
       }
     });
+    const entryURL = new URL(location.href),journey=currentJourney();
+    const requested=entryURL.searchParams.get('conversation') ||
+      (entryURL.searchParams.has('mode')&&journey?.uid===owner?journey.id:null);
+    let previous; try { previous = sessionStorage.getItem(storageKey()); } catch { /* Storage is optional. */ }
+    const initialSession = requested || (!entryURL.searchParams.has('mode') ? previous : null);
+    // Both requests independently verify the same restored owner. Settled errors
+    // are consumed by loadSession; a token/identity change still fails jsonAPI.
+    const preloaded = /^[a-f0-9-]{36}$/i.test(initialSession||'')
+      ? jsonAPI(`/api/ai/sessions/${initialSession}`).then(data=>({data}),error=>({error})) : null;
+    if(!initialSession&&(entryURL.searchParams.has('mode')||entryURL.searchParams.get('start')==='1'||user.server_guest||user.isAnonymous)){
+      if(entryURL.searchParams.has('mode'))entryContext={mode:entryURL.searchParams.get('mode'),...(entryURL.searchParams.get('career_id')?{career_id:entryURL.searchParams.get('career_id')}:{})};
+      // Same authenticated POST and createSession single-flight; only network
+      // work overlaps config. UI binds the result through the existing flow.
+      const preparationEpoch=identityEpoch;
+      preparedCreation=requestNewSession().then(data=>{
+        // Config can fail after a successful POST. Retain only the verified
+        // owner's pointer so retry/reload reopens it instead of creating again.
+        if(identityEpoch===preparationEpoch&&user?.uid===owner){
+          try{sessionStorage.setItem(storageKey(),data.session.id);}catch{}
+          rememberJourney(owner,data.session);
+        }
+        return {data};
+      },error=>({error}));
+    }
     const historyTask=refreshHistory().catch(error=>{if(user?.uid===owner)notice(failure(error));});
     const bootstrap=window.__labanBootstrapConfig;delete window.__labanBootstrapConfig;
     config = bootstrap?.uid===user.uid ? bootstrap.data : await jsonAPI('/api/ai/config');
@@ -682,14 +714,10 @@ async function initialize() {
     $('#mode-banner').hidden = !banner.length; $('#mode-banner').textContent = banner.join(' ');
     $('#auth-loading').hidden = true; $('#chat-app').hidden = false;document.body.dataset.chatState='ready';
     setSidebar(false);
-    const entryURL = new URL(location.href);
     // Native links can be followed before the previous page's JS hydrates them.
     // Reuse a tab-local hint only for this verified owner; loadSession still GETs
     // the server's owned conversation. A hint never grants data access.
-    const journey=currentJourney();
-    const requested=entryURL.searchParams.get('conversation') ||
-      (entryURL.searchParams.has('mode')&&journey?.uid===owner?journey.id:null);
-    if(requested && /^[a-f0-9-]{36}$/i.test(requested)) await loadSession(requested);
+    if(requested && /^[a-f0-9-]{36}$/i.test(requested)) await loadSession(requested,preloaded);
     else if (entryURL.searchParams.has('mode')) {
       const mode = entryURL.searchParams.get('mode');
       const career_id = entryURL.searchParams.get('career_id');
@@ -698,8 +726,7 @@ async function initialize() {
       await startChat();
       if (active) { const canonical=new URL(location.href);canonical.searchParams.delete('mode');canonical.searchParams.delete('career_id');history.replaceState(null,'',canonical); }
     }
-    let previous; try { previous = sessionStorage.getItem(storageKey()); } catch { /* Không bắt buộc storage. */ }
-    if (!active && !requested && previous) await loadSession(previous);
+    if (!active && !requested && previous) await loadSession(previous,initialSession===previous?preloaded:null);
     else renderMessages();
     const explored=entryURL.searchParams.get('career_id')||exploredCareer(user.uid,active?.id);
     if(active&&/^[a-z0-9-]{1,80}$/.test(explored||'')&&active.messages[0].exploration_journey?.current!==explored){

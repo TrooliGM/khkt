@@ -1,0 +1,61 @@
+{
+  "environment": "Local app routes, real existing DeepSeek credentials + real DDGS, disposable loopback PostgreSQL; NOT deployed Vercel/Neon or Google Member",
+  "runs": [
+    {
+      "case": "greeting",
+      "status": 200,
+      "total_ms": 2538.2,
+      "server_timing": "db_connect;dur=17.5, db_sql;dur=19.8, auth_verify;dur=19.9, context_history;dur=1.1, context_careers;dur=42.6, web_search;dur=0.3, context_prompt;dur=3.9, llm_completion;dur=2321.9, answer_and_validation;dur=2387.0, memory_compression;dur=0.0, persist_answer;dur=15.1, app;dur=2535.3, db_connections;desc=\"1\", db_queries;desc=\"38\", llm_calls;desc=\"1\", llm_input_tokens;desc=\"10789\", llm_output_tokens;desc=\"225\", ai_pipeline;desc=\"task41\"",
+      "answer_characters": 313,
+      "search_status": "not_needed",
+      "sources": 0,
+      "quota": {
+        "limit": 8,
+        "used_questions": 1,
+        "remaining": 7
+      },
+      "content_type": "application/json",
+      "duplicate_retry": "PASS_NO_EXTRA_CHARGE_OR_PROVIDER_CALL",
+      "duplicate_timing": "db_connect;dur=24.6, db_sql;dur=7.7, auth_verify;dur=27.9, app;dur=39.3, db_connections;desc=\"1\", db_queries;desc=\"12\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+    },
+    {
+      "case": "career",
+      "status": 200,
+      "total_ms": 11187.4,
+      "server_timing": "db_connect;dur=22.1, db_sql;dur=24.0, auth_verify;dur=25.7, context_history;dur=0.0, context_careers;dur=24.7, web_search;dur=0.1, context_prompt;dur=0.7, llm_completion;dur=10937.2, navigation_review;dur=3273.9, answer_and_validation;dur=11078.4, memory_compression;dur=0.0, persist_answer;dur=13.8, app;dur=11183.6, db_connections;desc=\"1\", db_queries;desc=\"38\", llm_calls;desc=\"4\", llm_input_tokens;desc=\"25277\", llm_output_tokens;desc=\"1561\", ai_pipeline;desc=\"task41\"",
+      "answer_characters": 899,
+      "search_status": "not_needed",
+      "sources": 0,
+      "quota": {
+        "limit": 8,
+        "used_questions": 2,
+        "remaining": 6
+      },
+      "content_type": "application/json"
+    },
+    {
+      "case": "internet",
+      "status": 200,
+      "total_ms": 18359.3,
+      "server_timing": "db_connect;dur=32.5, db_sql;dur=24.7, auth_verify;dur=36.3, context_history;dur=0.1, context_careers;dur=37.8, web_search;dur=12010.1, context_prompt;dur=1.7, llm_completion;dur=6157.3, navigation_review;dur=1973.1, answer_and_validation;dur=6215.6, memory_compression;dur=0.0, persist_answer;dur=9.8, app;dur=18354.8, db_connections;desc=\"1\", db_queries;desc=\"38\", llm_calls;desc=\"2\", llm_input_tokens;desc=\"14355\", llm_output_tokens;desc=\"991\", ai_pipeline;desc=\"task41\"",
+      "answer_characters": 1235,
+      "search_status": "unavailable",
+      "sources": 0,
+      "quota": {
+        "limit": 8,
+        "used_questions": 3,
+        "remaining": 5
+      },
+      "content_type": "application/json"
+    }
+  ],
+  "model": "deepseek-flash",
+  "initial_quota": {
+    "limit": 8,
+    "used_questions": 0,
+    "remaining": 8
+  },
+  "status": "PARTIAL_DEEPSEEK_PASS_SEARCH_UNVERIFIED",
+  "verified_internet": "BLOCKED_ZERO_VERIFIED_SOURCES",
+  "http_cases": "PASS_3"
+}

@@ -1,0 +1,30 @@
+{
+  "environment": "Direct existing local DeepSeek config, real provider; not deployed website or Neon",
+  "model": "deepseek-flash",
+  "db_calls": 0,
+  "stream": true,
+  "limit_tokens": 64,
+  "http_status": 200,
+  "headers_ms": 503.0,
+  "first_content_ms": 1342.5,
+  "usage": {
+    "prompt_tokens": 27,
+    "completion_tokens": 14,
+    "total_tokens": 41,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 27
+  },
+  "finish_reason": "stop",
+  "total_ms": 1543.7,
+  "characters": 31,
+  "status": "PASS_DIAGNOSTIC_ONLY",
+  "network_trace_ms": {
+    "connection.connect_tcp.started": 92.3,
+    "connection.connect_tcp.complete": 247.7,
+    "connection.start_tls.started": 247.8,
+    "connection.start_tls.complete": 304.1
+  }
+}

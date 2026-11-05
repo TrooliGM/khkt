@@ -1,0 +1,269 @@
+{
+  "environment": "Real disposable local PostgreSQL, synthetic Firebase/model, Chrome157 viewport emulation; NOT Neon/DeepSeek LIVE or physical devices",
+  "controlled_delay_ms": {
+    "auth_config": 500,
+    "ai_config": 500
+  },
+  "label": "perf-regression",
+  "checks": [
+    "12 real groups; selected slot0/5, back89/100px, order, four widths PASS",
+    "Skip -> chat, survey later, all5 real choices/open opinions, Back/reload/rating/comments, no repeat survey PASS",
+    "Existing Member career prompt, no survey gate/auto-send, one detail fetch and at most one required journey PUT PASS",
+    "Guest/Member fresh/existing handoff matrix PASS; no survey gate/auto-send/account crossover, existing sessions reused",
+    "Pause incomplete survey -> chat -> reload -> resume preserves selected choice/open draft PASS"
+  ],
+  "widths": {
+    "360": {
+      "index": 5,
+      "height": 89,
+      "overflow": false
+    },
+    "390": {
+      "index": 5,
+      "height": 89,
+      "overflow": false
+    },
+    "1280": {
+      "index": 5,
+      "height": 100,
+      "overflow": false
+    },
+    "1440": {
+      "index": 5,
+      "height": 100,
+      "overflow": false
+    }
+  },
+  "touch_probe": {
+    "events": [
+      {
+        "type": "pointerdown",
+        "tag": "STRONG",
+        "group": "finance",
+        "x": 285.5,
+        "y": 544.25
+      },
+      {
+        "type": "touchstart",
+        "tag": "STRONG",
+        "group": "finance"
+      },
+      {
+        "type": "pointerup",
+        "tag": "STRONG",
+        "group": "finance",
+        "x": 285.5,
+        "y": 544.25
+      },
+      {
+        "type": "touchend",
+        "tag": "STRONG",
+        "group": "finance"
+      }
+    ],
+    "viewport": {
+      "x": 0,
+      "y": 0,
+      "scale": 1
+    }
+  },
+  "touch_activation": "BLOCKED: synthetic touch has no compatibility click on plain control; physical device NOT TESTED",
+  "handoff": {
+    "public_detail_calls": 1,
+    "session_posts": 0,
+    "exploration_writes": 1
+  },
+  "status": "PASS",
+  "js_errors": 0,
+  "live_services": "NOT_TESTED_IN_FIXTURE",
+  "matrix": {
+    "guest-new": {
+      "prompt_ready_ms": 752.8999999999069,
+      "requests": [
+        {
+          "path": "/api/career-library/lap-trinh",
+          "method": "GET",
+          "ms": 63.799999999813735,
+          "status": 200,
+          "timing": null
+        },
+        {
+          "path": "/api/ai/guest/session",
+          "method": "POST",
+          "ms": 30.200000000186265,
+          "status": 200,
+          "timing": "db_connect;dur=19.1, db_sql;dur=3.7, app;dur=25.9, db_connections;desc=\"1\", db_queries;desc=\"4\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/sessions",
+          "method": "GET",
+          "ms": 158.89999999990687,
+          "status": 200,
+          "timing": "db_connect;dur=142.4, db_sql;dur=5.6, app;dur=153.8, db_connections;desc=\"1\", db_queries;desc=\"4\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/sessions",
+          "method": "POST",
+          "ms": 171.3000000002794,
+          "status": 201,
+          "timing": "db_connect;dur=141.9, db_sql;dur=15.8, app;dur=167.2, db_connections;desc=\"1\", db_queries;desc=\"12\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/config",
+          "method": "GET",
+          "ms": 557.7999999998137,
+          "status": 200,
+          "timing": "db_connect;dur=27.8, db_sql;dur=5.3, app;dur=38.2, db_connections;desc=\"1\", db_queries;desc=\"8\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        }
+      ],
+      "quota": "Khách · còn 8/8 lượt",
+      "survey_hidden": true,
+      "posts": 1,
+      "detail_calls": 1,
+      "journey_puts": 0,
+      "auto_sends": 0
+    },
+    "guest-existing": {
+      "prompt_ready_ms": 696,
+      "requests": [
+        {
+          "path": "/api/career-library/ky-su-du-lieu",
+          "method": "GET",
+          "ms": 6.899999999906868,
+          "status": 200,
+          "timing": null
+        },
+        {
+          "path": "/api/ai/guest/session",
+          "method": "POST",
+          "ms": 26.199999999720603,
+          "status": 200,
+          "timing": "db_connect;dur=18.4, db_sql;dur=2.0, app;dur=22.4, db_connections;desc=\"1\", db_queries;desc=\"2\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/sessions",
+          "method": "GET",
+          "ms": 30.600000000093132,
+          "status": 200,
+          "timing": "db_connect;dur=18.0, db_sql;dur=3.1, app;dur=25.6, db_connections;desc=\"1\", db_queries;desc=\"4\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/sessions/840b6c0b-9a33-4f65-a2b9-587bd39065b4",
+          "method": "GET",
+          "ms": 144.5,
+          "status": 200,
+          "timing": "db_connect;dur=131.3, db_sql;dur=3.8, app;dur=140.5, db_connections;desc=\"1\", db_queries;desc=\"4\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/config",
+          "method": "GET",
+          "ms": 541.3999999999069,
+          "status": 200,
+          "timing": "db_connect;dur=24.1, db_sql;dur=5.4, app;dur=34.8, db_connections;desc=\"1\", db_queries;desc=\"8\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/sessions/840b6c0b-9a33-4f65-a2b9-587bd39065b4/exploration",
+          "method": "PUT",
+          "ms": 47.200000000186265,
+          "status": 200,
+          "timing": "db_connect;dur=26.6, db_sql;dur=8.8, app;dur=43.1, db_connections;desc=\"1\", db_queries;desc=\"13\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        }
+      ],
+      "quota": "Khách · còn 7/8 lượt",
+      "survey_hidden": true,
+      "posts": 0,
+      "detail_calls": 1,
+      "journey_puts": 1,
+      "auto_sends": 0
+    },
+    "member-new": {
+      "prompt_ready_ms": 585.8999999999069,
+      "requests": [
+        {
+          "path": "/api/career-library/lap-trinh",
+          "method": "GET",
+          "ms": 7.900000000372529,
+          "status": 200,
+          "timing": null
+        },
+        {
+          "path": "/api/ai/sessions",
+          "method": "GET",
+          "ms": 42.60000000009313,
+          "status": 200,
+          "timing": "db_connect;dur=25.5, db_sql;dur=2.3, app;dur=36.0, db_connections;desc=\"1\", db_queries;desc=\"2\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/sessions",
+          "method": "POST",
+          "ms": 43.60000000009313,
+          "status": 201,
+          "timing": "db_connect;dur=26.0, db_sql;dur=2.9, app;dur=38.1, db_connections;desc=\"1\", db_queries;desc=\"4\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/config",
+          "method": "GET",
+          "ms": 518.1000000000931,
+          "status": 200,
+          "timing": "app;dur=3.2, db_connections;desc=\"0\", db_queries;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        }
+      ],
+      "quota": "",
+      "survey_hidden": true,
+      "posts": 1,
+      "detail_calls": 1,
+      "journey_puts": 0,
+      "auto_sends": 0
+    },
+    "member-existing": {
+      "prompt_ready_ms": 646.1999999997206,
+      "requests": [
+        {
+          "path": "/api/career-library/ky-su-du-lieu",
+          "method": "GET",
+          "ms": 11.700000000186265,
+          "status": 200,
+          "timing": null
+        },
+        {
+          "path": "/api/ai/sessions/2c417968-e867-4735-bb53-682924c4b78b",
+          "method": "GET",
+          "ms": 37.60000000009313,
+          "status": 200,
+          "timing": "db_connect;dur=21.0, db_sql;dur=2.2, app;dur=31.8, db_connections;desc=\"1\", db_queries;desc=\"2\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/sessions",
+          "method": "GET",
+          "ms": 39.299999999813735,
+          "status": 200,
+          "timing": "db_connect;dur=20.5, db_sql;dur=2.2, app;dur=28.8, db_connections;desc=\"1\", db_queries;desc=\"2\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/config",
+          "method": "GET",
+          "ms": 512.3999999999069,
+          "status": 200,
+          "timing": "app;dur=3.3, db_connections;desc=\"0\", db_queries;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/sessions/2c417968-e867-4735-bb53-682924c4b78b/exploration",
+          "method": "PUT",
+          "ms": 41.299999999813735,
+          "status": 200,
+          "timing": "db_connect;dur=23.1, db_sql;dur=6.5, app;dur=36.7, db_connections;desc=\"1\", db_queries;desc=\"11\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        }
+      ],
+      "quota": "",
+      "survey_hidden": true,
+      "posts": 0,
+      "detail_calls": 1,
+      "journey_puts": 1,
+      "auto_sends": 0
+    }
+  },
+  "analysis_fixture": {
+    "analysis": 2
+  },
+  "research": "Awaiting separate schema/consent/manager approval; no public read/export route"
+}

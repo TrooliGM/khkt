@@ -1,0 +1,60 @@
+{
+  "environment": "Chrome157 synthetic Firebase, actual local Guest cookie + disposable local PG, both config and create delayed500ms; NOT LIVE/physical",
+  "controlled_delay_ms": {
+    "auth_config": 500,
+    "ai_config": 500
+  },
+  "label": "first-open-before",
+  "cases": [
+    {
+      "ready_ms": 1758.5999999996275,
+      "posts": 1,
+      "auto_send": 0,
+      "quota": "Khách · còn 8/8 lượt",
+      "actor": "Guest",
+      "iteration": 1
+    },
+    {
+      "ready_ms": 1266.8999999999069,
+      "posts": 1,
+      "auto_send": 0,
+      "quota": "Khách · còn 8/8 lượt",
+      "actor": "Guest",
+      "iteration": 2
+    },
+    {
+      "ready_ms": 1227.6999999997206,
+      "posts": 1,
+      "auto_send": 0,
+      "quota": "Khách · còn 8/8 lượt",
+      "actor": "Guest",
+      "iteration": 3
+    },
+    {
+      "ready_ms": 1159,
+      "posts": 1,
+      "auto_send": 0,
+      "quota": "",
+      "actor": "Member",
+      "iteration": 1
+    },
+    {
+      "ready_ms": 1265.8999999999069,
+      "posts": 1,
+      "auto_send": 0,
+      "quota": "",
+      "actor": "Member",
+      "iteration": 2
+    },
+    {
+      "ready_ms": 1121.3000000002794,
+      "posts": 1,
+      "auto_send": 0,
+      "quota": "",
+      "actor": "Member",
+      "iteration": 3
+    }
+  ],
+  "status": "PASS",
+  "js_errors": 0
+}

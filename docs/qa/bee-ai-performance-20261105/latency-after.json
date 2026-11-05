@@ -1,0 +1,185 @@
+{
+  "environment": "Chrome157 viewport emulation, synthetic Firebase/model, real disposable PG; config/detail each delayed500ms; NOT LIVE or physical phone",
+  "controlled_delay_ms": {
+    "auth_config": 500,
+    "ai_config": 500
+  },
+  "label": "latency-after",
+  "frontend_render": {
+    "body_to_dom_ms": 43.8000000002794,
+    "body_to_two_raf_ms": 56.3000000002794,
+    "scope": "Synthetic long reply, actual JSON parse-to-DOM; two requestAnimationFrame opportunities, not physical screen measurement"
+  },
+  "owned_navigation": [
+    {
+      "ready_ms": 728,
+      "requests": [
+        {
+          "path": "/api/ai/sessions",
+          "method": "GET",
+          "ms": 32.39999999990687,
+          "status": 200,
+          "timing": "db_connect;dur=22.0, db_sql;dur=2.7, app;dur=28.3, db_connections;desc=\"1\", db_queries;desc=\"2\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/config",
+          "method": "GET",
+          "ms": 515.3999999999069,
+          "status": 200,
+          "timing": "app;dur=3.9, db_connections;desc=\"0\", db_queries;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/sessions/1eec96f7-46b0-4fbc-af53-b0b995b3e866",
+          "method": "GET",
+          "ms": 80.89999999990687,
+          "status": 200,
+          "timing": "db_connect;dur=32.7, db_sql;dur=2.6, app;dur=43.7, db_connections;desc=\"1\", db_queries;desc=\"2\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        }
+      ],
+      "overflow": false,
+      "width": 390
+    },
+    {
+      "ready_ms": 643.5999999996275,
+      "requests": [
+        {
+          "path": "/api/ai/sessions",
+          "method": "GET",
+          "ms": 32.60000000009313,
+          "status": 200,
+          "timing": "db_connect;dur=22.3, db_sql;dur=2.6, app;dur=28.1, db_connections;desc=\"1\", db_queries;desc=\"2\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/config",
+          "method": "GET",
+          "ms": 528.6000000000931,
+          "status": 200,
+          "timing": "app;dur=3.8, db_connections;desc=\"0\", db_queries;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/sessions/1eec96f7-46b0-4fbc-af53-b0b995b3e866",
+          "method": "GET",
+          "ms": 48.10000000009313,
+          "status": 200,
+          "timing": "db_connect;dur=28.5, db_sql;dur=4.9, app;dur=42.0, db_connections;desc=\"1\", db_queries;desc=\"2\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        }
+      ],
+      "overflow": false,
+      "width": 390
+    },
+    {
+      "ready_ms": 616.1000000000931,
+      "requests": [
+        {
+          "path": "/api/ai/sessions",
+          "method": "GET",
+          "ms": 31.199999999720603,
+          "status": 200,
+          "timing": "db_connect;dur=21.5, db_sql;dur=2.7, app;dur=27.1, db_connections;desc=\"1\", db_queries;desc=\"2\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/config",
+          "method": "GET",
+          "ms": 515.5,
+          "status": 200,
+          "timing": "app;dur=3.1, db_connections;desc=\"0\", db_queries;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/sessions/1eec96f7-46b0-4fbc-af53-b0b995b3e866",
+          "method": "GET",
+          "ms": 40.89999999990687,
+          "status": 200,
+          "timing": "db_connect;dur=25.0, db_sql;dur=2.4, app;dur=34.7, db_connections;desc=\"1\", db_queries;desc=\"2\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        }
+      ],
+      "overflow": false,
+      "width": 390
+    },
+    {
+      "ready_ms": 734.5999999996275,
+      "requests": [
+        {
+          "path": "/api/ai/sessions",
+          "method": "GET",
+          "ms": 29.299999999813735,
+          "status": 200,
+          "timing": "db_connect;dur=20.0, db_sql;dur=2.2, app;dur=25.0, db_connections;desc=\"1\", db_queries;desc=\"2\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/config",
+          "method": "GET",
+          "ms": 526.3000000002794,
+          "status": 200,
+          "timing": "app;dur=4.1, db_connections;desc=\"0\", db_queries;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/sessions/1eec96f7-46b0-4fbc-af53-b0b995b3e866",
+          "method": "GET",
+          "ms": 154.89999999990687,
+          "status": 200,
+          "timing": "db_connect;dur=135.3, db_sql;dur=3.4, app;dur=147.6, db_connections;desc=\"1\", db_queries;desc=\"2\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        }
+      ],
+      "overflow": false,
+      "width": 360
+    },
+    {
+      "ready_ms": 644.5,
+      "requests": [
+        {
+          "path": "/api/ai/sessions",
+          "method": "GET",
+          "ms": 32.10000000009313,
+          "status": 200,
+          "timing": "db_connect;dur=19.6, db_sql;dur=2.5, app;dur=26.3, db_connections;desc=\"1\", db_queries;desc=\"2\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/config",
+          "method": "GET",
+          "ms": 529.9000000003725,
+          "status": 200,
+          "timing": "app;dur=3.9, db_connections;desc=\"0\", db_queries;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/sessions/1eec96f7-46b0-4fbc-af53-b0b995b3e866",
+          "method": "GET",
+          "ms": 54.6999999997206,
+          "status": 200,
+          "timing": "db_connect;dur=33.5, db_sql;dur=4.8, app;dur=47.7, db_connections;desc=\"1\", db_queries;desc=\"2\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        }
+      ],
+      "overflow": false,
+      "width": 1280
+    },
+    {
+      "ready_ms": 616,
+      "requests": [
+        {
+          "path": "/api/ai/sessions",
+          "method": "GET",
+          "ms": 37.5,
+          "status": 200,
+          "timing": "db_connect;dur=28.5, db_sql;dur=2.5, app;dur=33.9, db_connections;desc=\"1\", db_queries;desc=\"2\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/config",
+          "method": "GET",
+          "ms": 519.6999999997206,
+          "status": 200,
+          "timing": "app;dur=4.2, db_connections;desc=\"0\", db_queries;desc=\"0\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        },
+        {
+          "path": "/api/ai/sessions/1eec96f7-46b0-4fbc-af53-b0b995b3e866",
+          "method": "GET",
+          "ms": 54.799999999813735,
+          "status": 200,
+          "timing": "db_connect;dur=34.9, db_sql;dur=4.4, app;dur=48.0, db_connections;desc=\"1\", db_queries;desc=\"2\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\""
+        }
+      ],
+      "overflow": false,
+      "width": 1440
+    }
+  ],
+  "status": "PASS",
+  "js_errors": 0
+}

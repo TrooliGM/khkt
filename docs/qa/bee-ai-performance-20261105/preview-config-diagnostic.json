@@ -1,0 +1,149 @@
+{
+  "production": {
+    "id": "dpl_Ds3Acu6Tjy4z6BLfNRuVyfHnJZxh",
+    "sha": "963e49f69a2c5918729a79ad9a43ec02c440e07b",
+    "state": "READY",
+    "project_id": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+    "regions": [
+      "iad1"
+    ],
+    "required_names_listed": {
+      "DATABASE_URL": true,
+      "DEEPSEEK_API_KEY": true,
+      "FIREBASE_PROJECT_ID": true,
+      "SEARCH_PROVIDER": true
+    }
+  },
+  "existing_preview": {
+    "id": "dpl_5ijJmov6GjAnpib9b6wX37zQP5EG",
+    "sha": "963e49f69a2c5918729a79ad9a43ec02c440e07b",
+    "state": "READY",
+    "project_id": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+    "regions": [
+      "iad1"
+    ],
+    "required_names_listed": {
+      "DATABASE_URL": false,
+      "DEEPSEEK_API_KEY": true,
+      "FIREBASE_PROJECT_ID": true,
+      "SEARCH_PROVIDER": false
+    }
+  },
+  "project_scope_names": [
+    {
+      "key": "SEARCH_PROVIDER",
+      "target": [
+        "production"
+      ],
+      "gitBranch": null,
+      "type": "encrypted"
+    },
+    {
+      "key": "SEARCH_PROVIDER",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "feat/task-4-ai-advisor-3-0",
+      "type": "encrypted"
+    },
+    {
+      "key": "FIREBASE_PROJECT_ID",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "feat/task-4-ai-advisor-3-0",
+      "type": "encrypted"
+    },
+    {
+      "key": "DEEPSEEK_API_KEY",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "feat/task-4-ai-advisor-3-0",
+      "type": "encrypted"
+    },
+    {
+      "key": "DATABASE_URL",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "feat/task-4-ai-advisor-3-0",
+      "type": "encrypted"
+    },
+    {
+      "key": "FIREBASE_PROJECT_ID",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "feat/task-3-1-video-library",
+      "type": "encrypted"
+    },
+    {
+      "key": "DEEPSEEK_API_KEY",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "feat/task-3-1-video-library",
+      "type": "encrypted"
+    },
+    {
+      "key": "DATABASE_URL",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "feat/task-3-1-video-library",
+      "type": "encrypted"
+    },
+    {
+      "key": "DATABASE_URL",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "integrate/premium-preview",
+      "type": "sensitive"
+    },
+    {
+      "key": "DATABASE_URL",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "fix-chat-vercel",
+      "type": "sensitive"
+    },
+    {
+      "key": "DATABASE_URL",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": "fix/vercel-ai-postgres",
+      "type": "sensitive"
+    },
+    {
+      "key": "DATABASE_URL",
+      "target": [
+        "production"
+      ],
+      "gitBranch": null,
+      "type": "sensitive"
+    },
+    {
+      "key": "FIREBASE_PROJECT_ID",
+      "target": [
+        "production",
+        "preview"
+      ],
+      "gitBranch": null,
+      "type": "sensitive"
+    },
+    {
+      "key": "DEEPSEEK_API_KEY",
+      "target": [
+        "production",
+        "preview"
+      ],
+      "gitBranch": null,
+      "type": "sensitive"
+    }
+  ],
+  "decision": "BLOCKED_NEW_FULL_PREVIEW: existing parent lists no DATABASE_URL or SEARCH_PROVIDER; generic Preview scope lacks DB. No environment/security/production changes made."
+}

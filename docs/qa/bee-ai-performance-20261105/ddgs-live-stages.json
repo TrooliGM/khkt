@@ -1,0 +1,18 @@
+{
+  "environment": "Real DDGS + pinned public link validation, no DB or AI",
+  "stages": [
+    {
+      "stage": "ddgs",
+      "ms": 2709.6,
+      "rows": 5
+    },
+    {
+      "stage": "ddgs",
+      "ms": 3970.3,
+      "rows": 5
+    }
+  ],
+  "total_ms": 6692.1,
+  "search_status": "no_verified_sources",
+  "sources": 0
+}

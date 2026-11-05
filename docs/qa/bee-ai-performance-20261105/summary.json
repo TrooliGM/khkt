@@ -1,0 +1,62 @@
+{
+  "base_sha": "c8f2dde69447e5ca6ba1085e48d8af0ebe153d37",
+  "branch": "fix/bee-ai-performance-20261105",
+  "worktree": "D:\\ui-resources\\bee-ai-performance-20261105",
+  "controlled": {
+    "chat_before_ms": 1127.8,
+    "chat_after_ms": 183.8,
+    "eventloop_before_ms": 665.3,
+    "eventloop_after_ms": 34.8,
+    "owned_before_ms": 1251.2,
+    "owned_after_ms": 643.6,
+    "fresh_guest_before_ms": 1266.9,
+    "fresh_guest_after_ms": 773.6,
+    "fresh_member_before_ms": 1159,
+    "fresh_member_after_ms": 633.1,
+    "frontend": {
+      "body_to_dom_ms": 43.8000000002794,
+      "body_to_two_raf_ms": 56.3000000002794,
+      "scope": "Synthetic long reply, actual JSON parse-to-DOM; two requestAnimationFrame opportunities, not physical screen measurement"
+    },
+    "limits": "Local disposable PG + synthetic identity/model; connect80ms and UI config/detail/create500ms injected delays. Not Vercel/Neon speed comparison."
+  },
+  "production_before": {
+    "confirmed_greeting_total_ms": 25228.7,
+    "confirmed_greeting_db_connections": 8,
+    "confirmed_greeting_db_connect_ms": 10599.8,
+    "confirmed_greeting_llm_ms": 2177.8,
+    "probe_completed": false,
+    "last_observation": "Second chat HTTP timing captured but its final body/quota and the Internet case were not asserted; do not claim complete baseline suite."
+  },
+  "real_provider_local_app": {
+    "deepseek": "PASS_3_HTTP_CASES_REAL_MODEL",
+    "search": "BLOCKED_NO_VERIFIED_SOURCES",
+    "database": "Real disposable local PG, not Neon",
+    "firebase_member": "NOT_TESTED"
+  },
+  "streaming": {
+    "deployed_route": "JSON after complete validation/review/atomic commit; no incremental content",
+    "provider_diagnostic": "Real existing deepseek-flash stream, tiny diagnostic prompt only; not full route TTFT",
+    "not_implemented": "Preserve complete link grounding/tool metadata/review and atomic quota semantics; do not show unvalidated tool JSON or drafts as final content."
+  },
+  "tests": "94 Python +231 subtests;13 Node;Chrome four viewports matrix PASS",
+  "protected_unchanged": [
+    "*.css",
+    "*.html",
+    "data/",
+    "advisor/prompt.txt",
+    "advisor/memory-prompt.txt",
+    "public/assets/hero-3d.js",
+    "public/assets/hero-vtv-videos.js",
+    "public/assets/stories.js",
+    "public/assets/firebase-client.js",
+    "deepseek_client.py",
+    "firebase_auth.py",
+    "advisor/guest_quota.py",
+    "advisor/search_provider.py"
+  ],
+  "cloud_changes": false,
+  "preview": "BLOCKED_MISSING_DATABASE_URL_AND_SEARCH_PROVIDER; no new broken Preview created",
+  "physical_devices": "NOT_TESTED",
+  "touch_activation": "BLOCKED: synthetic touch has no compatibility click on plain control; physical device NOT TESTED"
+}

@@ -1,0 +1,61 @@
+{
+  "environment": "Chrome157 synthetic Firebase, actual local Guest cookie + disposable local PG, both config and create delayed500ms; NOT LIVE/physical",
+  "controlled_delay_ms": {
+    "auth_config": 500,
+    "ai_config": 500
+  },
+  "label": "first-open-after",
+  "cases": [
+    {
+      "ready_ms": 1151,
+      "posts": 1,
+      "auto_send": 0,
+      "quota": "Khách · còn 8/8 lượt",
+      "actor": "Guest",
+      "iteration": 1
+    },
+    {
+      "ready_ms": 726.6000000000931,
+      "posts": 1,
+      "auto_send": 0,
+      "quota": "Khách · còn 8/8 lượt",
+      "actor": "Guest",
+      "iteration": 2
+    },
+    {
+      "ready_ms": 773.6000000000931,
+      "posts": 1,
+      "auto_send": 0,
+      "quota": "Khách · còn 8/8 lượt",
+      "actor": "Guest",
+      "iteration": 3
+    },
+    {
+      "ready_ms": 633.0999999996275,
+      "posts": 1,
+      "auto_send": 0,
+      "quota": "",
+      "actor": "Member",
+      "iteration": 1
+    },
+    {
+      "ready_ms": 626.7000000001863,
+      "posts": 1,
+      "auto_send": 0,
+      "quota": "",
+      "actor": "Member",
+      "iteration": 2
+    },
+    {
+      "ready_ms": 735.8999999999069,
+      "posts": 1,
+      "auto_send": 0,
+      "quota": "",
+      "actor": "Member",
+      "iteration": 3
+    }
+  ],
+  "config_failure_after_post": "PASS: reload reused owner-verified created session, zero new POST; no lost career prompt",
+  "status": "PASS",
+  "js_errors": 0
+}

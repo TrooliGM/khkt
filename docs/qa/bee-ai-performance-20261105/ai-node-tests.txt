@@ -1,0 +1,21 @@
+✔ public catalog pages keep offset order despite out of order responses and reuse a completed result (41.3096ms)
+✔ cancelled or failed responses cannot populate the result cache (2.1852ms)
+✔ return path rejects open redirects, credentials and unsafe internal endpoints (2.0066ms)
+✔ tab drafts restore exact step, text and address without account crossover (2.1722ms)
+✔ draft expiration and corrupt data fail safely (0.3405ms)
+✔ login origin homepage versus exact chat context (0.7249ms)
+✔ explicit chat destination survives missing/overwritten intent and validates conversation ID (0.8019ms)
+✔ 200 career drafts are distinct, grounded and respond only to stated survey goal (2.2392ms)
+✔ server guest claim failure, reload, account guard and lost response recover safely (8.8053ms)
+✔ editable question carries exact career, scene and summary, scoped to one session (1.7727ms)
+✔ expired, future, malformed and missing timestamp do not restore (1.4388ms)
+✔ blocked browser storage fails without an AI call (0.3249ms)
+✔ video draft retains verified source and returns to exact video, bound to one conversation (0.6509ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 160.1115

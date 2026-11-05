@@ -1,0 +1,71 @@
+{
+  "environment": "Production HTTPS real Guest; sequential synthetic questions, no quota reset",
+  "cold_start": "unknown: first observation is not proof of function cold start",
+  "runs": [
+    {
+      "path": "/ai-career-advisor",
+      "method": "GET",
+      "status": 200,
+      "total_ms": 3009.9,
+      "server_timing": null,
+      "cache": "MISS"
+    },
+    {
+      "path": "/api/ai/guest/session",
+      "method": "POST",
+      "status": 200,
+      "total_ms": 3572.7,
+      "server_timing": "db_connect;dur=1916.3, db_sql;dur=915.1, app;dur=3277.6, db_connections;desc=\"1\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\"",
+      "cache": "MISS"
+    },
+    {
+      "path": "/api/ai/config",
+      "method": "GET",
+      "status": 200,
+      "total_ms": 4149.3,
+      "server_timing": "db_connect;dur=1288.4, db_sql;dur=1736.1, auth_verify;dur=2154.5, app;dur=3880.8, db_connections;desc=\"1\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\"",
+      "cache": "MISS"
+    },
+    {
+      "path": "/api/ai/sessions",
+      "method": "POST",
+      "status": 201,
+      "total_ms": 5452.3,
+      "server_timing": "db_connect;dur=1294.9, db_sql;dur=2593.7, auth_verify;dur=2149.8, app;dur=5176.1, db_connections;desc=\"1\", llm_calls;desc=\"0\", llm_input_tokens;desc=\"0\", llm_output_tokens;desc=\"0\"",
+      "cache": "MISS"
+    },
+    {
+      "path": "/api/ai/chat",
+      "method": "POST",
+      "status": 200,
+      "total_ms": 25228.7,
+      "server_timing": "db_connect;dur=10599.8, db_sql;dur=8359.6, auth_verify;dur=2137.4, web_search;dur=0.2, llm_completion;dur=2177.8, app;dur=24956.9, db_connections;desc=\"8\", llm_calls;desc=\"1\", llm_input_tokens;desc=\"10789\", llm_output_tokens;desc=\"230\", ai_pipeline;desc=\"task41\"",
+      "cache": "MISS",
+      "case": "greeting",
+      "answer_characters": 331,
+      "search_status": "not_needed",
+      "sources": 0,
+      "duplicate": false
+    },
+    {
+      "path": "/api/ai/chat",
+      "method": "POST",
+      "status": 200,
+      "total_ms": 33719.3,
+      "server_timing": "db_connect;dur=10649.5, db_sql;dur=8274.4, auth_verify;dur=2174.7, web_search;dur=0.1, llm_completion;dur=10925.6, app;dur=33447.8, db_connections;desc=\"8\", llm_calls;desc=\"4\", llm_input_tokens;desc=\"25233\", llm_output_tokens;desc=\"1537\", ai_pipeline;desc=\"task41\"",
+      "cache": "MISS"
+    }
+  ],
+  "initial_quota": {
+    "limit": 8,
+    "used_questions": 0,
+    "remaining": 8
+  },
+  "mode": "live",
+  "search_enabled": true,
+  "last_quota": {
+    "limit": 8,
+    "used_questions": 1,
+    "remaining": 7
+  }
+}
