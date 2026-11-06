@@ -41,3 +41,12 @@ Nhận định trước đây dùng trường `region=hkg1` của Runtime Logs �
 4test mới PASS: guard vùng/Production/đầu vào sai; guard endpoint/role không hợp lệ; probe tắt không kết nối; PostgreSQL local read-only thật,3SELECT,0provider/cookie,đúngtrace/header.10test hồi quy PASS (3trace/readiness +7metadata/provider-count). Đây là kiểm chức năng cục bộ, không phải tốc độ Vercel/Neon. Kiểm89/90 từ mốc prompt/schema vẫn được kế thừa; FAILvideo đầu bếp cũ đã tái hiện trên3b0fd6a, không sửa dữ liệu video.
 
 UI, prompt/schema/model, validator/semantic review, đăng nhập,quota,200video/truyện, database/schema và Production giữ nguyên ở mốc sửa vùng này. Chỉ tạo Preview, không push/merge main. Trạng thái Preview và probeLIVE ghi receipt riêng sau deploy.
+
+
+## Preview đã tạo và giới hạn hậu kiểm
+
+URL https://khkt-gowfgtgvj-khkt3.vercel.app, deployment `dpl_9X7ozxGxXxnRJ71fseWJtTv3Z38q`, source `523a3b907a619ecdd5f14e08d19ae31f34d33d04`. READY, configuredregions=`sin1`,122/122sourcefileSHA1khớp, gitDirty0, targetPreview. APIxácminhhostname ánhxạ đúngID/source/regions. Globalproject/env/auth/region và ProductionDs3Acu6T không đổi. Không tự gánVERCEL_REGION.
+
+GETSQLprobe `https://khkt-gowfgtgvj-khkt3.vercel.app/api/ai/preview-info?db_probe=true` từ công cụ vẫn302/VercelAuthentication; chưa nhận headerfunction, CLIreader đọc được nhưng chưa có event mới. Vì vậy **chưa xác minh function_region thực/RTT mới hoặc chat sau đổi vùng**, không dùng metadataREADY/sin1 làm bằng chứng tăng tốc.
+
+Đã đề nghị người dùng chỉ mở đúngGETSQLprobe bằng phiênVercelcóquyền, gửiJSONdatabase_probe hoặc báo đãmở; không yêu cầu thêmchat/Guest/quota. GốcJSONread_only vẫn là cờwebsite cũ; transaction chỉđọc của probe nằm ở database_probe.transaction. Receipt docs/bee-ai-neon-region-preview.json.

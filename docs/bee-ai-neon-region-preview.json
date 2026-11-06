@@ -1,0 +1,43 @@
+{
+  "id": "dpl_9X7ozxGxXxnRJ71fseWJtTv3Z38q",
+  "url": "https://khkt-gowfgtgvj-khkt3.vercel.app",
+  "state": "READY",
+  "target": null,
+  "project_id": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+  "source_sha": "523a3b907a619ecdd5f14e08d19ae31f34d33d04",
+  "git_dirty": "0",
+  "regions": [
+    "sin1"
+  ],
+  "source_files_verified": 122,
+  "production_unchanged": true,
+  "project_env_and_auth_config_unchanged": true,
+  "url_http": 302,
+  "url_requires_vercel_authentication": true,
+  "runtime_ui_check": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION",
+  "probe": {
+    "url": "https://khkt-gowfgtgvj-khkt3.vercel.app/api/ai/preview-info?db_probe=true",
+    "source_sha": "523a3b907a619ecdd5f14e08d19ae31f34d33d04",
+    "deployment_id": "dpl_9X7ozxGxXxnRJ71fseWJtTv3Z38q",
+    "regions_metadata": [
+      "sin1"
+    ],
+    "url_mapping_verified": true,
+    "http_status": 302,
+    "diagnostic_headers": {
+      "x-bee-request-id": null,
+      "x-bee-trace-state": null,
+      "x-bee-function-region": null,
+      "server-timing": null
+    },
+    "readiness": "BLOCKED_EXISTING_VERCEL_AUTHENTICATION",
+    "chat_requests_sent": 0,
+    "guest_quota_used": 0,
+    "protection_bypass": false
+  },
+  "actual_function_region": "PENDING_RUNTIME_PROBE",
+  "neon_rtt_after_region_change_ms": null,
+  "full_chat_retest": "NOT_RUN_NO_QUOTA_USED",
+  "runtime_region_not_overridden": true,
+  "production_deployed": false
+}
