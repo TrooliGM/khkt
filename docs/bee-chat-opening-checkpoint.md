@@ -26,10 +26,10 @@ Chỉ sửa tốc độ mở giao diện/ô nhập, giữ thiết kế đã duy�
 - Browser PASS: chưa chọn không tạo session; Skip tạo một session, không gửi chat; Member mobile có 3 hội thoại tổng hợp tải sau ô nhập; bảo toàn nháp; config lỗi sau POST thành công/reload không tạo trùng; Back/Forward; đổi danh tính khi GET đang chờ không nhận dữ liệu riêng tư trả muộn.
 - Hồi quy khảo sát/prompt nghề PASS: Guest/Member mới/cũ, nháp cũ, một fetch nghề, không auto-send, khảo sát đang dở → chat → reload → tiếp tục, đủ 5 câu, lựa chọn/ý kiến/sao/góp ý, reduced-motion/bố cục cũ. Provider tổng hợp chỉ ở fixture, loại khỏi deployment.
 - Chưa thử điện thoại thật/mic thật/Google login LIVE. Touch tổng hợp ở harness nhóm nghề không tạo compatibility-click: BLOCKED, không coi là PASS thiết bị thật.
-- Preview UI/tốc độ còn BLOCKED nếu công cụ gặp Vercel Authentication. Không lấy local thay nghiệm thu Preview. Không gọi chat LIVE mới, reset quota hoặc dùng dữ liệu người dùng thật.
+- Preview mới `dpl_3RvfKYFCHzKAEyST4Eqh9aKecguM`, https://khkt-lwivlsh5y-khkt3.vercel.app, READY; SHA nguồn `4e1e546b5a0ea66bf32145a87572317e08b15bf5`, 124/124 tệp đã đối chiếu, region `sin1`. Cùng project Vercel hiện có; xác minh hash môi trường/cấu hình/auth không đổi và Production vẫn `dpl_Ds3Acu6Tjy4z6BLfNRuVyfHnJZxh` / `963e49f69a2c5918729a79ad9a43ec02c440e07b`. Endpoint Preview yêu cầu Vercel Authentication (HTTP 302), vì thế UI/tốc độ trên deployment chưa được Codex trực tiếp xác nhận. Đang chờ người dùng mở đúng URL trong phiên có quyền để lấy report không gửi chat; chưa dùng kết quả local thay nghiệm thu Preview.
 
 ## Đo Preview không tiêu quota
 
 Trong phiên Vercel được cấp quyền: mở Trang chủ đúng Preview → bấm Bee AI/Bắt đầu khám phá → nếu cần bỏ qua khảo sát → gõ thử, **chưa gửi**. Khi lịch sử tải xong, Console: `JSON.stringify(window.beeChatOpening.report())`. Không gửi Cookie/Authorization/HAR/storage. `from_click=true` xác nhận mốc click; `input_usable`, `session_ready`, `history_ready` là các mốc riêng. Ghép `opening_id` với startup log đúng deployment, không trộn Preview cũ.
 
-Không push main/Production, không migration/reset. Receipt Preview/SHA ghi riêng sau READY và xác minh source; giữ các mục LIVE chưa đo là BLOCKED.
+Không push main/Production, không migration/reset. Receipt và SHA nguồn đã ghi riêng; giữ các mục LIVE chưa đo là BLOCKED.

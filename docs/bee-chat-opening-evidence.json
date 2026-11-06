@@ -324,7 +324,23 @@
     "status": "PASS",
     "js_errors": 0
   },
-  "live_preview": "BLOCKED_BY_EXISTING_VERCEL_AUTHENTICATION_UNTIL_AUTHORIZED_BROWSER_MEASUREMENT",
+  "preview": {
+    "url": "https://khkt-lwivlsh5y-khkt3.vercel.app",
+    "deployment_id": "dpl_3RvfKYFCHzKAEyST4Eqh9aKecguM",
+    "source_sha": "4e1e546b5a0ea66bf32145a87572317e08b15bf5",
+    "state": "READY",
+    "project_id": "prj_ZYNrx6mJp1SUWEX7vGO8c98G7489",
+    "region": ["sin1"],
+    "source_files_verified": 124,
+    "authentication": "Protected by existing Vercel Authentication; unauthenticated request returned HTTP 302",
+    "project_env_auth_configuration_unchanged": true,
+    "production_unchanged": {
+      "deployment_id": "dpl_Ds3Acu6Tjy4z6BLfNRuVyfHnJZxh",
+      "source_sha": "963e49f69a2c5918729a79ad9a43ec02c440e07b"
+    },
+    "runtime_browser_measurement": "PENDING_AUTHORIZED_USER_BROWSER"
+  },
+  "live_preview": "BLOCKED_PENDING_AUTHORIZED_BROWSER_MEASUREMENT",
   "physical_device": "NOT_TESTED",
   "limitations": [
     "No statistical latency guarantee; controlled artificial delays and loopback PostgreSQL differ from Firebase/Neon/Vercel.",
