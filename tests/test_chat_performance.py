@@ -133,6 +133,24 @@ class NavigationStorageTests(unittest.TestCase):
         finally:clients[1].close()
 
 class TimingSafetyTests(unittest.TestCase):
+    def test_preview_readiness_probe_uses_no_database_provider_or_guest_quota(self):
+        from uuid import UUID
+        output=io.StringIO()
+        with patch.dict(os.environ,{'VERCEL_ENV':'preview','BEE_AI_TRACE_TIMING':'true'}),patch('advisor.postgres_store.psycopg.connect') as database,patch('deepseek_client.httpx.AsyncClient') as provider,redirect_stdout(output):
+            with TestClient(app) as client:
+                r=client.get('/api/ai/preview-info')
+        self.assertEqual(r.status_code,200);self.assertEqual(r.headers['x-bee-trace-state'],'enabled')
+        self.assertEqual(str(UUID(r.headers['x-bee-request-id'])),r.headers['x-bee-request-id'])
+        self.assertIn('Server-Timing',r.headers);self.assertEqual(r.headers['Cache-Control'],'no-store')
+        self.assertNotIn('set-cookie',r.headers)
+        rows=[json.loads(line) for line in output.getvalue().splitlines()]
+        summary=next(row for row in rows if row['event']=='bee_ai_timing')
+        self.assertEqual(summary['operation'],'probe');self.assertEqual(summary['request_id'],r.headers['x-bee-request-id'])
+        self.assertEqual(summary['llm_attempts'],0);self.assertEqual(summary['db_connections'],0)
+        database.assert_not_called();provider.assert_not_called()
+        with patch.dict(os.environ,{'VERCEL_ENV':'production','BEE_AI_TRACE_TIMING':'true'}),redirect_stdout(io.StringIO()):
+            with TestClient(app) as client:r=client.get('/api/ai/preview-info')
+        self.assertNotIn('x-bee-trace-state',r.headers)
     def test_failed_trace_sink_does_not_change_request_outcome(self):
         state=RequestPerformance(trace=True)
         with patch('builtins.print',side_effect=BrokenPipeError):state.emit_trace(200)

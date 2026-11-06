@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-06 Asia/Bangkok",
+  "base_sha": "e7d0258ccdca2645b0dc7143085a590370aadda7",
+  "old_observed_deployment": {
+    "sha": "233c614ee5578d9c546d0ae85b7cbbdb8fe281dc",
+    "id": "dpl_GcBXML9AJJsgaNRBmbUxhsbu52FB",
+    "url": "https://khkt-hurgldxi0-khkt3.vercel.app"
+  },
+  "earlier_trace_deployment": {
+    "sha": "3b0fd6aea536f25e8cb361c762ffc61cd7056cc9",
+    "id": "dpl_FKm6DhagGP89RpoUCBiE9nCWQmr1",
+    "url": "https://khkt-db65pohid-khkt3.vercel.app"
+  },
+  "old_latest_request": {
+    "id": "h9xg6-1793895538926-40fd1a23ca20",
+    "confirmed_answer_generation_calls": 2,
+    "total_provider_calls": "UNKNOWN; code permits 2–4 attempts for this structural failure path, including optional review/memory",
+    "retry_duration_ms": null,
+    "browser_21460ms_correlated": false
+  },
+  "tests": {
+    "contract": {
+      "count": 7,
+      "status": "PASS",
+      "test_file": "navigation-contract-tests.txt"
+    },
+    "grounding": {
+      "count": 14,
+      "status": "PASS",
+      "test_file": "navigation-grounding-tests.txt"
+    },
+    "actions": {
+      "count": 11,
+      "status": "PASS",
+      "test_file": "navigation-actions-tests.txt"
+    },
+    "latency_safety": {
+      "count": 5,
+      "status": "PASS",
+      "test_file": "navigation-latency-safety-tests.txt"
+    },
+    "chat_trace": {
+      "count": 11,
+      "status": "PASS",
+      "test_file": "navigation-trace-tests.txt"
+    },
+    "guest_quota": {
+      "count": 16,
+      "status": "PASS",
+      "test_file": "navigation-guest-tests.txt"
+    },
+    "journey": {
+      "count": 13,
+      "status": "PASS",
+      "test_file": "navigation-journey-tests.txt"
+    },
+    "runtime": {
+      "count": 13,
+      "status": "FAIL",
+      "test_file": "navigation-runtime-tests.txt"
+    }
+  },
+  "total_unique_tests": 90,
+  "passed": 89,
+  "baseline_existing_failure": {
+    "baseline_sha": "3b0fd6a",
+    "status": "FAIL",
+    "same_existing_chef_zero_video_assertion": true,
+    "no_live_database_or_provider": true,
+    "runtime_files_replaced_with_baseline": [
+      "app.py",
+      "advisor/graph.py",
+      "advisor/navigation.py",
+      "advisor/navigation_review.py",
+      "advisor/performance.py",
+      "advisor/prompt.txt",
+      "deepseek_client.py"
+    ]
+  },
+  "live_provider_requests_this_task": 0,
+  "guest_chat_requests_this_task": 0,
+  "guest_quota_resets": 0,
+  "database_changes": false,
+  "production_changes": false,
+  "new_preview_live_performance": "NOT_TESTED",
+  "wire_trace_test_scope": "MockTransport and callback privacy tests; not deployed wire/TTFB evidence",
+  "runtime_sha256": {
+    "advisor/graph.py": "eb73809e9f46d9b7d871be5a41328e068ae71bd53acbce9e3a29b74ab4a07c05",
+    "advisor/navigation.py": "9a6b99fd55c2ea146f218adf9a5c9036108f786d6a465ce0a31f1813b8c36215",
+    "advisor/navigation_review.py": "42f755b4e8cdfb7c1b9803cacb11624ea3fdf578082286038b1cb93761633fe5",
+    "advisor/performance.py": "5046d2461f9b029c4d64b1e7b28d2d4c42680c956aefaaee7f2e39d13d7b3c8f",
+    "advisor/prompt.txt": "2ad7a0d2c4e24874b616732ce56d01887e40e45cd6abd8c1ffddcf9da1ebe1a5",
+    "deepseek_client.py": "d4844a19626d341f2f3aa882b180573d8cf926c20194fbf65b70b38210ba9600",
+    "app.py": "963cf713bc241530786a49fb8b4a13f2e579e72be2fa36de34d353407b14d984"
+  }
+}

@@ -10,6 +10,12 @@ from career_library import catalog, find_career, normalize_search
 Kind=Literal['career_profile','career_story','career_exploration']
 TOOL_NAME='present_laban_actions'
 logger=logging.getLogger(__name__)
+def rejected(reason):
+    # Fixed codes only; never retain the user's quote, a proposal or a model response.
+    from .performance import current
+    state=current.get()
+    if state is not None:
+        state.navigation_rejections[reason]=state.navigation_rejections.get(reason,0)+1
 class NavigationMetadataError(ValueError):
     pass
 
@@ -85,20 +91,25 @@ class Proposal(BaseModel):
 
 def actions_from_proposal(raw, state):
     """Source text is not user intent. Require a real user quote as intent basis."""
-    if raw.get('intent') not in ('navigate','explore_options'):return []
+    if raw.get('intent') not in ('navigate','explore_options'):
+        if raw.get('actions'):rejected('intent_not_navigation')
+        return []
     basis=raw.get('basis')
-    if not isinstance(basis,str) or not 2<=len(basis)<=240:return []
+    if not isinstance(basis,str) or not 2<=len(basis)<=240:rejected('basis_length');return []
     users=[state['message']] # Old requests cannot authorize a button for a new topic.
-    if not any(normalize_search(basis) in normalize_search(text) for text in users):return []
+    if not any(normalize_search(basis) in normalize_search(text) for text in users):rejected('basis_not_current_request');return []
     proposals=raw.get('actions');result=[];seen=set()
-    if not isinstance(proposals,list) or len(proposals)>4:return []
+    if not isinstance(proposals,list) or len(proposals)>4:rejected('actions_shape');return []
     for item in proposals:
         try:
-            p=Proposal.model_validate(item);label,href=destination(p.kind,p.career_id)
+            p=Proposal.model_validate(item)
+            if p.career_id is not None and not find_career(p.career_id):rejected('unknown_career_id');continue
+            if p.kind=='career_exploration' and p.career_id is None:rejected('exploration_requires_career');continue
+            label,href=destination(p.kind,p.career_id)
             if href in seen:continue
             seen.add(href)
             result.append(NavigationAction(kind=p.kind,career_id=p.career_id,label=label,href=href).model_dump())
-        except (ValueError,TypeError):continue
+        except (ValueError,TypeError):rejected('proposal_shape_or_destination');continue
     return result
 
 
@@ -139,12 +150,12 @@ def tool():
         'description':'Trả lời cuối và đề xuất nút nội bộ đúng nghề. Không thực thi công cụ bên ngoài.',
         'parameters':{'type':'object','properties':{
             'answer':{'type':'string','description':'Câu trả lời Markdown tự nhiên cho học sinh, không URL. Không tự kết luận phù hợp tuyệt đối.'},
-            'intent':{'type':'string','enum':['navigate','explore_options','reply']},
+            'intent':{'type':'string','enum':['navigate','explore_options','reply'],'description':'reply nếu chỉ trò chuyện/giải thích, với basis="" và actions=[]. Chỉ navigate/explore_options khi thật sự có nút đúng yêu cầu hiện tại.'},
             'profile_updates':{'type':'array','maxItems':0,'items':{'type':'object'},'description':'Trường tương thích cũ, luôn để rỗng.'},
-            'basis':{'type':'string','description':'Trích nguyên một cụm từ lời học sinh trong câu HIỆN TẠI, không lấy yêu cầu cũ, web hay lời AI.', 'maxLength':240},
-            'actions':{'type':'array','maxItems':4,'items':{'type':'object','properties':{
+            'basis':{'type':'string','description':'Khi có nút: trích nguyên cụm 2–240 ký tự trong tin nhắn HIỆN TẠI, không diễn đạt lại/không lấy lịch sử, web hay lời AI. Khi intent=reply: chuỗi rỗng.', 'maxLength':240},
+            'actions':{'type':'array','maxItems':4,'description':'Không cần nút thì []. Mỗi phần tử chỉ có kind và career_id, không URL/label. career_exploration bắt buộc có ID nghề; null chỉ cho thư viện career_profile/career_story.', 'items':{'type':'object','properties':{
                 'kind':{'type':'string','enum':['career_profile','career_story','career_exploration']},
-                'career_id':{'type':['string','null'],'description':'ID đúng từ danh mục; null chỉ để mở thư viện nghề/truyện khi chưa chỉ định nghề.'}},
+                'career_id':{'type':['string','null'],'enum':[c.career_id for c in catalog().careers]+[None],'description':'Chọn đúng ID trong enum, không tên nghề/URL/ID tự tạo. null chỉ cho thư viện career_profile/career_story; career_exploration không được null.'}},
                 'required':['kind','career_id'],'additionalProperties':False}}},
             'required':['answer','intent','basis','actions','profile_updates'],'additionalProperties':False}}}
 

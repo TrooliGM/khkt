@@ -63,18 +63,33 @@ class ChatLatencySafetyTests(unittest.TestCase):
    r=self.client.post('/api/ai/chat',json=self.request());self.assertEqual(r.status_code,502);self.assertEqual(model.call_count,2)
   self.assertEqual(self.client.get('/api/ai/config').json()['guest_quota']['remaining'],8)
   row=self.client.get('/api/ai/sessions/'+self.sid).json()['session'];self.assertEqual(len(row['messages']),1)
- def test_provider_payload_is_identical_to_verified_baseline(self):
+ def test_only_navigation_output_contract_changes_from_verified_baseline(self):
   from advisor import graph
   from advisor.store import empty_profile
   root=Path(__file__).resolve().parents[1];file=root/'artifacts/qa-baseline-graph.py'
   file.write_bytes(subprocess.check_output(['git','show','c8f2dde69447e5ca6ba1085e48d8af0ebe153d37:advisor/graph.py'],cwd=root))
   spec=importlib.util.spec_from_file_location('advisor._qa_baseline_graph',file);old=importlib.util.module_from_spec(spec);sys.modules[spec.name]=old;spec.loader.exec_module(old)
-  self.assertEqual((root/'advisor/prompt.txt').read_bytes().replace(b'\r\n',b'\n'),subprocess.check_output(['git','show','c8f2dde69447e5ca6ba1085e48d8af0ebe153d37:advisor/prompt.txt'],cwd=root).replace(b'\r\n',b'\n'))
-  old.__file__=str(root/'advisor/graph.py')  # Same unchanged prompt asset path.
+  original_prompt=subprocess.check_output(['git','show','c8f2dde69447e5ca6ba1085e48d8af0ebe153d37:advisor/prompt.txt'],cwd=root).decode('utf8').replace('\r\n','\n')
+  updated_prompt=(root/'advisor/prompt.txt').read_text(encoding='utf8')
+  # Preserve every counselling/safety instruction outside the output protocol.
+  self.assertEqual(original_prompt.split('TRẢ LỜI\n')[0],updated_prompt.split('TRẢ LỜI\n')[0])
+  self.assertEqual(original_prompt.split('profile_updates là')[1],updated_prompt.split('profile_updates là')[1])
+  folder=root/'artifacts/nav-contract-baseline';folder.mkdir(exist_ok=True)
+  (folder/'prompt.txt').write_text(original_prompt,encoding='utf8');old.__file__=str(folder/'graph.py')
   payloads=[]
   async def capture(payload,*a,**kw):
    payloads.append(copy.deepcopy(payload));return httpx.Response(200,json={'choices':[{'finish_reason':'stop','message':{'content':'Trả lời tổng hợp kiểm thử.'}}]})
   state={'uid':'synthetic-owner','session_id':'synthetic-session','message':'Chào Bee!','profile':empty_profile(),'session':{'messages':[],'summary':''},'history':[],'careers':'[]','retrieval':{'status':'not_needed','sources':[]}}
   with patch.object(old,'post_completion',side_effect=capture),patch.object(graph,'post_completion',side_effect=capture):
    asyncio.run(old.generate_response_with_retry(state));asyncio.run(graph.generate_response_with_retry(state))
-  self.assertEqual(len(payloads),2);self.assertEqual(payloads[0],payloads[1])
+  self.assertEqual(len(payloads),2)
+  before,after=payloads
+  self.assertEqual(before['messages'][0]['content'],original_prompt)
+  self.assertEqual(after['messages'][0]['content'],updated_prompt)
+  def unaffected(payload):
+   payload=copy.deepcopy(payload)
+   payload['messages']=[m for i,m in enumerate(payload['messages']) if i and not m['content'].startswith('ĐIỀU HƯỚNG NỘI BỘ LA BÀN:')]
+   return payload
+  # Same provider/model/token budget, source/survey/personalization policy,
+  # history and current question. Separate tests exercise stricter navigation schema.
+  self.assertEqual(unaffected(before),unaffected(after))

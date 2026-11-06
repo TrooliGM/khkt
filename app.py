@@ -33,7 +33,9 @@ app = FastAPI(title="Bee | La Bàn Hướng Nghiệp", version="0.1.0")
 async def request_performance(request, call_next):
     from advisor.performance import current, RequestPerformance, measure
     state=RequestPerformance(reuse=request.url.path in ('/api/ai/config','/api/ai/sessions','/api/ai/chat','/api/ai/guest/session') or request.url.path.startswith('/api/ai/sessions/'))
-    state.trace=request.url.path=='/api/ai/chat' and os.getenv('BEE_AI_TRACE_TIMING')=='true'
+    probe=request.url.path=='/api/ai/preview-info' and os.getenv('VERCEL_ENV')=='preview'
+    state.operation='probe' if probe else 'chat'
+    state.trace=(request.url.path=='/api/ai/chat' or probe) and os.getenv('BEE_AI_TRACE_TIMING')=='true'
     token=current.set(state)
     status=500
     try:
@@ -49,7 +51,8 @@ async def request_performance(request, call_next):
             or request.url.path.startswith('/api/career-stories/') and request.url.path.endswith('/ask')):
             response.headers['Server-Timing']=state.header()
             response.headers['Cache-Control']='no-store'
-            if request.url.path=='/api/ai/chat':response.headers['X-Bee-Request-ID']=state.request_id
+            if request.url.path=='/api/ai/chat' or probe:response.headers['X-Bee-Request-ID']=state.request_id
+            if probe:response.headers['X-Bee-Trace-State']='enabled' if state.trace else 'disabled'
         return response
     finally:
         await asyncio.to_thread(state.close)

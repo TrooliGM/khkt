@@ -195,7 +195,8 @@ async def generate_response_with_retry(state):
         'hỏi một câu làm rõ, không tự chọn một nghề. Dùng lịch sử, thứ tự gợi ý và nhóm nút trước để hiểu nghề đó/cái thứ hai. '
         'reference.status=ambiguous nghĩa là chưa có nghề được học sinh chọn: hỏi ngắn giữa các candidates, không ưu tiên nghề đầu hoặc phát nút của riêng một nghề. '
         'Hiểu không dấu, viết tắt và tên gọi tương đương theo nghĩa; chỉ chọn ID thật trong danh mục. '
-        'Mọi câu trả lời dùng cùng hàm cuối; nếu không cần nút thì intent=reply, actions=[], profile_updates=[], answer vẫn Markdown tự nhiên. Không có chức năng Hồ sơ học sinh riêng, không mời mở hoặc xác nhận Hồ sơ. '
+        'Mọi câu trả lời dùng cùng hàm cuối; nếu không cần nút thì intent=reply, basis="", actions=[], profile_updates=[], answer vẫn Markdown tự nhiên. Không có chức năng Hồ sơ học sinh riêng, không mời mở hoặc xác nhận Hồ sơ. '
+        'Lời chào và câu hỏi kiến thức không tự sinh nút nghề. Khi cần nút, basis trích nguyên 2–240 ký tự của tin nhắn hiện tại; mỗi action chỉ có kind/career_id theo schema, không URL/label. career_exploration phải có ID nghề; null chỉ cho thư viện nghề/truyện. '
         'Không tự chuyển trang, không tự lưu nghề suy luận vào hồ sơ. Không tạo URL trong answer; server tạo nút. '
         'basis phải trích nguyên lời học sinh trong câu HIỆN TẠI, không dùng yêu cầu cũ sau khi đổi chủ đề. '
         'Nút phải khớp nghề đang phân tích tích cực trong answer và ý định hiện tại; gọi tên nghề đúng từ danh mục trong phần giải thích liên hệ trước khi đề xuất nút. '
@@ -285,7 +286,11 @@ async def generate_response_with_retry(state):
     from .performance import current
     if current.get() is not None:current.get().values['context_prompt']=(perf_counter()-context_started)*1000
     for attempt in range(2):
-        response = await post_completion(payload)
+        from .performance import current, provider_stage
+        timing=current.get()
+        if timing is not None:timing.answer_retries+=int(attempt>0)
+        with provider_stage('answer'):
+            response = await post_completion(payload)
         try:
             data = response.json()
             choice = data["choices"][0]
@@ -336,8 +341,9 @@ async def generate_response_with_retry(state):
                 payload['messages'].insert(-1,{'role':'system','content':'Metadata điều hướng vừa rồi chưa hợp lệ. Dùng intent=navigate hoặc explore_options khi có nút, basis trích chính xác lời học sinh, career_id đúng từ danh mục; không thay bằng URL hoặc tên nghề. Trả cùng câu trả lời tự nhiên, không nhắc lỗi kỹ thuật.'})
                 payload['messages'].insert(-1,{'role':'system','content':'Đối chiếu nghề trong nút với Ý ĐỊNH HIỆN TẠI và phần phân tích của answer. Không dựa trên tên trong câu phủ định/ví dụ hoặc chỉ liên quan gián tiếp. Nếu chưa chắc đúng nghề, actions=[] và tư vấn tiếp hoặc hỏi làm rõ; không tự chọn nghề thay thế.'})
             payload["messages"].insert(2, {"role": "system", "content":
-                "Hãy trả lời câu hỏi cuối bằng tiếng Việt tự nhiên và Markdown. "
-                "Viết nội dung đầy đủ; không xuất JSON và không nhắc lỗi kỹ thuật."})
+                "Gọi lại present_laban_actions đúng schema, với nội dung đầy đủ bằng Markdown trong trường answer của arguments JSON. "
+                "Không hiển thị JSON/metadata hoặc nhắc lỗi kỹ thuật cho học sinh. Nếu không cần nút: intent=reply, basis='', actions=[], profile_updates=[]. "
+                "Nếu có nút: basis là nguyên văn 2–240 ký tự trong tin nhắn HIỆN TẠI; kind/career_id đúng schema, không URL/label, career_exploration không được null."})
 
 
 @timed('memory_compression')
@@ -363,7 +369,9 @@ async def compress_context(state):
         prompt = Path(__file__).with_name("memory-prompt.txt").read_text(encoding="utf-8")
         payload['messages'][0]['content'] = prompt
         async with asyncio.timeout(8):
-            response = await post_completion(payload, timeout=6, connect=3)
+            from .performance import provider_stage
+            with provider_stage('memory'):
+                response = await post_completion(payload, timeout=6, connect=3)
             choice = response.json()["choices"][0]
             if choice.get("finish_reason") not in (None, "stop"):
                 raise AdvisorOutputError("memory_incomplete")

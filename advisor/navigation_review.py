@@ -84,7 +84,9 @@ async def review_navigation(state, answer, actions):
                'thinking': {'type': 'disabled'}, 'stream': False}
     try:
         async with asyncio.timeout(9):
-            response = await post_completion(payload, timeout=8, connect=3)
+            from .performance import provider_stage
+            with provider_stage('navigation_review'):
+                response = await post_completion(payload, timeout=8, connect=3)
         choice = response.json()['choices'][0]
         if choice.get('finish_reason') not in (None, 'stop'):
             raise ValueError()
