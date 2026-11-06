@@ -373,3 +373,8 @@ Chỉ hiệu suất, không UI/DDL/main/Production. Worktree D:/ui-resources/bee
 ### Sửa hợp đồng đầu ra điều hướng — 06/11/2026, theo yêu cầu trực tiếp
 
 Ưu tiên sửa prompt/schema gây mâu thuẫn trước tối ưu retry. Không bỏ output validation/semantic safety hoặc làm nghèo tư vấn; không đổi provider/endpoint sang strictBeta. Enum200ID và chỉ dẫn rõ là trợ giúp sinh metadata, không bảo đảm non-strict hợp lệ; backend tiếp tục quyết định. Không có rawoutput cũ nên không quy chính xác field gây navigation_metadata_invalid. Chỉ đếm2maincalls là chắc chắn cho đường lỗi đã ghi; tổngprovidercalls/duration cũ chưa có. Muốn đoLIVE mới phải xác minh URL+probeheader/log không dùngquota, rồi tối đa1lượt chat cần thiết; không ép gửi lại các lượt có sẵn, khôngreset/tạoGuestnéquota.89/90test gồm1FAILcó sẵn không được báo toànPASS; chưaProduction/main/DB/UI.
+
+
+### Neon lớn nhất trên lượt LIVE và cách xác minh region — 06/11/2026
+
+Sửa nhận định đã sai: region trong RuntimeLogs làedge theo tài liệuVercel, khôngdùngđểkếtluậnfunctionHongKong. Giữ rawloghkg1 như bằng chứngedge; captureVERCEL_REGIONsystem(khôngoverride) đểxácminhfunction. LIVEf8b47b1retry0/DB11,381trêntổng17,880s nênkhôngbỏ reviewhoặctốiưuAIvôcăn cứ;ưu tiênkhắcphụcPreviewconfiguredregionsiad1kháccode sin1gầnNeonSingapore. Chỉregionsperdeployment,khôngproject/Productionsettings. Cho chẩnđoánđãđượccấpphépPreview,DBprobeopt-inphảiBEGINREADONLY/constantSELECT/bounded/DSNendpoint+roleapproved,khônguserData/Guest/quota;GETdefaultgiữnguyênkhôngDB. KhôngclaimgiảmlatencytrướclúcđoLIVE.

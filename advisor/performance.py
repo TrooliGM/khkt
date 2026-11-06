@@ -7,6 +7,7 @@ from functools import wraps
 from inspect import iscoroutinefunction
 import psycopg
 import json
+import os,re
 from uuid import uuid4
 
 current = ContextVar('request_performance',default=None)
@@ -16,6 +17,8 @@ class RequestPerformance:
         self.reuse=reuse;self.db=None;self.lock=RLock();self.closed=False;self.values={};self.connections=0;self.sql_calls=0;self.provider_calls=0;self.prompt_tokens=0;self.completion_tokens=0;self.pipeline=None
         self.trace=trace;self.origin=perf_counter();self.request_id=str(uuid4());self.events=[]
         self.provider_attempts=0;self.provider_by_kind={};self.answer_retries=0;self.navigation_rejections={};self.operation='chat'
+        region=os.getenv('VERCEL_REGION','')
+        self.function_region=region if re.fullmatch(r'[a-z]{3}\d',region) else None
     def span(self,name,start,end,ok=True):
         if self.trace and len(self.events)<160:
             self.events.append((name,round((start-self.origin)*1000,3),round((end-self.origin)*1000,3),ok))
@@ -24,7 +27,7 @@ class RequestPerformance:
         # Opt-in QA trace: fixed stage names, random request ID, numeric timings.
         # Never arguments, SQL text, URL, identity, cookies or response contents.
         try:
-            print(json.dumps({'event':'bee_ai_timing','operation':self.operation,'request_id':self.request_id,'status':status,'elapsed_ms':round((perf_counter()-self.origin)*1000,3),'db_connections':self.connections,'db_queries':self.sql_calls,'llm_calls':self.provider_calls,'llm_attempts':self.provider_attempts,'llm_by_kind':self.provider_by_kind,'answer_retries':self.answer_retries,'navigation_rejections':self.navigation_rejections,'truncated':len(self.events)>=160}),flush=True)
+            print(json.dumps({'event':'bee_ai_timing','operation':self.operation,'request_id':self.request_id,'function_region':self.function_region,'status':status,'elapsed_ms':round((perf_counter()-self.origin)*1000,3),'db_connections':self.connections,'db_queries':self.sql_calls,'llm_calls':self.provider_calls,'llm_attempts':self.provider_attempts,'llm_by_kind':self.provider_by_kind,'answer_retries':self.answer_retries,'navigation_rejections':self.navigation_rejections,'truncated':len(self.events)>=160}),flush=True)
             for stage,start,end,ok in self.events:
                 print(json.dumps({'event':'bee_ai_span','request_id':self.request_id,'stage':stage,'start_ms':start,'end_ms':end,'ok':ok}),flush=True)
         except (OSError,ValueError):

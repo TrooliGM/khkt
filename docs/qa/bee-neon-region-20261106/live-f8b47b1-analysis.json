@@ -1,0 +1,229 @@
+[
+  {
+    "deployment_id": "dpl_E1mNsouyJDazFjW7eg2qw9KwSMBk",
+    "source_sha": "f8b47b196ca8a9e5fa7923defa73b04ec2d94d30",
+    "summary": {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_timing",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "status": 200,
+      "elapsed_ms": 17880.49,
+      "db_connections": 1,
+      "db_queries": 38,
+      "llm_calls": 2,
+      "llm_attempts": 2,
+      "answer_retries": 0,
+      "truncated": false,
+      "operation": "chat",
+      "llm_by_kind": {
+        "answer": 1,
+        "navigation_review": 1
+      },
+      "navigation_rejections": {}
+    },
+    "stages": {
+      "answer_and_validation": {
+        "count": 1,
+        "sum_ms": 6287.618,
+        "union_ms": 6287.618
+      },
+      "app": {
+        "count": 1,
+        "sum_ms": 17879.882,
+        "union_ms": 17879.882
+      },
+      "auth_verify": {
+        "count": 1,
+        "sum_ms": 1974.135,
+        "union_ms": 1974.135
+      },
+      "context_careers": {
+        "count": 1,
+        "sum_ms": 122.288,
+        "union_ms": 122.288
+      },
+      "context_history": {
+        "count": 1,
+        "sum_ms": 1.713,
+        "union_ms": 1.713
+      },
+      "db_begin": {
+        "count": 8,
+        "sum_ms": 0.213,
+        "union_ms": 0.213
+      },
+      "db_commit": {
+        "count": 8,
+        "sum_ms": 1745.759,
+        "union_ms": 1745.759
+      },
+      "db_connect": {
+        "count": 1,
+        "sum_ms": 1319.072,
+        "union_ms": 1319.072
+      },
+      "db_sql": {
+        "count": 38,
+        "sum_ms": 6571.799,
+        "union_ms": 6571.799
+      },
+      "db_transaction_start": {
+        "count": 8,
+        "sum_ms": 1745.791,
+        "union_ms": 1745.791
+      },
+      "llm_answer": {
+        "count": 1,
+        "sum_ms": 4329.744,
+        "union_ms": 4329.744
+      },
+      "llm_completion": {
+        "count": 2,
+        "sum_ms": 6214.196,
+        "union_ms": 6214.196
+      },
+      "llm_navigation_review": {
+        "count": 1,
+        "sum_ms": 1946.455,
+        "union_ms": 1946.455
+      },
+      "memory_compression": {
+        "count": 1,
+        "sum_ms": 0.019,
+        "union_ms": 0.019
+      },
+      "navigation_review": {
+        "count": 1,
+        "sum_ms": 1947.858,
+        "union_ms": 1947.858
+      },
+      "persist_answer": {
+        "count": 1,
+        "sum_ms": 2405.963,
+        "union_ms": 2405.963
+      },
+      "provider_body": {
+        "count": 2,
+        "sum_ms": 5314.712,
+        "union_ms": 5314.712
+      },
+      "provider_headers": {
+        "count": 2,
+        "sum_ms": 868.476,
+        "union_ms": 868.476
+      },
+      "provider_tcp": {
+        "count": 2,
+        "sum_ms": 16.213,
+        "union_ms": 16.213
+      },
+      "provider_tls": {
+        "count": 2,
+        "sum_ms": 8.555,
+        "union_ms": 8.555
+      },
+      "web_search": {
+        "count": 1,
+        "sum_ms": 0.255,
+        "union_ms": 0.255
+      }
+    },
+    "db_union_ms": 11381.044,
+    "provider_union_ms": 6276.199,
+    "accounted_union_ms": 17781.499,
+    "unexplained_or_other_ms": 98.991,
+    "provider_calls": [
+      {
+        "kind": "llm_answer",
+        "start_ms": 7659.28,
+        "end_ms": 11989.024,
+        "total_ms": 4329.744,
+        "headers_from_parent_start_ms": 629.395,
+        "wire": [
+          {
+            "stage": "provider_tcp",
+            "duration_ms": 12.306
+          },
+          {
+            "stage": "provider_tls",
+            "duration_ms": 4.187
+          },
+          {
+            "stage": "provider_headers",
+            "duration_ms": 557.633
+          },
+          {
+            "stage": "provider_body",
+            "duration_ms": 3698.805
+          }
+        ]
+      },
+      {
+        "kind": "llm_navigation_review",
+        "start_ms": 11993.109,
+        "end_ms": 13939.564,
+        "total_ms": 1946.455,
+        "headers_from_parent_start_ms": 329.395,
+        "wire": [
+          {
+            "stage": "provider_tcp",
+            "duration_ms": 3.907
+          },
+          {
+            "stage": "provider_tls",
+            "duration_ms": 4.368
+          },
+          {
+            "stage": "provider_headers",
+            "duration_ms": 310.843
+          },
+          {
+            "stage": "provider_body",
+            "duration_ms": 1615.907
+          }
+        ]
+      }
+    ],
+    "db_query_durations_ms": [
+      0.206,
+      218.467,
+      0.172,
+      224.27,
+      0.152,
+      218.395,
+      0.157,
+      226.216,
+      218.36,
+      220.913,
+      218.26,
+      0.153,
+      218.079,
+      218.097,
+      218.116,
+      218.238,
+      220.043,
+      217.971,
+      222.062,
+      218.412,
+      0.204,
+      218.275,
+      0.169,
+      218.166,
+      218.036,
+      218.045,
+      218.446,
+      218.464,
+      218.304,
+      219.364,
+      218.367,
+      218.446,
+      0.164,
+      218.076,
+      218.115,
+      218.073,
+      218.315,
+      218.031
+    ]
+  }
+]

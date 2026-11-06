@@ -1,0 +1,73 @@
+{
+  "id": "dpl_E1mNsouyJDazFjW7eg2qw9KwSMBk",
+  "regions": [
+    "iad1"
+  ],
+  "details": {
+    "lambdas": [
+      {
+        "id": "str",
+        "createdAt": 1793971121266,
+        "entrypoint": "str",
+        "readyState": "READY",
+        "readyStateAt": 1793971121266,
+        "output": [
+          {
+            "path": "str",
+            "functionName": "str"
+          }
+        ]
+      }
+    ],
+    "functions": null,
+    "builds": [],
+    "config": {
+      "version": 1,
+      "secureComputePrimaryRegion": null,
+      "secureComputeFallbackRegion": null,
+      "functionTimeout": 300,
+      "functionType": "str",
+      "functionMemoryType": "str",
+      "isUsingActiveCPU": true,
+      "resourceConfig": {
+        "buildMachine": {
+          "defaultPurchaseType": "str",
+          "machineSelectionType": "str",
+          "purchaseType": "str",
+          "selectionSource": "str",
+          "cores": 2,
+          "memory": 8192
+        },
+        "buildQueue": {
+          "configuration": "str"
+        }
+      }
+    },
+    "resourceConfig": {
+      "buildMachine": {
+        "defaultPurchaseType": "str",
+        "machineSelectionType": "str",
+        "purchaseType": "str",
+        "selectionSource": "str",
+        "cores": 2,
+        "memory": 8192
+      }
+    },
+    "projectSettings": {
+      "buildCommand": null,
+      "devCommand": null,
+      "framework": "str",
+      "commandForIgnoringBuildStep": null,
+      "installCommand": null,
+      "outputDirectory": null,
+      "speedInsights": {
+        "id": "str",
+        "hasData": false
+      },
+      "webAnalytics": {
+        "id": "str"
+      },
+      "nodeVersion": "str"
+    }
+  }
+}

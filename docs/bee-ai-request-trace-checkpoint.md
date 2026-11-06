@@ -1,5 +1,7 @@
 # Bee AI — truy vết request thực, 05/11/2026
 
+**Đính chính06/11:** `region=hkg1` trong Runtime Logs là vùngedge, không chứng minh vùngfunction. Nhận định địa lý ở các mốc cũ dưới đây phải đọc cùng [hậu kiểm Neon/region](bee-ai-neon-region-checkpoint.md). Một chatLIVEf8b47b1 đã được capture:17,880s, Neon11,381s, retry0.
+
 ## Trạng thái và nguồn
 
 **Chưa xác nhận đã xử lý xong lỗi chậm trên Preview.** Người dùng đo Chrome trên Preview cũ: HTTP200, khoảng17,25s, response2KB; đang thiếu Timing/Server-Timing/request ID để ghép đúng request với backend. Không dùng số đo local làm bằng chứng tốc độ Preview.

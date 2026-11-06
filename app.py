@@ -53,6 +53,7 @@ async def request_performance(request, call_next):
             response.headers['Cache-Control']='no-store'
             if request.url.path=='/api/ai/chat' or probe:response.headers['X-Bee-Request-ID']=state.request_id
             if probe:response.headers['X-Bee-Trace-State']='enabled' if state.trace else 'disabled'
+            if state.trace and state.function_region:response.headers['X-Bee-Function-Region']=state.function_region
         return response
     finally:
         await asyncio.to_thread(state.close)
@@ -62,8 +63,12 @@ async def request_performance(request, call_next):
 app.include_router(advisor_router)
 
 @app.get('/api/ai/preview-info')
-def advisor_preview_info():
-    return {'read_only':os.getenv('VERCEL_ENV')=='preview' and os.getenv('ADVISOR_READ_ONLY_PREVIEW')=='true'}
+def advisor_preview_info(db_probe:bool=False):
+    result={'read_only':os.getenv('VERCEL_ENV')=='preview' and os.getenv('ADVISOR_READ_ONLY_PREVIEW')=='true'}
+    if db_probe:
+        from advisor.diagnostics import preview_database_probe
+        result['database_probe']=preview_database_probe()
+    return result
 ai_slots = asyncio.Semaphore(4)
 logger = logging.getLogger(__name__)
 

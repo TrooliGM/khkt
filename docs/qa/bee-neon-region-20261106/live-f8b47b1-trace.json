@@ -1,0 +1,867 @@
+{
+  "deployment": "dpl_E1mNsouyJDazFjW7eg2qw9KwSMBk",
+  "source_sha": "f8b47b196ca8a9e5fa7923defa73b04ec2d94d30",
+  "status": "CAPTURED",
+  "records": [
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 0.035,
+      "end_ms": 17879.917,
+      "ok": true,
+      "stage": "app"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 17660.369,
+      "end_ms": 17879.023,
+      "ok": true,
+      "stage": "db_commit"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 17442.274,
+      "end_ms": 17660.305,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 17223.882,
+      "end_ms": 17442.197,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 17005.735,
+      "end_ms": 17223.808,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 16787.534,
+      "end_ms": 17005.649,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 16569.386,
+      "end_ms": 16787.462,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 16351.262,
+      "end_ms": 16569.323,
+      "ok": true,
+      "stage": "db_transaction_start"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 16351.361,
+      "end_ms": 16351.525,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 16351.307,
+      "end_ms": 16351.326,
+      "ok": true,
+      "stage": "db_begin"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 13944.088,
+      "end_ms": 16350.051,
+      "ok": true,
+      "stage": "persist_answer"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 16131.596,
+      "end_ms": 16350.011,
+      "ok": true,
+      "stage": "db_commit"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 15913.097,
+      "end_ms": 16131.543,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 15694.646,
+      "end_ms": 15913.013,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 15475.203,
+      "end_ms": 15694.567,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 15254.101,
+      "end_ms": 15472.405,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 15035.548,
+      "end_ms": 15254.012,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 14816.97,
+      "end_ms": 15035.416,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 14598.839,
+      "end_ms": 14816.884,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 14380.726,
+      "end_ms": 14598.762,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 14162.471,
+      "end_ms": 14380.637,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 13944.289,
+      "end_ms": 14162.412,
+      "ok": true,
+      "stage": "db_transaction_start"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 13944.408,
+      "end_ms": 13944.577,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 13944.334,
+      "end_ms": 13944.371,
+      "ok": true,
+      "stage": "db_begin"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 13942.427,
+      "end_ms": 13942.446,
+      "ok": true,
+      "stage": "memory_compression"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 7653.735,
+      "end_ms": 13941.353,
+      "ok": true,
+      "stage": "answer_and_validation"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 11992.917,
+      "end_ms": 13940.775,
+      "ok": true,
+      "stage": "navigation_review"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 11993.109,
+      "end_ms": 13939.564,
+      "ok": true,
+      "stage": "llm_navigation_review"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 12002.018,
+      "end_ms": 13939.284,
+      "ok": true,
+      "stage": "llm_completion"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 12323.086,
+      "end_ms": 13938.993,
+      "ok": true,
+      "stage": "provider_body"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 12011.661,
+      "end_ms": 12322.504,
+      "ok": true,
+      "stage": "provider_headers"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 12006.624,
+      "end_ms": 12010.992,
+      "ok": true,
+      "stage": "provider_tls"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 12002.679,
+      "end_ms": 12006.586,
+      "ok": true,
+      "stage": "provider_tcp"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 7659.28,
+      "end_ms": 11989.024,
+      "ok": true,
+      "stage": "llm_answer"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 7711.825,
+      "end_ms": 11988.755,
+      "ok": true,
+      "stage": "llm_completion"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 8289.632,
+      "end_ms": 11988.437,
+      "ok": true,
+      "stage": "provider_body"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 7731.042,
+      "end_ms": 8288.675,
+      "ok": true,
+      "stage": "provider_headers"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 7725.81,
+      "end_ms": 7729.997,
+      "ok": true,
+      "stage": "provider_tls"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 7713.456,
+      "end_ms": 7725.762,
+      "ok": true,
+      "stage": "provider_tcp"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 7650.899,
+      "end_ms": 7651.154,
+      "ok": true,
+      "stage": "web_search"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 7470.696,
+      "end_ms": 7592.984,
+      "ok": true,
+      "stage": "context_careers"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 7467.907,
+      "end_ms": 7469.62,
+      "ok": true,
+      "stage": "context_history"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 7248.344,
+      "end_ms": 7466.285,
+      "ok": true,
+      "stage": "db_commit"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 7030.001,
+      "end_ms": 7248.276,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 6811.679,
+      "end_ms": 7029.941,
+      "ok": true,
+      "stage": "db_transaction_start"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 6811.777,
+      "end_ms": 6811.981,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 6811.719,
+      "end_ms": 6811.74,
+      "ok": true,
+      "stage": "db_begin"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 6585.508,
+      "end_ms": 6804.04,
+      "ok": true,
+      "stage": "db_commit"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 6367.036,
+      "end_ms": 6585.448,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 6144.894,
+      "end_ms": 6366.956,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 5926.795,
+      "end_ms": 6144.766,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 5706.678,
+      "end_ms": 5926.721,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 5488.36,
+      "end_ms": 5706.598,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 5270.17,
+      "end_ms": 5488.286,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 5051.988,
+      "end_ms": 5270.085,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 4833.832,
+      "end_ms": 5051.911,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 4615.575,
+      "end_ms": 4833.743,
+      "ok": true,
+      "stage": "db_transaction_start"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 4615.702,
+      "end_ms": 4615.855,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 4615.616,
+      "end_ms": 4615.664,
+      "ok": true,
+      "stage": "db_begin"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 4396.736,
+      "end_ms": 4615.199,
+      "ok": true,
+      "stage": "db_commit"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 4178.408,
+      "end_ms": 4396.668,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 3957.376,
+      "end_ms": 4178.289,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 3738.893,
+      "end_ms": 3957.253,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 3512.559,
+      "end_ms": 3738.775,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 3294.353,
+      "end_ms": 3512.463,
+      "ok": true,
+      "stage": "db_transaction_start"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 3294.447,
+      "end_ms": 3294.604,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 3294.392,
+      "end_ms": 3294.412,
+      "ok": true,
+      "stage": "db_begin"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 3075.729,
+      "end_ms": 3293.653,
+      "ok": true,
+      "stage": "db_commit"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 2857.269,
+      "end_ms": 3075.664,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 2638.672,
+      "end_ms": 2857.201,
+      "ok": true,
+      "stage": "db_transaction_start"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 2638.771,
+      "end_ms": 2638.923,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 2638.713,
+      "end_ms": 2638.734,
+      "ok": true,
+      "stage": "db_begin"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 2420.153,
+      "end_ms": 2638.129,
+      "ok": true,
+      "stage": "db_commit"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 2195.818,
+      "end_ms": 2420.088,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 1977.561,
+      "end_ms": 2195.764,
+      "ok": true,
+      "stage": "db_transaction_start"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 1977.69,
+      "end_ms": 1977.862,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 1977.631,
+      "end_ms": 1977.652,
+      "ok": true,
+      "stage": "db_begin"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 2.676,
+      "end_ms": 1976.811,
+      "ok": true,
+      "stage": "auth_verify"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 1758.783,
+      "end_ms": 1976.637,
+      "ok": true,
+      "stage": "db_commit"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 1540.254,
+      "end_ms": 1758.721,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 1321.826,
+      "end_ms": 1540.161,
+      "ok": true,
+      "stage": "db_transaction_start"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 1321.959,
+      "end_ms": 1322.165,
+      "ok": true,
+      "stage": "db_sql"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 1321.865,
+      "end_ms": 1321.891,
+      "ok": true,
+      "stage": "db_begin"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_span",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "start_ms": 2.713,
+      "end_ms": 1321.785,
+      "ok": true,
+      "stage": "db_connect"
+    },
+    {
+      "request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+      "event": "bee_ai_timing",
+      "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+      "region": "hkg1",
+      "status": 200,
+      "elapsed_ms": 17880.49,
+      "db_connections": 1,
+      "db_queries": 38,
+      "llm_calls": 2,
+      "llm_attempts": 2,
+      "answer_retries": 0,
+      "truncated": false,
+      "operation": "chat",
+      "llm_by_kind": {
+        "answer": 1,
+        "navigation_review": 1
+      },
+      "navigation_rejections": {}
+    }
+  ]
+}

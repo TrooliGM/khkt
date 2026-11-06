@@ -1,0 +1,26 @@
+{
+  "observed_request_id": "5e4c9688-a23c-4a30-9ae0-8a369f1d0b63",
+  "vercel_request_id": "74c2t-1793972964151-95e18a0d566b",
+  "request_time_bangkok": "2026-11-06T20:49:24.151000+07:00",
+  "source_sha": "f8b47b196ca8a9e5fa7923defa73b04ec2d94d30",
+  "deployment_id": "dpl_E1mNsouyJDazFjW7eg2qw9KwSMBk",
+  "browser_report_seconds_approx": 18.5,
+  "browser_id_provided": false,
+  "backend_seconds": 17.88049,
+  "database_seconds": 11.381044,
+  "database_share_percent": 63.65,
+  "sql_median_ms": 218.202,
+  "actual_provider_attempts": 2,
+  "answer_retries": 0,
+  "function_region_actual": "NOT_CAPTURED_ON_F8B47B1",
+  "runtime_log_region_semantics": "edge region, not function execution region",
+  "configured_deployment_regions": [
+    "iad1"
+  ],
+  "neon_region": "aws-ap-southeast-1",
+  "source_regions": [
+    "sin1"
+  ],
+  "live_test_added_by_agent": 0,
+  "quota_reset": false
+}

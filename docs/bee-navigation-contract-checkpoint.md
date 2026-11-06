@@ -1,5 +1,7 @@
 # Bee AI — metadata điều hướng và retry, 06/11/2026
 
+**Hậu kiểm LIVE06/11:** đã tìm thấy một chat trênf8b47b1, không phải GETprobe:17,880s;2providerattempt(answer1/review1),retry0;Neon11,381s lớn nhất. Không suy tỷ lệ retry toàn hệ thống từ một mẫu. Xem [mốc Neon/vùng](bee-ai-neon-region-checkpoint.md) và đính chính trường logregion làedge.
+
 ## Kết luận hiện tại
 
 Đã sửa mâu thuẫn hợp đồng đầu ra và bổ sung đo từng loại lời gọi. **Chưa có bằng chứng LIVE rằng tỷ lệ retry hoặc thời gian chờ Preview đã giảm.** Không gửi thêm chat, không gọi DeepSeek thật, không tiêu hoặc reset quota trong mốc này.
