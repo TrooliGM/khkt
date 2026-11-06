@@ -1,5 +1,9 @@
 # Quyết định và việc còn mở
 
+## Mở Bee AI — đã xác nhận 06/11/2026
+
+Ưu tiên nhập được sớm, giữ giao diện hiện tại; dừng mở rộng tối ưu DeepSeek/DDGS/prompt/validator. Giao diện công khai và bản nháp chưa gửi không cần chờ API, nhưng gửi và dữ liệu riêng tư phải chờ backend xác thực đúng owner/session. History tải độc lập. Không tự gửi bản nháp, không tạo hội thoại khi chỉ xem lựa chọn khảo sát. Chỉ lưu/khôi phục nháp khởi tạo theo owner sau phản hồi backend xác thực; trước đó không gán nháp qua reload cho identity cache. Đo riêng click/UI/input/session/history; local mô phỏng không thay PASS Preview. Chi tiết checkpoint mở chat; không Production/main/migration/reset quota.
+
 ## Bee — phạm vi tối ưu theo PDF, xác nhận 04/11/2026
 
 Yêu cầu mới cho phép sửa layout Khám phá/chat/responsive và đo hiệu năng, thay Quay về trong ô bằng back nhỏ phía trên riêng Khám phá. Giữ Truyện nghề/accordion/data200/Hero3D và logic backend. Được chia commit và tạo Preview, chưa main/Production. Đã xem 11 trang PDF như bằng chứng UI, không suy latency từ ảnh; tái hiện banner 600px trước sửa. Reuse DB chỉ trong request, giữ transaction riêng và đóng kết nối; không pool/cache identity. Chỉ cache catalog công khai, giữ no-store hội thoại/quyền sở hữu. Hint giữ phiên chỉ dùng sau xác minh owner, GET server kiểm quyền bắt buộc. Delay/model/mic tổng hợp chỉ trong tests/ và loại khỏi deploy. Không nâng local PASS thành LIVE/Preview PASS; không reset/thay Guest để lấy số đo AI khi cookie QA không khôi phục. Chi tiết `docs/bee-experience-checkpoint.md`.

@@ -19,6 +19,7 @@ class RequestPerformance:
         self.provider_attempts=0;self.provider_by_kind={};self.answer_retries=0;self.navigation_rejections={};self.operation='chat'
         region=os.getenv('VERCEL_REGION','')
         self.function_region=region if re.fullmatch(r'[a-z]{3}\d',region) else None
+        self.opening_id=None;self.opening_step=None
     def span(self,name,start,end,ok=True):
         if self.trace and len(self.events)<160:
             self.events.append((name,round((start-self.origin)*1000,3),round((end-self.origin)*1000,3),ok))
@@ -27,7 +28,7 @@ class RequestPerformance:
         # Opt-in QA trace: fixed stage names, random request ID, numeric timings.
         # Never arguments, SQL text, URL, identity, cookies or response contents.
         try:
-            print(json.dumps({'event':'bee_ai_timing','operation':self.operation,'request_id':self.request_id,'function_region':self.function_region,'status':status,'elapsed_ms':round((perf_counter()-self.origin)*1000,3),'db_connections':self.connections,'db_queries':self.sql_calls,'llm_calls':self.provider_calls,'llm_attempts':self.provider_attempts,'llm_by_kind':self.provider_by_kind,'answer_retries':self.answer_retries,'navigation_rejections':self.navigation_rejections,'truncated':len(self.events)>=160}),flush=True)
+            print(json.dumps({'event':'bee_ai_timing','operation':self.operation,'request_id':self.request_id,'function_region':self.function_region,'status':status,'elapsed_ms':round((perf_counter()-self.origin)*1000,3),'db_connections':self.connections,'db_queries':self.sql_calls,'llm_calls':self.provider_calls,'llm_attempts':self.provider_attempts,'llm_by_kind':self.provider_by_kind,'answer_retries':self.answer_retries,'navigation_rejections':self.navigation_rejections,'truncated':len(self.events)>=160,**({'opening_id':self.opening_id,'opening_step':self.opening_step} if self.opening_id else {})}),flush=True)
             for stage,start,end,ok in self.events:
                 print(json.dumps({'event':'bee_ai_span','request_id':self.request_id,'stage':stage,'start_ms':start,'end_ms':end,'ok':ok}),flush=True)
         except (OSError,ValueError):

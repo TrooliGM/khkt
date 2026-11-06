@@ -52,6 +52,9 @@ async def run(tab,out):
   await b.evaluate("document.querySelector('#skip-survey').click()")
   await b.wait_for("document.body.dataset.surveyStage==='chat'&&!document.querySelector('#message-input').disabled")
   assert await b.evaluate("!document.querySelector('.chat-header,.assistant-identity')&&document.querySelector('.chat-site-header .brand')!==null")
+  # Editing is intentionally available before the authenticated session is ready.
+  # Starting a server-backed survey still requires its enabled control.
+  await b.wait_for("document.body.dataset.chatPhase==='idle'&&!document.querySelector('#open-survey').disabled")
   await b.evaluate("document.querySelector('#message-input').value='Bản nháp đang nhập';document.querySelector('#message-input').dispatchEvent(new Event('input'));document.querySelector('#open-survey').click();document.querySelector('#survey-consent').checked=true;document.querySelector('#choose-survey').click()")
   await b.wait_for("document.body.dataset.surveyStage==='questions'&&!document.querySelector('#survey-next').disabled")
   for i in range(5):

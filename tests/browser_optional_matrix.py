@@ -19,6 +19,9 @@ async def run(tab,out):
    await h.navigate(b,'/ai-career-advisor?mode=career_exploration&career_id='+career.career_id+extra)
    await b.wait_for("document.body.dataset.surveyStage==='chat'&&!document.querySelector('#message-input').disabled&&document.querySelector('#message-input').value.includes("+json.dumps(career.name)+")",50)
    await b.wait_for('qaEntry.prompt_ready_ms!==null')
+   # Drafts are editable before the owned session finishes initialization.
+   # Server-backed survey/send interactions still wait for readiness.
+   await b.wait_for("document.body.dataset.chatPhase==='idle'&&!document.querySelector('#open-survey').disabled")
    result=await b.evaluate("({prompt_ready_ms:qaEntry.prompt_ready_ms,requests:qa.requests,quota:document.querySelector('#guest-quota-text').textContent,survey_hidden:document.querySelector('#career-survey').hidden,posts:qa.requests.filter(r=>r.path==='/api/ai/sessions'&&r.method==='POST').length,detail_calls:qa.requests.filter(r=>r.path==="+json.dumps('/api/career-library/'+career.career_id)+").length,journey_puts:qa.requests.filter(r=>r.path.endsWith('/exploration')).length,auto_sends:qa.requests.filter(r=>r.path==='/api/ai/chat').length})")
    assert result['survey_hidden'] and result['auto_sends']==0 and result['detail_calls']==1,result
    out['matrix'][label]=result
@@ -55,6 +58,7 @@ async def run(tab,out):
   await b.wait_for("document.body.dataset.surveyStage==='chat'&&!document.querySelector('#message-input').disabled")
   await b.call('Page.reload');await asyncio.sleep(.2)
   await b.wait_for("document.body.dataset.surveyStage==='chat'&&!document.querySelector('#message-input').disabled")
+  await b.wait_for("document.body.dataset.chatPhase==='idle'&&!document.querySelector('#open-survey').disabled")
   await b.evaluate("document.querySelector('#open-survey').click();document.querySelector('#survey-consent').checked=true;document.querySelector('#choose-survey').click()")
   await b.wait_for("document.body.dataset.surveyStage==='questions'&&!document.querySelector('#survey-next').disabled")
   assert await b.evaluate("document.querySelector('#survey-answer').value==='Bản nháp khảo sát đang tạm dừng'&&document.querySelector('#survey-suggestions input').checked")

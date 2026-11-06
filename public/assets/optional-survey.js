@@ -1,12 +1,18 @@
 // UI state only. Real server owns consent, responses, analysis and conversations.
-import {loadDraft} from './chat-journey.js';
+import {loadDraft,currentJourney} from './chat-journey.js';
 const $=s=>document.querySelector(s),uuid=s=>typeof s==='string'&&/^[a-f0-9-]{36}$/i.test(s);
-export function optionalSurvey({getUser,getSession,getConfig,ensureSession,api,acceptSession,isBusy,setBusy,changed,persist,onComplete,reportError}){
-  const drafts=new Map();let stage='choice',bank=null,bankTask=null;
+export function optionalSurvey({getUser,getSession,getConfig,ensureSession,api,acceptSession,isBusy,setBusy,changed,persist,onComplete,reportError,allowLocalDraft=()=>false,onDraft=()=>{}}){
+  const drafts=new Map();let stage='choice',bank=null,bankTask=null,localSkip=false;
   const key=()=>`bee.survey-choice.v2.${getUser()?.uid||''}`;
   function hint(){try{const h=JSON.parse(sessionStorage.getItem(key())||localStorage.getItem(key()));return h&&Date.now()>=h.at&&Date.now()-h.at<7200000?h:null;}catch{return null;}}
   function remember(value){if(!getUser()?.uid)return;const text=JSON.stringify({...value,at:Date.now()});try{sessionStorage.setItem(key(),text);}catch{}if(value.source)try{localStorage.setItem(key(),text);}catch{}}
   function sourceID(){const h=hint();return uuid(h?.source)?h.source:null;}
+  function rememberedEntry(){
+    // Public empty-composer hint only. No messages, answers or API permission.
+    const owner=currentJourney()?.uid;if(!owner)return false;
+    try{const h=JSON.parse(sessionStorage.getItem('bee.survey-choice.v2.'+owner)||localStorage.getItem('bee.survey-choice.v2.'+owner));return Boolean(h&&Date.now()>=h.at&&Date.now()-h.at<7200000&&(h.skipped===true||uuid(h.source)));}catch{return false;}
+  }
+  function noteDraftIntent(){if(stage==='chat'){localSkip=true;remember({...(sourceID()?{source:sourceID()}:{skipped:true})});onDraft();}}
   function clearSource(){remember({skipped:true});try{localStorage.removeItem(key());}catch{}}
   function fresh(){return {version:2,step:0,answers:['','','','',''],choices:[null,null,null,null,null],opinions:['','','','',''],rating:null,feedback:'',consent:false,address:'chị',paused:false};}
   function draft(){const id=getSession()?.id;if(!id)return null;if(!drafts.has(id))drafts.set(id,fresh());return drafts.get(id);}
@@ -19,6 +25,7 @@ export function optionalSurvey({getUser,getSession,getConfig,ensureSession,api,a
     if(session?.messages?.[0]?.survey){drafts.delete(session.id);remember({source:session.id});stage='chat';return;}
     if(saved?.version===2)drafts.set(session.id,saved);
     if(careerEntry){if(saved?.version===2)saved.paused=true;stage='chat';return;}
+    if(localSkip){if(saved?.version===2)saved.paused=true;remember({...(sourceID()?{source:sourceID()}:{skipped:true})});stage='chat';return;}
     if(saved?.version===2){stage=saved.paused?'chat':saved.step===5?'rating':'questions';questions().then(()=>changed()).catch(reportError);return;}
     if(saved){const d={...fresh(),step:saved.step,address:saved.address,opinions:[...saved.answers],consent:false};drafts.set(session.id,d);stage='choice';return;}
     stage=session?.messages?.some(m=>m.role==='user')||hint()?'chat':'choice';
@@ -29,6 +36,8 @@ export function optionalSurvey({getUser,getSession,getConfig,ensureSession,api,a
     $('#message-form').hidden=stage!=='chat';$('#open-survey').hidden=stage!=='chat'||Boolean(getSession()?.messages?.[0]?.survey);
     $('#survey-choice').setAttribute('aria-busy',String(isBusy()));
     for(const id of ['choose-survey','skip-survey','skip-during-survey','rating-finish','rating-back','open-survey'])$('#'+id).disabled=isBusy()||!getUser()||!getConfig();
+    // Choosing to draft a question is local UI state, not permission to send it.
+    if(stage==='choice')$('#skip-survey').disabled=isBusy()&&!allowLocalDraft();
     if(stage==='questions'){
       const d=draft(),q=bank?.items[d?.step];if(!q)return;
       $('#survey-question').textContent=q.question;$('#survey-step').textContent=`Câu ${d.step+1} / 5`;$('#survey-progress').value=d.step+1;
@@ -48,11 +57,15 @@ export function optionalSurvey({getUser,getSession,getConfig,ensureSession,api,a
       $('#survey-feedback').value=d.feedback;
     }
   }
-  async function legacySkip(){const s=getSession();if(s?.messages?.[0]?.survey_required&&!s.messages[0].survey){const data=await api(`/api/ai/sessions/${s.id}/survey/skip`,{method:'POST'});acceptSession(data.session);}}
+  async function legacySkip(){const s=getSession(),owner=getUser()?.uid;if(s?.messages?.[0]?.survey_required&&!s.messages[0].survey){const data=await api(`/api/ai/sessions/${s.id}/survey/skip`,{method:'POST'});if(getUser()?.uid===owner&&getSession()?.id===s.id)acceptSession(data.session);}}
   async function enterChat(prompt=''){
-    if(isBusy()||!getUser()||!getConfig())return;
+    if(isBusy()&&!allowLocalDraft())return;
+    const deferSession=isBusy()||!getUser()||!getConfig();
+    localSkip=true;
+    onDraft();
     if(getSession()&&drafts.has(getSession().id))drafts.get(getSession().id).paused=true;
     stage='chat';remember({...(sourceID()?{source:sourceID()}:{skipped:true})});persist();changed();
+    if(deferSession)return;
     setBusy(true,'creating');
     try{await ensureSession();await legacySkip();if(prompt){$('#message-input').value=prompt;persist();}changed();}
     catch(e){reportError(e);}finally{setBusy(false,'idle');changed();}
@@ -85,5 +98,5 @@ export function optionalSurvey({getUser,getSession,getConfig,ensureSession,api,a
     }catch(e){reportError(e);return;}finally{setBusy(false,'idle');changed();}
     await onComplete(s.id);
   });
-  return {render,restore,enterChat,legacySkip,sourceID,clearSource,drafts,get stage(){return stage;},get blocking(){return stage!=='chat';},storedDraft:()=>drafts.get(getSession()?.id)||null,clear:()=>{drafts.clear();stage='choice';}};
+  return {render,restore,enterChat,legacySkip,sourceID,clearSource,drafts,rememberedEntry,noteDraftIntent,get stage(){return stage;},get blocking(){return stage!=='chat';},storedDraft:()=>drafts.get(getSession()?.id)||null,clear:()=>{drafts.clear();localSkip=false;stage='choice';}};
 }

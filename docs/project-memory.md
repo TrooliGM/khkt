@@ -1,5 +1,9 @@
 # Bộ nhớ dự án: Website Hướng nghiệp KHKT 2027
 
+## Ưu tiên mở Bee AI — 06/11/2026, yêu cầu trực tiếp mới nhất
+
+Người dùng chấp nhận thời gian sinh câu trả lời; chỉ sửa Home → chat. Đã tách UI/nhập khỏi auth/config/session; gửi vẫn chờ backend hợp lệ. Giữ owner/quota, bảo vệ nháp gõ sớm, prompt nghề, bỏ qua khảo sát, session single-flight và lịch sử độc lập. Không đổi UI/CSS/AI/DDGS/schema/truyện. Chrome loopback với Firebase tổng hợp/PG riêng xác minh cơ chế; không thay số đo Preview. 19 Python + 2 Node PASS, browser trạng thái/khảo sát/nháp/Member fixture PASS; LIVE Vercel/Google/điện thoại thật chưa nghiệm thu. Chi tiết `docs/bee-chat-opening-checkpoint.md`; số đo POST chat cũ không phải baseline mở trang. Không push main/Production hoặc tiêu quota LIVE mới.
+
 ## Bee — hiệu năng và UI theo PDF, 04/11/2026
 
 Nhánh riêng `feat/bee-performance-ui-20261104` từ `9180f69`; giữ các worktree/local khác. Production đọc được là `dpl_AW6BEFNsqsZ4FEeTdBZxDiqBrcji` / `910d4a2`, không thay đổi. Một lượt Guest QA thật cho thấy config 5.67s / 2 kết nối DB và shell ẩn chờ auth/config. `7fc2726` cho shell HTML sớm, reuse một kết nối trong config request và tải catalog có hủy/query snapshot/cache công khai; `40c07fc` sửa chuyển home→chat nhanh tạo phiên mới, vẫn GET kiểm owner. UI gọn nhóm/chat, back nhỏ phía trên; đọc đủ 11 trang PDF, tái hiện banner cam tại 600px chỉ còn 20.9px cho chữ và sửa lên 488px. Sáu width chính + năm width bổ sung, 12 Python + 7 subtests, 13 Node và các luồng UI PASS, 0 JS exception; có 54 ảnh/clip. DOM shell median 571→32ms trong fixture; controls ready không đổi, không khẳng định AI/Neon LIVE nhanh hơn. Guest cookie QA không restore được nên dừng đo AI, không thay UID/reset quota. Hero và dữ liệu200 giữ hash. Chỉ commit nhánh và Preview; chưa main/Production. Chi tiết `docs/bee-experience-checkpoint.md`; receipt Preview ghi riêng sau.

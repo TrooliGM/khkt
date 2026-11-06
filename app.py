@@ -36,6 +36,15 @@ async def request_performance(request, call_next):
     probe=request.url.path=='/api/ai/preview-info' and os.getenv('VERCEL_ENV')=='preview'
     state.operation='probe' if probe else 'chat'
     state.trace=(request.url.path=='/api/ai/chat' or probe) and os.getenv('BEE_AI_TRACE_TIMING')=='true'
+    if os.getenv('VERCEL_ENV')=='preview' and os.getenv('BEE_CHAT_STARTUP_TRACE')=='true':
+        path=request.url.path
+        step={'/api/auth/config':'auth_config','/api/ai/guest/session':'guest','/api/ai/config':'config'}.get(path)
+        if path=='/api/ai/sessions':step={'POST':'create','GET':'history'}.get(request.method)
+        if step is None and path.startswith('/api/ai/sessions/') and len(path.split('/'))==5 and request.method=='GET':step='session'
+        try:opening_id=str(UUID(request.headers.get('X-Bee-Opening-ID','')))
+        except ValueError:opening_id=None
+        if step and opening_id:
+            state.trace=True;state.operation='startup';state.opening_id=opening_id;state.opening_step=step
     token=current.set(state)
     status=500
     try:
@@ -47,11 +56,11 @@ async def request_performance(request, call_next):
         with measure('app'):
             response=await call_next(request)
         status=response.status_code
-        if (request.url.path.startswith('/api/ai/') or request.url.path=='/api/advice'
+        if (state.opening_id or request.url.path.startswith('/api/ai/') or request.url.path=='/api/advice'
             or request.url.path.startswith('/api/career-stories/') and request.url.path.endswith('/ask')):
             response.headers['Server-Timing']=state.header()
             response.headers['Cache-Control']='no-store'
-            if request.url.path=='/api/ai/chat' or probe:response.headers['X-Bee-Request-ID']=state.request_id
+            if request.url.path=='/api/ai/chat' or probe or state.opening_id:response.headers['X-Bee-Request-ID']=state.request_id
             if probe:response.headers['X-Bee-Trace-State']='enabled' if state.trace else 'disabled'
             if state.trace and state.function_region:response.headers['X-Bee-Function-Region']=state.function_region
         return response
