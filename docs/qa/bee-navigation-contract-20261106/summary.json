@@ -78,7 +78,6 @@
     ]
   },
   "live_provider_requests_this_task": 0,
-  "guest_chat_requests_this_task": 0,
   "guest_quota_resets": 0,
   "database_changes": false,
   "production_changes": false,
@@ -92,5 +91,14 @@
     "advisor/prompt.txt": "2ad7a0d2c4e24874b616732ce56d01887e40e45cd6abd8c1ffddcf9da1ebe1a5",
     "deepseek_client.py": "d4844a19626d341f2f3aa882b180573d8cf926c20194fbf65b70b38210ba9600",
     "app.py": "963cf713bc241530786a49fb8b4a13f2e579e72be2fa36de34d353407b14d984"
-  }
+  },
+  "live_guest_chat_requests_this_task": 0,
+  "new_preview": {
+    "id": "dpl_E1mNsouyJDazFjW7eg2qw9KwSMBk",
+    "url": "https://khkt-fojjp2b09-khkt3.vercel.app",
+    "source_sha": "f8b47b196ca8a9e5fa7923defa73b04ec2d94d30",
+    "state": "READY",
+    "source_files_verified": 121
+  },
+  "deployed_probe_readiness": "BLOCKED_EXISTING_VERCEL_AUTHENTICATION"
 }

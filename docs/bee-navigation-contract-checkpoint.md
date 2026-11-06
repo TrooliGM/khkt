@@ -53,3 +53,13 @@ Sau khi Preview mới READY, cần GET chẩn đoán được xác thực bằng
 FAIL cũ: `test_runtime_without_public_folder_or_dotenv` còn assert đầu bếp có0video. Đã chạy lại gói runtime tách biệt với **7 runtime file lấy đúng3b0fd6a** và gặp cùng assertion. Không sửa dữ liệu video hoặc nới test để che lỗi. Các kiểm thử runtime khác PASS.
 
 Bằng chứng [summary.json](qa/bee-navigation-contract-20261106/summary.json). Chưa kiểm: provider thật sau prompt/schema mới, tỷ lệ retry LIVE, tốc độ/TTFB/render trên Preview mới, Firebase Member LIVE. Không thay HTML/CSS/JS/UI, database/schema/quota,200video/truyện hoặc Production. Không push main.
+
+
+## Preview mới — đúng source bản sửa
+
+- URL: https://khkt-fojjp2b09-khkt3.vercel.app
+- Source SHA: `f8b47b196ca8a9e5fa7923defa73b04ec2d94d30`
+- Deployment: `dpl_E1mNsouyJDazFjW7eg2qw9KwSMBk`
+- READY,121/121sourcefileSHA1khớp; targetPreview; kế thừa cấu hình PreviewFKm và DBPreview được cấp phép, không sửa globalproject/env/auth/region hoặc ProductionDs3Acu6T.
+- APIđã xác minh hostname ánh xạ đúngdeployment/source. GET `https://khkt-fojjp2b09-khkt3.vercel.app/api/ai/preview-info` từ công cụ trả302 do VercelAuthentication; chưa nhận header của function, CLItracereader đọc được nhưng0event. **ReadinessLIVE cònBLOCKED**, không gọi chat để thử mò.
+- Đã đề nghị người dùng chỉ mở GET chẩn đoán qua Vercel phiên có quyền, không đăng nhậpBee/gửichat/tạoGuest. Sau khi đối chiếuprobeheader/log mới cân nhắc đúng1lượt chat cần thiết. Chưa tuyên bố giảm tốc độ/tỷ lệretry hoặc dùng kết quả233c614/3b0fd6a cho deployment mới này. Receipt docs/bee-navigation-contract-preview.json.
